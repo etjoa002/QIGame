@@ -19,6 +19,7 @@ namespace QI
 
 /-- The weight of a Hermitian projector in any vector is not negative. -/
 Statement prob_nonneg {n : Nat} {P : Mat n} (ψ : Vec n) (hP : Pᴴ = P) (hPP : P * P = P) : 0 ≤ ⟪ψ, P *ᵥ ψ⟫ := by
+  Hint (hidden := true) "Write `P` as `P * P` with `← hPP`, split the product into two actions, and move the outer `P` to the left slot with `inner_mulVec`."
   rw [← hPP, ← mulVec_mulVec, inner_mulVec]
   rw [hP]
   Hint "Both slots now hold the same vector, `P *ᵥ ψ`."

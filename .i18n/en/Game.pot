@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04\n"
+"POT-Creation-Date: 2026-12-05\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -955,7 +955,7 @@ msgid "Both sides have the same two terms in opposite order, so the goal is a ca
 msgstr ""
 
 #. §0: `P *ᵥ ψ`
-#: Game/Levels/Probability/L07_ProbNonneg.lean:24
+#: Game/Levels/Probability/L07_ProbNonneg.lean:25
 msgid "Both slots now hold the same vector, §0."
 msgstr ""
 
@@ -1001,7 +1001,7 @@ msgstr ""
 
 #. §0: `tpow X n`
 #. §1: `Z`
-#. §2: `tpow_anti_site h2 X_mul_Z`
+#. §2: `tpow_anti_site «{h2}» X_mul_Z`
 #: Game/Levels/ManyQubit/L09_FlipAll.lean:29
 msgid "Bring §0 next to the first §1 by regrouping, pass it through with §2, move the sign out of the product, and regroup."
 msgstr ""
@@ -1077,7 +1077,7 @@ msgstr ""
 msgid "Combine the two operators into one with §0. Type §1."
 msgstr ""
 
-#. §0: `hF`
+#. §0: `«{hF}»`
 #: Game/Levels/Logic/L10_Syndrome.lean:34
 msgid "Combine the two operators into one, so that §0 can act on them."
 msgstr ""
@@ -2324,7 +2324,7 @@ msgstr ""
 msgid "Level 4 asks that §0. Write §1 as the projector with §2. Type §3."
 msgstr ""
 
-#: Game/Levels/Probability/L07_ProbNonneg.lean:30
+#: Game/Levels/Probability/L07_ProbNonneg.lean:31
 msgid "Level 5 showed from the rules for the inner product that this weight equals its own conjugate. Now it is also not negative."
 msgstr ""
 
@@ -2482,10 +2482,10 @@ msgstr ""
 #. §1: `inner_mulVec_left`
 #. §2: `Pᴴ`
 #. §3: `P`
-#. §4: `hP`
+#. §4: `«{hP}»`
 #. §5: `P * P`
 #. §6: `P`
-#. §7: `hPP`
+#. §7: `«{hPP}»`
 #: Game/Levels/Measurement/L05_TwoOutcomes.lean:35
 msgid "Move the §0 in the left slot to the right slot with §1. It arrives as §2, which is §3 by §4. Then the two projectors combine into §5, which is §6 by §7."
 msgstr ""
@@ -2795,7 +2795,7 @@ msgid "Now use the two levels on the gate, and §0. Type §1."
 msgstr ""
 
 #. §0: `error_orth`
-#. §1: `hS`
+#. §1: `«{hS}»`
 #. §2: `hS`
 #. §3: `eigen_orth`
 #: Game/Levels/Measurement/L10_Correlation.lean:29
@@ -2947,7 +2947,7 @@ msgstr ""
 #. §2: `h`
 #. §3: `mulVec_neg`
 #. §4: `i`
-#. §5: `h2`
+#. §5: `«{h2}»`
 #: Game/Levels/ManyQubit/L08_GHZ.lean:33
 msgid "On §0 each factor gives a sign. The inner factor acts on qubit §1, so level 5 needs §2. Its sign passes the outer operator by §3. The outer factor acts on qubit §4 and needs §5. Then two signs cancel."
 msgstr ""
@@ -3181,6 +3181,11 @@ msgstr ""
 
 #: Game/Levels/Induction/L09_ProductStates.lean:5
 msgid "Product states of many qubits"
+msgstr ""
+
+#. §0: `mulVec_mulVec`
+#: Game/Levels/Logic/L10_Syndrome.lean:36
+msgid "Pull the sign out of the action, then separate the two operators again: §0 read from right to left."
 msgstr ""
 
 #. §0: `inner_smul_right`
@@ -4685,7 +4690,7 @@ msgid "The goal is that §0 squares to one. That is §1 of Induction World. Appl
 msgstr ""
 
 #. §0: `kraus_trace`
-#: Game/Levels/Channel/L04_DephaseTrace.lean:27
+#: Game/Levels/Channel/L04_DephaseTrace.lean:28
 msgid "The goal is the conclusion of level 2, §0. As in Logic World, applying the theorem replaces the goal by what the theorem needs."
 msgstr ""
 
@@ -6045,7 +6050,7 @@ msgid "This freedom is what canonical forms use: one looks for a §0 that makes 
 msgstr ""
 
 #. §0: `apply mul_nonneg`
-#: Game/Levels/Probability/L06_NotNegative.lean:34
+#: Game/Levels/Probability/L06_NotNegative.lean:31
 msgid "This goal is a product. A product is not negative if both factors are not negative: §0. That leaves one goal for each factor."
 msgstr ""
 
@@ -6514,7 +6519,7 @@ msgstr ""
 #: Game/Levels/Channel/L03_Dephasing.lean:64
 #: Game/Levels/Channel/L03_Dephasing.lean:67
 #: Game/Levels/Channel/L04_DephaseTrace.lean:22
-#: Game/Levels/Channel/L04_DephaseTrace.lean:28
+#: Game/Levels/Channel/L04_DephaseTrace.lean:29
 #: Game/Levels/Channel/L05_Coherence.lean:34
 #: Game/Levels/Channel/L05_Coherence.lean:38
 #: Game/Levels/Channel/L05_Coherence.lean:41
@@ -6612,7 +6617,7 @@ msgstr ""
 #: Game/Levels/Probability/L05_Real.lean:23
 #: Game/Levels/Probability/L05_Real.lean:27
 #: Game/Levels/Probability/L05_Real.lean:30
-#: Game/Levels/Probability/L07_ProbNonneg.lean:25
+#: Game/Levels/Probability/L07_ProbNonneg.lean:26
 #: Game/Levels/Probability/L08_AtMostOne.lean:21
 #: Game/Levels/Probability/L08_AtMostOne.lean:27
 #: Game/Levels/Probability/L09_Impossible.lean:23
@@ -7112,6 +7117,15 @@ msgstr ""
 msgid "Write §0 as §1 with §2, as in level 5."
 msgstr ""
 
+#. §0: `P`
+#. §1: `P * P`
+#. §2: `← hPP`
+#. §3: `P`
+#. §4: `inner_mulVec`
+#: Game/Levels/Probability/L07_ProbNonneg.lean:22
+msgid "Write §0 as §1 with §2, split the product into two actions, and move the outer §3 to the left slot with §4."
+msgstr ""
+
 #. §0: `1 + 1`
 #. §1: `2 * 1`
 #. §2: `two_mul`
@@ -7205,7 +7219,7 @@ msgstr ""
 #. §0: $S$
 #. §1: $F$
 #. §2: $\\psi$
-#: Game/Levels/Logic/L10_Syndrome.lean:41
+#: Game/Levels/Logic/L10_Syndrome.lean:42
 msgid "You have proved the algebraic core of error detection. The proof never asked what §0,\n"
 "§1 or §2 are: it holds for any number of qubits.\n"
 "\n"
@@ -7242,7 +7256,7 @@ msgstr ""
 
 #. §0: $P_0$
 #. §1: $P_1$
-#: Game/Levels/Channel/L04_DephaseTrace.lean:34
+#: Game/Levels/Channel/L04_DephaseTrace.lean:35
 msgid "You joined two earlier results without opening either of them. Nothing in this proof knows that the Kraus operators are §0 and §1."
 msgstr ""
 
@@ -7476,7 +7490,7 @@ msgstr ""
 #. §3: `exact H_X_H`
 #. §4: `exact prob_eq A`
 #. §5: `apply`
-#: Game/Doc/Tactics.lean:52
+#: Game/Doc/Tactics.lean:55
 msgid "§0 closes the goal when §1 says exactly what the goal says. §2 can be an\n"
 "assumption or a theorem you own: §3. A theorem that holds for every operator or\n"
 "vector needs to be told which one, as in §4; or use §5, which finds\n"
@@ -7516,7 +7530,7 @@ msgstr ""
 #. §14: `1 ⊗ 1 = 1`
 #. §15: `rw`
 #. §16: `tidy`
-#: Game/Doc/Tactics.lean:97
+#: Game/Doc/Tactics.lean:100
 msgid "§0 does routine clean-up in the goal. It removes factors §1 (such as §2, §3,\n"
 "§4, §5), zeros (such as §6, §7, §8, §9, §10, and tensor\n"
 "products with §11), and double minus signs (§12), wherever they stand in the goal, and\n"
@@ -7530,7 +7544,7 @@ msgstr ""
 #. §0: `symm`
 #. §1: `A = B`
 #. §2: `B = A`
-#: Game/Doc/Tactics.lean:34
+#: Game/Doc/Tactics.lean:37
 msgid "§0 exchanges the two sides of the goal: §1 becomes §2."
 msgstr ""
 
@@ -7948,7 +7962,7 @@ msgstr ""
 #. §1: `B`
 #. §2: `∃ B, …`
 #. §3: `Inverse A`
-#: Game/Doc/Tactics.lean:83
+#: Game/Doc/Tactics.lean:86
 msgid "§0 proposes §1 when the goal asks for an object: a goal §2, or a goal that is a\n"
 "bundle of an object and its properties, such as §3. Lean then asks for the proofs\n"
 "that it does not find among your assumptions."
@@ -7962,7 +7976,7 @@ msgstr ""
 #. §5: `A`
 #. §6: `intro A`
 #. §7: `intro S E`
-#: Game/Doc/Tactics.lean:60
+#: Game/Doc/Tactics.lean:63
 msgid "§0 proves a goal of the form §1 by assuming §2 under the name §3. For a goal\n"
 "§4 it fixes an arbitrary §5: §6. Several at once: §7."
 msgstr ""
@@ -7976,7 +7990,7 @@ msgstr ""
 #. §6: `i ≤ n`
 #. §7: `h : i + 1 ≤ n`
 #. §8: `i + 1 ≠ i`
-#: Game/Doc/Tactics.lean:90
+#: Game/Doc/Tactics.lean:93
 msgid "§0 proves a goal that is a statement about natural numbers built from §1, §2, §3,\n"
 "§4 and §5, using the assumptions of that kind that it finds. For example it proves\n"
 "§6 when §7 is among the assumptions, and it proves §8."
@@ -7991,7 +8005,7 @@ msgstr ""
 #. §6: `induction n with n ih`
 #. §7: `0`
 #. §8: `n + 1`
-#: Game/Doc/Tactics.lean:45
+#: Game/Doc/Tactics.lean:48
 msgid "§0 proves a statement about every list §1: first for the empty\n"
 "list §2, then for §3, where the statement for §4 is available as the assumption\n"
 "§5. For a number, §6 gives the cases §7 and §8."
@@ -8000,17 +8014,20 @@ msgstr ""
 #. §0: `nth_rewrite 2 [h]`
 #. §1: `rw [h]`
 #. §2: `h`
-#. §3: `A * 1 = A`
-#. §4: `nth_rewrite 2 [← mul_one A]`
-#. §5: `A`
-#. §6: `nth_rewrite 1 3 [h]`
-#. §7: `at h2`
-#. §8: `rw`
-#: Game/Doc/Tactics.lean:26
-msgid "§0 rewrites like §1, but only at the second place where the\n"
-"expression found by §2 occurs, counting from the left through the whole goal: in\n"
-"§3, §4 changes only the §5 on the right. Several\n"
-"places may be listed, §6, and §7 works as for §8."
+#. §3: `h`
+#. §4: `A * 1 = A`
+#. §5: `nth_rewrite 2 [← mul_one A]`
+#. §6: `A`
+#. §7: `nth_rewrite 1 3 [h]`
+#. §8: `at h2`
+#. §9: `rw`
+#: Game/Doc/Tactics.lean:27
+msgid "§0 rewrites like §1, but only at the second place where §2 fits.\n"
+"Places are counted through the whole goal from left to right, a larger expression before\n"
+"the parts inside it; with several numbers, the first place chosen fixes what the letters\n"
+"in §3 stand for, and later places must match that. In\n"
+"§4, §5 changes only the §6 on the right. Several\n"
+"places may be listed, §7, and §8 works as for §9."
 msgstr ""
 
 #. §0: `rw [h]`
@@ -8039,12 +8056,24 @@ msgid "§0 rewrites the goal with the equation §1: it finds the first place whe
 "* §8 performs several rewrites in order.\n"
 "* §9 tells Lean which factors you mean when a rule fits in several places.\n"
 "* §10 rewrites the assumption §11 instead of the goal (Logic World shows this).\n"
-"* §12 changes only the second copy, when §13 would change them all.\n"
-"* §14 rewrites again and again until the rule no longer applies, here\n"
+"* From Pauli World level 4: §12 changes only the second copy, when\n"
+"  §13 would change them all.\n"
+"* From Pauli World level 4: §14 rewrites again and again until the rule no longer applies, here\n"
 "  until every bracket of a product stands on the right. Do not use it with a rule that\n"
 "  always applies again, such as §15: Lean then gives up only after a long wait.\n"
 "\n"
 "When all its rewrites are done, §16 closes the goal by itself if both sides have become identical."
+msgstr ""
+
+#. §0: `«{h2}»`
+#. §1: `«{K}»`
+#. §2: `«{L}»`
+#. §3: `dephase`
+#. §4: `dephase ρ`
+#. §5: `rw`
+#. §6: `ρ`
+#: Game/Levels/Channel/L04_DephaseTrace.lean:26
+msgid "§0 says that the map with the operators §1, §2 is §3. Use it backwards to replace §4 in the goal; §5 finds by itself for which §6 to use it."
 msgstr ""
 
 #. §0: `«{h1}»`
@@ -8082,7 +8111,7 @@ msgstr ""
 #. §1: `A = B`
 #. §2: `h`
 #. §3: `rw [h]`
-#: Game/Doc/Tactics.lean:39
+#: Game/Doc/Tactics.lean:42
 msgid "§0 sets the intermediate fact §1 as a new goal. Once you have proved\n"
 "it, the original goal returns with §2 among your assumptions, ready for §3."
 msgstr ""
@@ -8091,7 +8120,7 @@ msgstr ""
 #. §1: `P ∧ Q`
 #. §2: `P`
 #. §3: `Q`
-#: Game/Doc/Tactics.lean:73
+#: Game/Doc/Tactics.lean:76
 msgid "§0 splits a goal §1 into the two goals §2 and §3."
 msgstr ""
 
@@ -8115,7 +8144,7 @@ msgstr ""
 #. §5: `cases h with B hB`
 #. §6: `B`
 #. §7: `hB`
-#: Game/Doc/Tactics.lean:76
+#: Game/Doc/Tactics.lean:79
 msgid "§0 takes an assumption §1 apart into §2 and §3.\n"
 "For §4 use §5: it names the object §6 and puts what is known\n"
 "about it in §7."
@@ -8125,7 +8154,7 @@ msgstr ""
 #. §1: `Q`
 #. §2: `Q`
 #. §3: `apply thm`
-#: Game/Doc/Tactics.lean:66
+#: Game/Doc/Tactics.lean:69
 msgid "§0 uses a theorem of the form \"if … then §1\" backwards: when the goal is §2, it\n"
 "is replaced by what the theorem needs. If the theorem needs nothing, §3 closes the\n"
 "goal, and Lean fills in the operators and vectors the theorem speaks of."

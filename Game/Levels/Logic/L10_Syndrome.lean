@@ -31,8 +31,9 @@ Statement syndrome {n : Nat} : ∀ S F : Mat n, S * F = -(F * S) → ∀ ψ : Ve
   intro S F
   intro hF
   intro ψ hS
-  Hint (hidden := true) "Combine the two operators into one, so that `hF` can act on them."
+  Hint (hidden := true) "Combine the two operators into one, so that `{hF}` can act on them."
   rw [mulVec_mulVec, hF]
+  Hint (hidden := true) "Pull the sign out of the action, then separate the two operators again: `mulVec_mulVec` read from right to left."
   rw [neg_mulVec, ← mulVec_mulVec]
   rw [hS]
 

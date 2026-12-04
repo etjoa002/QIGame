@@ -32,18 +32,18 @@ Statement two_outcomes {n : Nat} (P Q : Mat n) (ψ : Vec n) (h : P + Q = 1) :
       ∧ ⟪ψ, P *ᵥ ψ⟫ + ⟪ψ, Q *ᵥ ψ⟫ = ⟪ψ, ψ⟫ := by
   constructor
   intro hP hPP
-  Hint "Move the `P` in the left slot to the right slot with `inner_mulVec_left`. It arrives as `Pᴴ`, which is `P` by `hP`. Then the two projectors combine into `P * P`, which is `P` by `hPP`."
-  Hint (hidden := true) "Type `rw [inner_mulVec_left, hP, mulVec_mulVec, hPP]`."
+  Hint "Move the `P` in the left slot to the right slot with `inner_mulVec_left`. It arrives as `Pᴴ`, which is `P` by `{hP}`. Then the two projectors combine into `P * P`, which is `P` by `{hPP}`."
+  Hint (hidden := true) "Type `rw [inner_mulVec_left, {hP}, mulVec_mulVec, {hPP}]`."
   Branch
     rw [inner_mulVec_left]
-    Hint "The next rule is `hP`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [hP]`."
+    Hint "The next rule is `{hP}`; three rules of this step are left."
+    Hint (hidden := true) "Type `rw [{hP}]`."
     rw [hP]
     Hint "The next rule is `mulVec_mulVec`; two rules of this step are left."
     Hint (hidden := true) "Type `rw [mulVec_mulVec]`."
     rw [mulVec_mulVec]
-    Hint "The next rule is `hPP`, the last of this step."
-    Hint (hidden := true) "Type `rw [hPP]`."
+    Hint "The next rule is `{hPP}`, the last of this step."
+    Hint (hidden := true) "Type `rw [{hPP}]`."
     rw [hPP]
   rw [inner_mulVec_left, hP, mulVec_mulVec, hPP]
   Hint "Second half. Go backwards: join the two overlaps into one, with the rule for a sum in the right slot read from right to left; then the two operators into one with `← add_mulVec`; and use `h`."

@@ -30,15 +30,15 @@ Statement check_GHZ {n i : Nat} (h : i + 1 ≤ n) :
     Hint (hidden := true) "Go on with `Z_site_zeros`. Type `rw [Z_site_zeros]`."
     rw [Z_site_zeros]
   rw [Z_site_zeros, Z_site_zeros]
-  Hint "On `|11…1⟩` each factor gives a sign. The inner factor acts on qubit `i + 1`, so level 5 needs `h`. Its sign passes the outer operator by `mulVec_neg`. The outer factor acts on qubit `i` and needs `h2`. Then two signs cancel."
-  Hint (hidden := true) "Type `rw [Z_site_ones h, mulVec_neg, Z_site_ones h2, neg_neg]`."
+  Hint "On `|11…1⟩` each factor gives a sign. The inner factor acts on qubit `i + 1`, so level 5 needs `h`. Its sign passes the outer operator by `mulVec_neg`. The outer factor acts on qubit `i` and needs `{h2}`. Then two signs cancel."
+  Hint (hidden := true) "Type `rw [Z_site_ones h, mulVec_neg, Z_site_ones {h2}, neg_neg]`."
   Branch
     rw [Z_site_ones h]
     Hint "The next rule is `mulVec_neg`; three rules of this step are left."
     Hint (hidden := true) "Type `rw [mulVec_neg]`."
     rw [mulVec_neg]
-    Hint "The next rule is `Z_site_ones h2`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [Z_site_ones h2]`."
+    Hint "The next rule is `Z_site_ones {h2}`; two rules of this step are left."
+    Hint (hidden := true) "Type `rw [Z_site_ones {h2}]`."
     rw [Z_site_ones h2]
     Hint "The next rule is `neg_neg`, the last of this step."
     Hint (hidden := true) "Type `rw [neg_neg]`."

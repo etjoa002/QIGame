@@ -26,7 +26,7 @@ Statement bell_correlation :
   have hS : (Z ⊗ Z)ᴴ = Z ⊗ Z
   Hint (hidden := true) "The adjoint of a tensor product is taken factor by factor with `adjoint_kron`, and `Z` is Hermitian by `Z_adjoint`."
   rw [adjoint_kron, Z_adjoint]
-  Hint (hidden := true) "Now use `error_orth` of level 8 with this check: give it `hS`, as level 8 gave `hS` to `eigen_orth`."
+  Hint (hidden := true) "Now use `error_orth` of level 8 with this check: give it `{hS}`, as level 8 gave `hS` to `eigen_orth`."
   apply error_orth hS
   rw [kron_mul, kron_mul, X_mul_Z, neg_kron]
   tidy

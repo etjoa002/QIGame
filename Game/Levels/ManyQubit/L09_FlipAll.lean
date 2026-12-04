@@ -26,12 +26,12 @@ Statement X_all_comm_check {n i : Nat} (h : i + 1 ≤ n) :
   Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
   have h2 : i ≤ n
   omega
-  Hint "Bring `tpow X n` next to the first `Z` by regrouping, pass it through with `tpow_anti_site h2 X_mul_Z`, move the sign out of the product, and regroup."
-  Hint (hidden := true) "Type `rw [← mul_assoc, tpow_anti_site h2 X_mul_Z, neg_mul, mul_assoc]`."
+  Hint "Bring `tpow X n` next to the first `Z` by regrouping, pass it through with `tpow_anti_site {h2} X_mul_Z`, move the sign out of the product, and regroup."
+  Hint (hidden := true) "Type `rw [← mul_assoc, tpow_anti_site {h2} X_mul_Z, neg_mul, mul_assoc]`."
   Branch
     rw [← mul_assoc]
-    Hint "The next rule is `tpow_anti_site h2 X_mul_Z`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [tpow_anti_site h2 X_mul_Z]`."
+    Hint "The next rule is `tpow_anti_site {h2} X_mul_Z`; three rules of this step are left."
+    Hint (hidden := true) "Type `rw [tpow_anti_site {h2} X_mul_Z]`."
     rw [tpow_anti_site h2 X_mul_Z]
     Hint "The next rule is `neg_mul`; two rules of this step are left."
     Hint (hidden := true) "Type `rw [neg_mul]`."

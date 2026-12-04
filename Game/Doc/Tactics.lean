@@ -14,8 +14,9 @@ TacticDoc rfl insert "rfl"
 * `rw [h1, h2, h3]` performs several rewrites in order.
 * `rw [mul_assoc X Z]` tells Lean which factors you mean when a rule fits in several places.
 * `rw [h1] at h2` rewrites the assumption `h2` instead of the goal (Logic World shows this).
-* `nth_rewrite 2 [h]` changes only the second copy, when `rw [h]` would change them all.
-* `repeat rw [mul_assoc]` rewrites again and again until the rule no longer applies, here
+* From Pauli World level 4: `nth_rewrite 2 [h]` changes only the second copy, when
+  `rw [h]` would change them all.
+* From Pauli World level 4: `repeat rw [mul_assoc]` rewrites again and again until the rule no longer applies, here
   until every bracket of a product stands on the right. Do not use it with a rule that
   always applies again, such as `add_comm`: Lean then gives up only after a long wait.
 
@@ -24,8 +25,10 @@ When all its rewrites are done, `rw` closes the goal by itself if both sides hav
 TacticDoc rw insert "rw [$,]"
 
 /--
-`nth_rewrite 2 [h]` rewrites like `rw [h]`, but only at the second place where the
-expression found by `h` occurs, counting from the left through the whole goal: in
+`nth_rewrite 2 [h]` rewrites like `rw [h]`, but only at the second place where `h` fits.
+Places are counted through the whole goal from left to right, a larger expression before
+the parts inside it; with several numbers, the first place chosen fixes what the letters
+in `h` stand for, and later places must match that. In
 `A * 1 = A`, `nth_rewrite 2 [← mul_one A]` changes only the `A` on the right. Several
 places may be listed, `nth_rewrite 1 3 [h]`, and `at h2` works as for `rw`.
 -/

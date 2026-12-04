@@ -23,6 +23,7 @@ Statement dephase_trace (ρ : Op) : trace (dephase ρ) = trace ρ := by
   cases dephase_kraus with K h
   cases h with L h
   cases h with h1 h2
+  Hint (hidden := true) "`{h2}` says that the map with the operators `{K}`, `{L}` is `dephase`. Use it backwards to replace `dephase ρ` in the goal; `rw` finds by itself for which `ρ` to use it."
   rw [← h2]
   Hint "The goal is the conclusion of level 2, `kraus_trace`. As in Logic World, applying the theorem replaces the goal by what the theorem needs."
   Hint (hidden := true) "Type `apply kraus_trace`."

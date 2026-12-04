@@ -29,10 +29,8 @@ Statement unitary_trace {n : Nat} (U ρ : Mat n) (h : Uᴴ * U = 1) : trace (U *
     rw [← mul_assoc]
   rw [trace_mul_comm, ← mul_assoc]
   Hint "The goal contains `Uᴴ * U`. Use the assumption `h`."
-  Hint (hidden := true) "Type `rw [h]`."
   rw [h]
   Hint "What is left is `trace (1 * ρ) = trace ρ`. The factor `1` is routine: use the tool of Two-Qubit World."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 end QI

@@ -34,8 +34,6 @@ Statement mixture_nonneg (a b p q : ℂ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hp : 0 �
   Hint "This goal is a product. A product is not negative if both factors are not negative: `apply mul_nonneg`. That leaves one goal for each factor."
   apply mul_nonneg
   exact hb
-  Hint "This number is not negative by one of your assumptions."
-  Hint (hidden := true) "Type `exact {hq}`."
   exact hq
 
 end QI

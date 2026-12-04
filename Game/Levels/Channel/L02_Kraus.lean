@@ -41,27 +41,10 @@ Statement kraus_trace {n : Nat} (K L ρ : Mat n) (h : Kᴴ * K + Lᴴ * L = 1) :
     Hint (hidden := true) "Type `rw [trace_mul_comm (L * ρ)]`."
     rw [trace_mul_comm (L * ρ)]
   rw [trace_add, trace_mul_comm, trace_mul_comm (L * ρ)]
-  Hint "The goal is `trace (Kᴴ * (K * ρ)) + trace (Lᴴ * (L * ρ)) = trace ρ`. Regroup both products."
-  Hint (hidden := true) "Type `rw [← mul_assoc, ← mul_assoc]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `← mul_assoc`, the last of this step."
-    Hint (hidden := true) "Type `rw [← mul_assoc]`."
-    rw [← mul_assoc]
   rw [← mul_assoc, ← mul_assoc]
   Hint "Now go backwards: join the two traces with `← trace_add`, and factor out `ρ` with `← add_mul`."
-  Hint (hidden := true) "Type `rw [← trace_add, ← add_mul]`."
-  Branch
-    rw [← trace_add]
-    Hint "The next rule is `← add_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [← add_mul]`."
-    rw [← add_mul]
   rw [← trace_add, ← add_mul]
-  Hint "The assumption `h` fits."
-  Hint (hidden := true) "Type `rw [h]`."
   rw [h]
-  Hint "What is left is `trace (1 * ρ) = trace ρ`. The factor `1` inside the trace is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 end QI

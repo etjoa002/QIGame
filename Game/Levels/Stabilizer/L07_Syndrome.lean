@@ -22,23 +22,19 @@ Statement syndrome_X1 : ∀ ψ : Vec (2 * 2 * 2),
     (Z ⊗ Z ⊗ (1 : Op)) *ᵥ ψ = ψ → ((1 : Op) ⊗ Z ⊗ Z) *ᵥ ψ = ψ →
     (Z ⊗ Z ⊗ (1 : Op)) *ᵥ ((X ⊗ (1 : Op) ⊗ (1 : Op)) *ᵥ ψ) = -((X ⊗ (1 : Op) ⊗ (1 : Op)) *ᵥ ψ)
     ∧ ((1 : Op) ⊗ Z ⊗ Z) *ᵥ ((X ⊗ (1 : Op) ⊗ (1 : Op)) *ᵥ ψ) = (X ⊗ (1 : Op) ⊗ (1 : Op)) *ᵥ ψ := by
-  Hint (hidden := true) "Introduce the state and the two assumptions. Call them `ψ`, `h1` and `h2`. Type `intro ψ h1 h2`."
   intro ψ h1 h2
-  Hint (hidden := true) "The goal is an `∧`. Split it. Type `constructor`."
   constructor
   Hint "The first check anticommutes with the error, so the theorem `syndrome` of Logic World gives the sign. Apply it."
   Hint (hidden := true) "Type `apply syndrome`."
   apply syndrome
   Hint (hidden := true) "Lean asks for the anticommutation relation of the first check with the error. You proved it in level 4. Type `exact ZZI_anti_X1`."
   exact ZZI_anti_X1
-  Hint (hidden := true) "Lean now asks for the fact that the first check fixes `ψ`, which is an assumption. Type `exact h1`."
   exact h1
   Hint "The second check commutes with the error. That is the case of the last level, `comm_fixed`."
   Hint (hidden := true) "Type `apply comm_fixed`."
   apply comm_fixed
   Hint (hidden := true) "The commutation relation of the second check with the error is `IZZ_comm_X1`, from level 4. Type `exact IZZ_comm_X1`."
   exact IZZ_comm_X1
-  Hint (hidden := true) "The second check fixes `ψ`, which is an assumption. Type `exact h2`."
   exact h2
 
 end QI

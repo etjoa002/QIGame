@@ -21,29 +21,10 @@ namespace QI
 
 /-- The GHZ state of any number of qubits is unchanged when every qubit is flipped. -/
 Statement X_all_GHZ (n : Nat) : tpow X n *ᵥ ghzState n = ghzState n := by
-  Hint (hidden := true) "Unfold the state on both sides with `ghzState_def`, and let the operator pass the number and the sum, as you did for the Bell state in Two-Qubit World. Type `rw [ghzState_def, mulVec_smul, mulVec_add]`."
-  Branch
-    rw [ghzState_def]
-    Hint (hidden := true) "Go on with `mulVec_smul`. Type `rw [mulVec_smul]`."
-    rw [mulVec_smul]
-    Hint (hidden := true) "Go on with `mulVec_add`. Type `rw [mulVec_add]`."
-    rw [mulVec_add]
+  Hint (hidden := true) "Unfold the state on both sides with `ghzState_def`, and let the operator pass the number and the sum, as you did for the Bell state in Two-Qubit World."
   rw [ghzState_def, mulVec_smul, mulVec_add]
-  Hint "Each term is a product state. Use the previous level twice, then the action of `X` on `ket0` and `ket1`."
-  Hint (hidden := true) "Type `rw [tpow_mulVec, tpow_mulVec, X_ket0, X_ket1]`."
-  Branch
-    rw [tpow_mulVec]
-    Hint "The next rule is `tpow_mulVec`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [tpow_mulVec]`."
-    rw [tpow_mulVec]
-    Hint "The next rule is `X_ket0`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [X_ket0]`."
-    rw [X_ket0]
-    Hint "The next rule is `X_ket1`, the last of this step."
-    Hint (hidden := true) "Type `rw [X_ket1]`."
-    rw [X_ket1]
+  Hint (hidden := true) "Each term is a product state. Use the previous level twice, then the action of `X` on `ket0` and `ket1`."
   rw [tpow_mulVec, tpow_mulVec, X_ket0, X_ket1]
-  Hint (hidden := true) "The two terms have exchanged places, and addition is commutative. Type `rw [add_comm]`."
   rw [add_comm]
 
 end QI

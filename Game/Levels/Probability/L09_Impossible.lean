@@ -19,39 +19,17 @@ namespace QI
 /-- If one of two outcomes has weight zero, the projector of the other leaves the vector unchanged. -/
 Statement certain_outcome {n : Nat} {P Q : Mat n} (ψ : Vec n) (h : P + Q = 1) (hQ : Qᴴ = Q)
     (hQQ : Q * Q = Q) (hq : ⟪ψ, Q *ᵥ ψ⟫ = 0) : P *ᵥ ψ = ψ := by
-  Hint (strict := true) "First show that `Q` sends the vector to zero. State `Q *ᵥ ψ = 0` as a fact `h0`."
+  Hint (strict := true) (hidden := true) "First show that `Q` sends the vector to zero. State `Q *ᵥ ψ = 0` as a fact `h0`."
   Hint (strict := true) (hidden := true) "Type `have h0 : Q *ᵥ ψ = 0`."
   have h0 : Q *ᵥ ψ = 0
   Hint "A vector is zero if its length is zero."
   Hint (hidden := true) "Type `apply inner_self_eq_zero`."
   apply inner_self_eq_zero
-  Hint "The goal is the squared length of `Q *ᵥ ψ`. Move the `Q` of the left slot to the right slot with `inner_mulVec_left`. There the two projectors combine into one, as in level 7."
-  Hint (hidden := true) "Type `rw [inner_mulVec_left, hQ, mulVec_mulVec, hQQ]`."
-  Branch
-    rw [inner_mulVec_left]
-    Hint "The next rule is `hQ`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [hQ]`."
-    rw [hQ]
-    Hint "The next rule is `mulVec_mulVec`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [mulVec_mulVec]`."
-    rw [mulVec_mulVec]
-    Hint "The next rule is `hQQ`, the last of this step."
-    Hint (hidden := true) "Type `rw [hQQ]`."
-    rw [hQQ]
   rw [inner_mulVec_left, hQ, mulVec_mulVec, hQQ]
-  Hint "This is the assumption that the outcome does not occur."
-  Hint (hidden := true) "Type `exact hq`."
   exact hq
-  Hint (strict := true) "Now state what `P + Q = 1` says about `ψ`, namely `(P + Q) *ᵥ ψ = ψ`, as a fact `e`."
+  Hint (strict := true) (hidden := true) "Now state what `P + Q = 1` says about `ψ`, namely `(P + Q) *ᵥ ψ = ψ`, as a fact `e`."
   Hint (strict := true) (hidden := true) "Type `have e : (P + Q) *ᵥ ψ = ψ`."
   have e : (P + Q) *ᵥ ψ = ψ
-  Hint "Use `h`. The identity does nothing."
-  Hint (hidden := true) "Type `rw [h, one_mulVec]`."
-  Branch
-    rw [h]
-    Hint "The next rule is `one_mulVec`, the last of this step."
-    Hint (hidden := true) "Type `rw [one_mulVec]`."
-    rw [one_mulVec]
   rw [h, one_mulVec]
   Hint "In `{e}`, let the sum act term by term with `add_mulVec`, use `{h0}`, and remove the `+ 0` with `add_zero`."
   Hint (hidden := true) "Type `rw [add_mulVec, {h0}, add_zero] at {e}`."
@@ -64,8 +42,6 @@ Statement certain_outcome {n : Nat} {P Q : Mat n} (ψ : Vec n) (h : P + Q = 1) (
     Hint (hidden := true) "Type `rw [add_zero] at {e}`."
     rw [add_zero] at e
   rw [add_mulVec, h0, add_zero] at e
-  Hint "`{e}` is the goal."
-  Hint (hidden := true) "Type `exact {e}`."
   exact e
 
 end QI

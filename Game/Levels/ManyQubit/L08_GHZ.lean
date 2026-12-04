@@ -18,44 +18,11 @@ namespace QI
 /-- Every neighbour check leaves the GHZ state unchanged. -/
 Statement check_GHZ {n i : Nat} (h : i + 1 ≤ n) :
     (site n i Z * site n (i + 1) Z) *ᵥ ghzState n = ghzState n := by
-  Branch
-    rw [ghzState_def]
-    Hint (strict := true) "This computation will need that qubit `i` is in the register, as well as qubit `i + 1`. State that now, under the name `h2`, then go on."
-    Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
-    rw [mulVec_smul]
-    Hint (strict := true) "This computation will need that qubit `i` is in the register, as well as qubit `i + 1`. State that now, under the name `h2`, then go on."
-    Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
-    rw [mulVec_add]
-    Hint (strict := true) "This computation will need that qubit `i` is in the register, as well as qubit `i + 1`. State that now, under the name `h2`, then go on."
-    Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
-    rw [← mulVec_mulVec]
-    Hint (strict := true) "This computation will need that qubit `i` is in the register, as well as qubit `i + 1`. State that now, under the name `h2`, then go on."
-    Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
-    rw [← mulVec_mulVec]
-    Hint (strict := true) "You began with the computation. Its last step needs that qubit `i` is in the register, as well as qubit `i + 1`. State that now, under the name `h2`."
-    Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
-    have h2 : i ≤ n
-  Hint (strict := true) "Both qubits of the check must be in the register. State under the name `h2` that qubit `i` is, as in level 4."
+  Hint (strict := true) (hidden := true) "Both qubits of the check must be in the register. State under the name `h2` that qubit `i` is, as in level 4."
   Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
   have h2 : i ≤ n
-  Hint (hidden := true) "The goal `i ≤ n` follows from `h` by arithmetic. Type `omega`."
   omega
   Hint "Unfold the state and let the operator pass the number and the sum, as in the last level of Induction World. Then let the two factors of the check act one after the other: `← mulVec_mulVec`, once for each term."
-  Hint (hidden := true) "Type `rw [ghzState_def, mulVec_smul, mulVec_add, ← mulVec_mulVec, ← mulVec_mulVec]`."
-  Branch
-    rw [ghzState_def]
-    Hint "The next rule is `mulVec_smul`; four rules of this step are left."
-    Hint (hidden := true) "Type `rw [mulVec_smul]`."
-    rw [mulVec_smul]
-    Hint "The next rule is `mulVec_add`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [mulVec_add]`."
-    rw [mulVec_add]
-    Hint "The next rule is `← mulVec_mulVec`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [← mulVec_mulVec]`."
-    rw [← mulVec_mulVec]
-    Hint "The next rule is `← mulVec_mulVec`, the last of this step."
-    Hint (hidden := true) "Type `rw [← mulVec_mulVec]`."
-    rw [← mulVec_mulVec]
   rw [ghzState_def, mulVec_smul, mulVec_add, ← mulVec_mulVec, ← mulVec_mulVec]
   Hint (hidden := true) "On `|00…0⟩` both factors of the check do nothing: use level 5, twice. Type `rw [Z_site_zeros, Z_site_zeros]`."
   Branch

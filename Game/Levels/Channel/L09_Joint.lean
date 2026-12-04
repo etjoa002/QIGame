@@ -35,27 +35,10 @@ Statement joint (ρ : Op) : CNOT * (ρ ⊗ P0) * CNOT =
     Hint (hidden := true) "Type `rw [mul_add]`."
     rw [mul_add]
   rw [CNOT_env, CNOT_def, add_mul, mul_add, mul_add]
-  Hint (hidden := true) "Four products of tensor products: use the mixed-product rule `kron_mul`, four times. Type `rw [kron_mul, kron_mul, kron_mul, kron_mul]`."
-  Branch
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [kron_mul, kron_mul, kron_mul, kron_mul]
-  Hint (hidden := true) "Two of the second factors are a product with `1`, namely `P0 * 1` and `P1 * X * 1`: routine. Type `tidy`."
   tidy
   Hint "The last term has `P1 * X * X` as its second factor. Move the bracket there and use `X_sq`. Give `mul_assoc` its three factors, so that it moves this bracket and no other."
-  Hint (hidden := true) "Type `rw [mul_assoc P1 X X, X_sq]`."
-  Branch
-    rw [mul_assoc P1 X X]
-    Hint "The next rule is `X_sq`, the last of this step."
-    Hint (hidden := true) "Type `rw [X_sq]`."
-    rw [X_sq]
   rw [mul_assoc P1 X X, X_sq]
-  Hint (hidden := true) "That leaves `P1 * 1`: routine again. Type `tidy`."
   tidy
 
 end QI

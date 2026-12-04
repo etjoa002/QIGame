@@ -39,14 +39,9 @@ namespace QI
 /-- For every boundary matrix $B$, the GHZ tensor on $n + 1$ qubits gives $\operatorname{tr}(B P_0)\,|00\cdots0\rangle + \operatorname{tr}(B P_1)\,|11\cdots1\rangle$. -/
 Statement ghz_vec_boundary (n : Nat) : ∀ B : Mat 2,
     mpsVec ghz n B = trace (B * P0) • kpow ket0 n + trace (B * P1) • kpow ket1 n := by
-  Branch
-    intro B
-    Hint "You fixed the boundary matrix before the induction. The induction hypothesis would then hold for this one matrix only, and the step needs it for two others. Take the line back with *Retry* and start with the induction."
-    induction n with n ih
-  Hint "Induction on `n`: first one qubit, then one qubit more. Leave the `∀` closed for now."
+  Hint (hidden := true) "Induction on `n`: first one qubit, then one qubit more. Leave the `∀` closed for now."
   Hint (hidden := true) "Type `induction n with n ih`."
   induction n with n ih
-  Hint "One qubit. The goal starts with `∀ B`. Take an arbitrary boundary matrix: `intro B`."
   intro B
   Hint "Unfold the two product states on one qubit with `kpow_zero`. What is left is level 1, `ghz_one_site`."
   Hint (hidden := true) "Type `rw [kpow_zero, kpow_zero, ghz_one_site]`."
@@ -59,8 +54,6 @@ Statement ghz_vec_boundary (n : Nat) : ∀ B : Mat 2,
     Hint (hidden := true) "Type `rw [ghz_one_site]`."
     rw [ghz_one_site]
   rw [kpow_zero, kpow_zero, ghz_one_site]
-  Hint "One qubit more. Take an arbitrary boundary matrix again."
-  Hint (hidden := true) "Type `intro B`."
   intro B
   Hint "Split the vector into its two branches with `ghz_step`, and use `{ih}` once for each branch. Lean takes `P0 * {B}` for the boundary matrix in the first and `P1 * {B}` in the second."
   Hint (hidden := true) "Type `rw [ghz_step, {ih}, {ih}]`."
@@ -87,8 +80,6 @@ Statement ghz_vec_boundary (n : Nat) : ∀ B : Mat 2,
     Hint (hidden := true) "Type `rw [trace_same P1_sq]`."
     rw [trace_same P1_sq]
   rw [trace_same P0_sq, trace_diff P1_mul_P0, trace_diff P0_mul_P1, trace_same P1_sq]
-  Hint "The terms `0 • …` are routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "First move both numbers out of the tensor products with `smul_kprod`. Then write both product states on the right with `kpow_succ`, by which `kpow ket0 (n + 1)` is `kpow ket0 n ⊗ᵥ ket0`."
   Hint (hidden := true) "Type `rw [smul_kprod, smul_kprod, kpow_succ, kpow_succ]`."

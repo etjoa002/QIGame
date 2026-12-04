@@ -30,10 +30,7 @@ namespace QI
 Statement two_outcomes {n : Nat} (P Q : Mat n) (ψ : Vec n) (h : P + Q = 1) :
     (Pᴴ = P → P * P = P → ⟪P *ᵥ ψ, P *ᵥ ψ⟫ = ⟪ψ, P *ᵥ ψ⟫)
       ∧ ⟪ψ, P *ᵥ ψ⟫ + ⟪ψ, Q *ᵥ ψ⟫ = ⟪ψ, ψ⟫ := by
-  Hint (hidden := true) "The goal is an \"and\". Split it. Type `constructor`."
   constructor
-  Hint "The first half begins with two arrows: it holds if `P` is Hermitian and equal to its own square. Assume both, under the names `hP` and `hPP`, as you assumed a premise in Logic World."
-  Hint (hidden := true) "Type `intro hP hPP`."
   intro hP hPP
   Hint "Move the `P` in the left slot to the right slot with `inner_mulVec_left`. It arrives as `Pᴴ`, which is `P` by `hP`. Then the two projectors combine into `P * P`, which is `P` by `hPP`."
   Hint (hidden := true) "Type `rw [inner_mulVec_left, hP, mulVec_mulVec, hPP]`."
@@ -60,7 +57,6 @@ Statement two_outcomes {n : Nat} (P Q : Mat n) (ψ : Vec n) (h : P + Q = 1) :
     Hint (hidden := true) "Type `rw [h]`."
     rw [h]
   rw [← inner_add_right, ← add_mulVec, h]
-  Hint (hidden := true) "The identity does nothing to a state: routine. Type `tidy`."
   tidy
 
 end QI

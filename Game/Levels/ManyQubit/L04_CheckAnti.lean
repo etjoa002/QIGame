@@ -27,38 +27,17 @@ namespace QI
 /-- A bit flip on qubit $i$ anticommutes with the check on qubits $i$ and $i + 1$. -/
 Statement check_anti {n i : Nat} (h : i + 1 ≤ n) :
     site n i Z * site n (i + 1) Z * site n i X = -(site n i X * (site n i Z * site n (i + 1) Z)) := by
-  Branch
-    have h2 : i ≤ n
-    Hint (strict := true) "It follows from `h` by arithmetic."
-    Hint (strict := true) (hidden := true) "Type `omega`."
-    omega
-    Hint (strict := true) "You stated the second fact first. The first is still needed: the two qubits of the check are different. State it under a new name, for example `hne`."
-    Hint (strict := true) (hidden := true) "Type `have hne : i + 1 ≠ i`."
-    have h1 : i + 1 ≠ i
-  Hint (strict := true) "The two qubits of the check are different. State this as a fact: `have h1 : i + 1 ≠ i`."
+  Hint (strict := true) (hidden := true) "The two qubits of the check are different. State this as a fact: `have h1 : i + 1 ≠ i`."
   Hint (strict := true) (hidden := true) "Type `have h1 : i + 1 ≠ i`."
   have h1 : i + 1 ≠ i
   Hint "The goal is now this statement about numbers. `omega` proves it."
   omega
-  Hint (strict := true) "Qubit `i` is in the register, because qubit `i + 1` is. State it under the name `h2`."
+  Hint (strict := true) (hidden := true) "Qubit `i` is in the register, because qubit `i + 1` is. State it under the name `h2`."
   Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
   have h2 : i ≤ n
   Hint "It follows from `h` by arithmetic."
-  Hint (hidden := true) "Type `omega`."
   omega
   Hint "Bring `X` next to the `Z` on its own qubit: regroup the left side to the right, exchange the operators on the two different qubits with `site_comm {h1}`, and regroup both sides to the left, so that each begins with the two operators on qubit `i`."
-  Hint (hidden := true) "Type `rw [mul_assoc, site_comm {h1}, ← mul_assoc, ← mul_assoc]`."
-  Branch
-    rw [mul_assoc]
-    Hint "The next rule is `site_comm {h1}`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [site_comm {h1}]`."
-    rw [site_comm h1]
-    Hint "The next rule is `← mul_assoc`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [← mul_assoc]`."
-    rw [← mul_assoc]
-    Hint "The next rule is `← mul_assoc`, the last of this step."
-    Hint (hidden := true) "Type `rw [← mul_assoc]`."
-    rw [← mul_assoc]
   rw [mul_assoc, site_comm h1, ← mul_assoc, ← mul_assoc]
   Hint "The right side contains `site n i X * site n i Z`. Level 3 turns it into minus the product in the other order: use `same_anti {h2}`. Then move the sign out of the product and cancel the two signs."
   Hint (hidden := true) "Type `rw [same_anti {h2}, neg_mul, neg_neg]`."

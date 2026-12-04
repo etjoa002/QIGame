@@ -26,21 +26,8 @@ namespace QI
 /-- The two checks of the three-qubit code commute. -/
 Statement ZZI_comm_IZZ : (Z ⊗ Z ⊗ (1 : Op)) * ((1 : Op) ⊗ Z ⊗ Z) = ((1 : Op) ⊗ Z ⊗ Z) * (Z ⊗ Z ⊗ (1 : Op)) := by
   Hint "Each side needs the mixed-product rule twice."
-  Hint (hidden := true) "Type `rw [kron_mul, kron_mul, kron_mul, kron_mul]`."
-  Branch
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [kron_mul, kron_mul, kron_mul, kron_mul]
   Hint "Qubit by qubit, the two sides differ only by factors of `1`. Removing them is routine: use the tool of Two-Qubit World."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 end QI

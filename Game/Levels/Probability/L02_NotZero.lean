@@ -16,11 +16,8 @@ namespace QI
 
 /-- A normalised vector is not the zero vector. -/
 Statement ne_zero_of_norm {n : Nat} (ψ : Vec n) (h : ⟪ψ, ψ⟫ = 1) : ψ ≠ 0 := by
-  Hint "Assume that `ψ` is the zero vector. Call the assumption `h0`."
-  Hint (hidden := true) "Type `intro h0`."
   intro h0
   Hint "Aim at `0 = 1` again."
-  Hint (hidden := true) "Type `apply zero_ne_one`."
   apply zero_ne_one
   Hint "Write the `1` as `⟪ψ, ψ⟫` with `← h`, put the zero vector for `ψ` with `{h0}`, and use `inner_zero_right`."
   Hint (hidden := true) "Type `rw [← h, {h0}, inner_zero_right]`."

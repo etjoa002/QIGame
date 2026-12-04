@@ -20,30 +20,7 @@ namespace QI
 
 /-- A bit flip on the control before the gate is a bit flip on both qubits after it. -/
 Statement CNOT_X : CNOT * (X ⊗ 1) = (X ⊗ X) * CNOT := by
-  Hint "Unfold the gate. On the left side the gate is the first factor, so its sum is expanded with `add_mul`; on the right side it is the second factor, which needs `mul_add`."
-  Hint (hidden := true) "Type `rw [CNOT_def, add_mul, mul_add]`."
-  Branch
-    rw [CNOT_def]
-    Hint "The next rule is `add_mul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [add_mul]`."
-    rw [add_mul]
-    Hint "The next rule is `mul_add`, the last of this step."
-    Hint (hidden := true) "Type `rw [mul_add]`."
-    rw [mul_add]
   rw [CNOT_def, add_mul, mul_add]
-  Hint "Use the mixed-product rule on all four terms."
-  Hint (hidden := true) "Type `rw [kron_mul, kron_mul, kron_mul, kron_mul]`."
-  Branch
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [kron_mul, kron_mul, kron_mul, kron_mul]
   Hint "On the right side, move `X` past the projectors, and simplify `X * X`."
   Hint (hidden := true) "Type `rw [X_mul_P0, X_mul_P1, X_sq]`."
@@ -56,10 +33,8 @@ Statement CNOT_X : CNOT * (X ⊗ 1) = (X ⊗ X) * CNOT := by
     Hint (hidden := true) "Type `rw [X_sq]`."
     rw [X_sq]
   rw [X_mul_P0, X_mul_P1, X_sq]
-  Hint "The factors `1` are routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
-  Hint "Both sides have the same two terms in opposite order, so the goal is a case of the rule `add_comm : A + B = B + A`. A rule that holds for any `A` and `B` can be applied: `apply add_comm` lets Lean find `A` and `B`. The rule has no conditions, so nothing is left to prove."
+  Hint (hidden := true) "Both sides have the same two terms in opposite order, so the goal is a case of the rule `add_comm : A + B = B + A`. A rule that holds for any `A` and `B` can be applied: `apply add_comm` lets Lean find `A` and `B`. The rule has no conditions, so nothing is left to prove."
   apply add_comm
 
 end QI

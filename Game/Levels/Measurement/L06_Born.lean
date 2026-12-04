@@ -39,25 +39,11 @@ Statement born_half : ⟪ketp, P0 *ᵥ ketp⟫ = c * c := by
     Hint (hidden := true) "Type `rw [P0_ket1]`."
     rw [P0_ket1]
   rw [ketp_def, mulVec_smul, mulVec_add, P0_ket0, P0_ket1]
-  Hint (hidden := true) "The term with `ket1` has become the zero vector. Removing it is routine. Type `tidy`."
   tidy
-  Hint (hidden := true) "The goal is `⟪c • (ket0 + ket1), c • ket0⟫ = c * c`. Pull the two numbers out as in level 3, with `inner_smul_right`, `inner_smul_left` and `conj_c`, and expand the sum in the left slot with `inner_add_left`. Type `rw [inner_smul_right, inner_smul_left, conj_c, inner_add_left]`."
-  Branch
-    rw [inner_smul_right]
-    Hint (hidden := true) "Go on with `inner_smul_left`. Type `rw [inner_smul_left]`."
-    rw [inner_smul_left]
-    Hint (hidden := true) "Go on with `conj_c`. Type `rw [conj_c]`."
-    rw [conj_c]
-    Hint (hidden := true) "Go on with `inner_add_left`. Type `rw [inner_add_left]`."
-    rw [inner_add_left]
+  Hint (hidden := true) "The goal is `⟪c • (ket0 + ket1), c • ket0⟫ = c * c`. Pull the two numbers out as in level 3, with `inner_smul_right`, `inner_smul_left` and `conj_c`, and expand the sum in the left slot with `inner_add_left`."
   rw [inner_smul_right, inner_smul_left, conj_c, inner_add_left]
-  Hint (hidden := true) "Put in the two overlaps of basis states: `⟪ket0, ket0⟫` and `⟪ket1, ket0⟫`, from level 1. Type `rw [inner_ket0_ket0, inner_ket1_ket0]`."
-  Branch
-    rw [inner_ket0_ket0]
-    Hint (hidden := true) "Go on with `inner_ket1_ket0`. Type `rw [inner_ket1_ket0]`."
-    rw [inner_ket1_ket0]
+  Hint (hidden := true) "Put in the two overlaps of basis states: `⟪ket0, ket0⟫` and `⟪ket1, ket0⟫`, from level 1."
   rw [inner_ket0_ket0, inner_ket1_ket0]
-  Hint (hidden := true) "The bracket is `1 + 0`, and then a factor `1` is left: routine. Type `tidy`."
   tidy
 
 end QI

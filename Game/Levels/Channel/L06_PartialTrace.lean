@@ -36,7 +36,6 @@ Statement ptrace_prod {m n : Nat} (ρ : Mat m) (σ : Mat n) (h : trace σ = 1) :
     Hint (hidden := true) "Type `rw [h]`."
     rw [h]
   rw [ptrace_kron, h]
-  Hint (hidden := true) "The goal is `1 • ρ = ρ`. A factor `1` in front of an operator is routine. Type `tidy`."
   tidy
 
 end QI

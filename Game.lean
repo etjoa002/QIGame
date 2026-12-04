@@ -32,7 +32,7 @@ needs Induction World and Stabilizer Code World. Probability World needs Measure
 
 **Hints.** A new move is shown in full, with the exact line behind the button *Next hint*.
 A move you have made before gets a pointer at most, and routine steps get none. The last
-level of a world is left to you, with at most a hidden pointer at the decisive step.
+level of a world is left to you, with hidden pointers only at the decisive steps.
 
 **If you know the earlier material.** The game opens a world only when the worlds before
 it are finished. Under *Game Rules* in the menu you can change the setting from *regular*

@@ -32,22 +32,16 @@ namespace QI
 /-- A phase flip on one qubit of the register leaves $|00\cdots0\rangle$ unchanged and changes the sign of $|11\cdots1\rangle$. -/
 Statement Z_site_both {n i : Nat} (h : i ≤ n) :
     site n i Z *ᵥ kpow ket0 n = kpow ket0 n ∧ site n i Z *ᵥ kpow ket1 n = -kpow ket1 n := by
-  Hint "Two statements joined by \"and\": split them with `constructor`."
   constructor
   Hint "First `|00…0⟩`. The goal has the form of the conclusion of `site_fix`. Apply that rule."
   Hint (hidden := true) "Type `apply site_fix`."
   apply site_fix
   Hint "What remains is how `Z` acts on `ket0`, a fact from Two-Qubit World."
-  Hint (hidden := true) "Type `exact Z_ket0`."
   exact Z_ket0
   Hint "Now `|11…1⟩`. The goal has the form of the conclusion of `site_flip`. Apply that rule."
   Hint (hidden := true) "Type `apply site_flip`."
   apply site_flip
-  Hint "The first goal is that `i` is a qubit of the register. This is the assumption `h`."
-  Hint (hidden := true) "Type `exact h`."
   exact h
-  Hint "The second goal is how `Z` acts on `ket1`, a fact from Two-Qubit World."
-  Hint (hidden := true) "Type `exact Z_ket1`."
   exact Z_ket1
 
 /-- A phase flip on one qubit leaves `|00…0⟩` unchanged. -/

@@ -23,23 +23,7 @@ namespace QI
 Statement fixed_add {n : Nat} (S : Mat n) (ψ φ : Vec n) (a b : ℂ) (hψ : S *ᵥ ψ = ψ) (hφ : S *ᵥ φ = φ) :
     S *ᵥ (a • ψ + b • φ) = a • ψ + b • φ := by
   Hint "Let `S` act on each term with `mulVec_add`, and move the two numbers out with `mulVec_smul`."
-  Hint (hidden := true) "Type `rw [mulVec_add, mulVec_smul, mulVec_smul]`."
-  Branch
-    rw [mulVec_add]
-    Hint "The next rule is `mulVec_smul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [mulVec_smul]`."
-    rw [mulVec_smul]
-    Hint "The next rule is `mulVec_smul`, the last of this step."
-    Hint (hidden := true) "Type `rw [mulVec_smul]`."
-    rw [mulVec_smul]
   rw [mulVec_add, mulVec_smul, mulVec_smul]
-  Hint "Now use the two assumptions."
-  Hint (hidden := true) "Type `rw [hψ, hφ]`."
-  Branch
-    rw [hψ]
-    Hint "The next rule is `hφ`, the last of this step."
-    Hint (hidden := true) "Type `rw [hφ]`."
-    rw [hφ]
   rw [hψ, hφ]
 
 end QI

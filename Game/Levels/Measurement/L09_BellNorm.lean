@@ -17,10 +17,9 @@ namespace QI
 
 /-- The Bell state is normalised. -/
 Statement Phi_norm : ⟪Phi, Phi⟫ = 1 := by
-  Hint (hidden := true) "Unfold `Phi`. Type `rw [Phi_def]`."
+  Hint (hidden := true) "Unfold `Phi`."
   rw [Phi_def]
   Hint "The goal is the conclusion of level 3, `super_norm`, with `|00⟩` for `u` and `|11⟩` for `v`. Apply it."
-  Hint (hidden := true) "Type `apply super_norm`."
   apply super_norm
   Hint "It asks for four overlaps of product states. The first is `|00⟩` with itself. Factorise it with `inner_kprod` and put in the overlap of `ket0` with itself."
   Hint (hidden := true) "Type `rw [inner_kprod, inner_ket0_ket0]`."
@@ -30,28 +29,12 @@ Statement Phi_norm : ⟪Phi, Phi⟫ = 1 := by
     Hint (hidden := true) "Type `rw [inner_ket0_ket0]`."
     rw [inner_ket0_ket0]
   rw [inner_kprod, inner_ket0_ket0]
-  Hint (hidden := true) "`1 * 1 = 1` is routine. Type `tidy`."
   tidy
-  Hint (hidden := true) "The second overlap is `|11⟩` with itself: factorise it with `inner_kprod` and put in the overlap of `ket1` with itself. Type `rw [inner_kprod, inner_ket1_ket1]`."
-  Branch
-    rw [inner_kprod]
-    Hint (hidden := true) "Go on with `inner_ket1_ket1`. Type `rw [inner_ket1_ket1]`."
-    rw [inner_ket1_ket1]
+  Hint (hidden := true) "The second overlap is `|11⟩` with itself: factorise it with `inner_kprod` and put in the overlap of `ket1` with itself."
   rw [inner_kprod, inner_ket1_ket1]
   tidy
-  Hint (hidden := true) "The third overlap is `|00⟩` with `|11⟩`: factorise it with `inner_kprod`. Both factors are `⟪ket0, ket1⟫`, which is zero. Type `rw [inner_kprod, inner_ket0_ket1]`."
-  Branch
-    rw [inner_kprod]
-    Hint (hidden := true) "Go on with `inner_ket0_ket1`. Type `rw [inner_ket0_ket1]`."
-    rw [inner_ket0_ket1]
   rw [inner_kprod, inner_ket0_ket1]
-  Hint (hidden := true) "`0 * 0 = 0` is routine. Type `tidy`."
   tidy
-  Hint (hidden := true) "The last overlap is `|11⟩` with `|00⟩`: factorise it with `inner_kprod` and put in `⟪ket1, ket0⟫`, which is zero. Type `rw [inner_kprod, inner_ket1_ket0]`."
-  Branch
-    rw [inner_kprod]
-    Hint (hidden := true) "Go on with `inner_ket1_ket0`. Type `rw [inner_ket1_ket0]`."
-    rw [inner_ket1_ket0]
   rw [inner_kprod, inner_ket1_ket0]
   tidy
 

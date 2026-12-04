@@ -17,8 +17,7 @@ and proved how an operator on every qubit acts on a product state,
 where `tpow X n` is $X$ on every qubit. Level 6 is in your list as `ghz_vec`. With it both
 facts carry over to the matrix product state. The GHZ state is the matrix product state of
 the tensor `ghz` on a ring, times $c$; and a flip of every qubit leaves that matrix
-product state unchanged. For the second statement you need `mulVec_add`, by which an operator acts on a
-sum term by term, and `add_comm : a + b = b + a`.
+product state unchanged.
 "
 
 namespace QI
@@ -26,40 +25,12 @@ namespace QI
 /-- The GHZ state is $c$ times the matrix product state of the GHZ tensor on a ring, and a flip of every qubit leaves that matrix product state unchanged. -/
 Statement ghz_mps (n : Nat) :
     ghzState n = c • mpsVec ghz n 1 ∧ tpow X n *ᵥ mpsVec ghz n 1 = mpsVec ghz n 1 := by
-  Hint "Two statements joined by \"and\". Split them with `constructor`."
   constructor
-  Hint "The GHZ state. Unfold it on the left, and use level 6 on the right."
-  Hint (hidden := true) "Type `rw [ghzState_def, ghz_vec]`."
-  Branch
-    rw [ghzState_def]
-    Hint "The next rule is `ghz_vec`, the last of this step."
-    Hint (hidden := true) "Type `rw [ghz_vec]`."
-    rw [ghz_vec]
+  Hint (hidden := true) "The GHZ state. Unfold it on the left, and use level 6 on the right."
   rw [ghzState_def, ghz_vec]
-  Hint "The symmetry. Write the matrix product state as a vector of the register with `ghz_vec`. It occurs on both sides, and one rewrite replaces both."
-  Hint (hidden := true) "Type `rw [ghz_vec]`."
   rw [ghz_vec]
-  Hint "Let the operator act on each term with `mulVec_add`, and on each product state with `tpow_mulVec`."
-  Hint (hidden := true) "Type `rw [mulVec_add, tpow_mulVec, tpow_mulVec]`."
-  Branch
-    rw [mulVec_add]
-    Hint "The next rule is `tpow_mulVec`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [tpow_mulVec]`."
-    rw [tpow_mulVec]
-    Hint "The next rule is `tpow_mulVec`, the last of this step."
-    Hint (hidden := true) "Type `rw [tpow_mulVec]`."
-    rw [tpow_mulVec]
   rw [mulVec_add, tpow_mulVec, tpow_mulVec]
-  Hint "Flip the two basis states with `X_ket0` and `X_ket1`."
-  Hint (hidden := true) "Type `rw [X_ket0, X_ket1]`."
-  Branch
-    rw [X_ket0]
-    Hint "The next rule is `X_ket1`, the last of this step."
-    Hint (hidden := true) "Type `rw [X_ket1]`."
-    rw [X_ket1]
   rw [X_ket0, X_ket1]
-  Hint "The two terms have changed places."
-  Hint (hidden := true) "Type `rw [add_comm]`."
   rw [add_comm]
 
 end QI

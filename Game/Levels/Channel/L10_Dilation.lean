@@ -32,65 +32,24 @@ namespace QI
 Statement dilation :
     ∃ σ : Op, σᴴ = σ ∧ σ * σ = σ ∧ trace σ = 1 ∧
       ∀ ρ : Op, tr₂ (CNOT * (ρ ⊗ σ) * CNOTᴴ) = dephase ρ := by
-  Hint "Supply the state of the environment. It is the one on the second factor in `CNOT_env` of level 8."
-  Hint (hidden := true) "Type `use P0`."
+  Hint (hidden := true) "Supply the state of the environment. It is the one on the second factor in `CNOT_env` of level 8."
   use P0
-  Hint (hidden := true) "Four statements are joined by \"and\". Split off the first. Type `constructor`."
   constructor
-  Hint (hidden := true) "The first statement says that this state is Hermitian. That is a rule you own. Type `exact P0_adjoint`."
   exact P0_adjoint
-  Hint (hidden := true) "Three statements remain, joined by \"and\". Split off the next. Type `constructor`."
   constructor
-  Hint (hidden := true) "This statement says that the state equals its own square, a rule you own. Type `exact P0_sq`."
   exact P0_sq
-  Hint (hidden := true) "Two statements remain, joined by \"and\". Split off the next. Type `constructor`."
   constructor
-  Hint (hidden := true) "The trace of this state is one. Type `exact trace_P0`."
+  Hint (hidden := true) "The trace of this state is one."
   exact trace_P0
-  Hint (hidden := true) "The main claim remains, for every `ρ`. Fix one. Type `intro ρ`."
   intro ρ
-  Hint "Replace `CNOTᴴ` by `CNOT` and insert the joint state of level 9. The two results are `CNOT_adjoint` and `joint`."
-  Hint (hidden := true) "Type `rw [CNOT_adjoint, joint]`."
-  Branch
-    rw [CNOT_adjoint]
-    Hint "The next rule is `joint`, the last of this step."
-    Hint (hidden := true) "Type `rw [joint]`."
-    rw [joint]
+  Hint (hidden := true) "Replace `CNOTᴴ` by `CNOT` and insert the joint state of level 9. The two results are `CNOT_adjoint` and `joint`."
   rw [CNOT_adjoint, joint]
-  Hint "The partial trace of a sum of four terms: `ptrace_add`, once for each of the three plus signs."
-  Hint (hidden := true) "Type `rw [ptrace_add, ptrace_add, ptrace_add]`."
-  Branch
-    rw [ptrace_add]
-    Hint "The next rule is `ptrace_add`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [ptrace_add]`."
-    rw [ptrace_add]
-    Hint "The next rule is `ptrace_add`, the last of this step."
-    Hint (hidden := true) "Type `rw [ptrace_add]`."
-    rw [ptrace_add]
+  Hint (hidden := true) "The partial trace of a sum of four terms: `ptrace_add`, once for each of the three plus signs."
   rw [ptrace_add, ptrace_add, ptrace_add]
-  Hint (hidden := true) "Each term is a tensor product: use `ptrace_kron`, four times. Type `rw [ptrace_kron, ptrace_kron, ptrace_kron, ptrace_kron]`."
-  Branch
-    rw [ptrace_kron]
-    Hint (hidden := true) "Go on with `ptrace_kron`. Type `rw [ptrace_kron]`."
-    rw [ptrace_kron]
-    Hint (hidden := true) "Go on with `ptrace_kron`. Type `rw [ptrace_kron]`."
-    rw [ptrace_kron]
-    Hint (hidden := true) "Go on with `ptrace_kron`. Type `rw [ptrace_kron]`."
-    rw [ptrace_kron]
   rw [ptrace_kron, ptrace_kron, ptrace_kron, ptrace_kron]
-  Hint (hidden := true) "Evaluate the four traces in the order in which they stand, with the four rules of the introduction. Type `rw [trace_P0, trace_P0_X, trace_P1_X, trace_P1]`."
-  Branch
-    rw [trace_P0]
-    Hint (hidden := true) "Go on with `trace_P0_X`. Type `rw [trace_P0_X]`."
-    rw [trace_P0_X]
-    Hint (hidden := true) "Go on with `trace_P1_X`. Type `rw [trace_P1_X]`."
-    rw [trace_P1_X]
-    Hint (hidden := true) "Go on with `trace_P1`. Type `rw [trace_P1]`."
-    rw [trace_P1]
+  Hint (hidden := true) "Evaluate the four traces in the order in which they stand, with the four rules of the introduction."
   rw [trace_P0, trace_P0_X, trace_P1_X, trace_P1]
-  Hint (hidden := true) "The populations carry the factor `1` and the coherences the factor `0`. Removing those factors, and the zero terms that result, is routine. Type `tidy`."
   tidy
-  Hint (hidden := true) "Unfold the definition of `dephase` and compare the two sides. Type `rw [dephase_def]`."
   rw [dephase_def]
 
 end QI

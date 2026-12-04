@@ -37,8 +37,6 @@ Statement dephase_kraus :
     ∃ K L : Op, Kᴴ * K + Lᴴ * L = 1 ∧ ∀ ρ : Op, K * ρ * Kᴴ + L * ρ * Lᴴ = dephase ρ := by
   Hint "Supply the two operators: `use P0, P1`."
   use P0, P1
-  Hint "The goal is an \"and\" of two statements. Split it."
-  Hint (hidden := true) "Type `constructor`."
   constructor
   Hint "First the condition on the Kraus operators. The projectors are Hermitian, square to themselves and add up to one. Use these facts in that order."
   Hint (hidden := true) "Type `rw [P0_adjoint, P1_adjoint, P0_sq, P1_sq, P0_add_P1]`."
@@ -57,8 +55,6 @@ Statement dephase_kraus :
     Hint (hidden := true) "Type `rw [P0_add_P1]`."
     rw [P0_add_P1]
   rw [P0_adjoint, P1_adjoint, P0_sq, P1_sq, P0_add_P1]
-  Hint "Now the map itself, for every `ρ`. Fix one."
-  Hint (hidden := true) "Type `intro ρ`."
   intro ρ
   Hint "Remove the adjoints and unfold the definition of `dephase`."
   Hint (hidden := true) "Type `rw [P0_adjoint, P1_adjoint, dephase_def]`."

@@ -41,7 +41,6 @@ Statement {d D : Nat} (A : Fin d → Mat D) (s t : Fin d) : wprod A [s, t] = A s
     rw [wprod_nil]
   rw [wprod_cons, wprod_nil]
   Hint "A factor `1` remains at the end. Removing it is routine: use the tool of Two-Qubit World."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 end QI

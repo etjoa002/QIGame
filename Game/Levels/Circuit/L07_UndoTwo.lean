@@ -32,18 +32,13 @@ namespace QI
 Statement bell_undo : (H ⊗ 1) * CNOT * (CNOT * (H ⊗ 1)) = 1 ∧
     CNOT * (H ⊗ 1) * ((H ⊗ 1) * CNOT) = 1 := by
   Hint "The goal is the conclusion of `inv_mul`, with `CNOT` for `A` and `H ⊗ 1` for `B`. Apply that theorem."
-  Hint (hidden := true) "Type `apply inv_mul`."
   apply inv_mul
-  Hint (hidden := true) "`inv_mul` asks that both gates square to one, as one statement with \"and\". Split it. Type `constructor`."
   constructor
   Hint (hidden := true) "The controlled-NOT squares to one. That is level 2. Type `exact CNOT_sq`."
   exact CNOT_sq
   Hint "`H ⊗ 1` squares to one. A tensor product squares to one when both factors do: that is `kron_sq`. Apply it."
-  Hint (hidden := true) "Type `apply kron_sq`."
   apply kron_sq
-  Hint (hidden := true) "The first factor is `H`, which squares to one. Type `exact H_sq`."
   exact H_sq
-  Hint (hidden := true) "The second factor is the identity, and `1 * 1 = 1` is routine. Type `tidy`."
   tidy
 
 end QI

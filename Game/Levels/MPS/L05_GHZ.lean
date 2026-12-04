@@ -27,20 +27,8 @@ namespace QI
 /-- In the GHZ state the configuration of all zeros has amplitude one, and a configuration that begins with a zero followed by a one has amplitude zero. -/
 Statement ghz_amp (n : Nat) (w : List (Fin 2)) :
     amp ghz (List.replicate (n + 1) 0) = 1 ∧ amp ghz (0 :: 1 :: w) = 0 := by
-  Branch
-    rw [amp_def]
-    Hint "You unfolded the first amplitude before splitting the goal. That does no harm. Split the goal now, or unfold the second amplitude first."
-    Hint (hidden := true) "Type `constructor`."
-    rw [amp_def]
-    Hint "Both amplitudes are unfolded. Split the goal. In each half the first rule of the step, `amp_def`, is then already done."
-    Hint (hidden := true) "Type `constructor`."
-    constructor
-    Hint (strict := true) "The first half asks for the trace of a product of `n + 1` copies of `ghz 0`. Level 4 computes that product; state what it gives as a fact `h`."
-    Hint (strict := true) (hidden := true) "Type `have h : wprod ghz (List.replicate (n + 1) 0) = ghz 0`."
-    have h : wprod ghz (List.replicate (n + 1) 0) = ghz 0
-  Hint (hidden := true) "The goal is an \"and\". Split it. Type `constructor`."
   constructor
-  Hint (strict := true) "First half. State as a fact `h` that the ordered product of `ghz` along `List.replicate (n + 1) 0` is `ghz 0`."
+  Hint (strict := true) (hidden := true) "First half. State as a fact `h` that the ordered product of `ghz` along `List.replicate (n + 1) 0` is `ghz 0`."
   Hint (strict := true) (hidden := true) "Type `have h : wprod ghz (List.replicate (n + 1) 0) = ghz 0`."
   have h : wprod ghz (List.replicate (n + 1) 0) = ghz 0
   Hint "This is level 4 for the tensor `ghz` and the index `0`. Apply `wprod_idem`."
@@ -83,7 +71,6 @@ Statement ghz_amp (n : Nat) (w : List (Fin 2)) :
     Hint (hidden := true) "Go on with `P0_mul_P1`. Type `rw [P0_mul_P1]`."
     rw [P0_mul_P1]
   rw [← mul_assoc, P0_mul_P1]
-  Hint "A product with zero is routine: `tidy` removes zeros as well as factors `1`."
   tidy
   Hint (hidden := true) "What remains is the trace of zero. Use `trace_zero`. Type `rw [trace_zero]`."
   rw [trace_zero]

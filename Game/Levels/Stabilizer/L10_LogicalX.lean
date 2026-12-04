@@ -30,46 +30,16 @@ Statement logicalX : ∃ L : Mat (2 * 2 * 2),
     ∧ L * ((1 : Op) ⊗ Z ⊗ Z) = ((1 : Op) ⊗ Z ⊗ Z) * L
     ∧ L *ᵥ (ket0 ⊗ᵥ ket0 ⊗ᵥ ket0) = ket1 ⊗ᵥ ket1 ⊗ᵥ ket1
     ∧ L *ᵥ (ket1 ⊗ᵥ ket1 ⊗ᵥ ket1) = ket0 ⊗ᵥ ket0 ⊗ᵥ ket0 := by
-  Branch
-    use X ⊗ X ⊗ X
-    constructor
-    Hint (strict := true) "You split first. This equation is the first half of level 8. Take `XXX_comm` apart to have its two halves as assumptions."
-    Hint (strict := true) (hidden := true) "Type `cases XXX_comm with h1 h2`."
-    cases XXX_comm with h1 h2
-    exact h1
-    Hint (strict := true) "`h1` and `h2` were assumptions of the first goal only. Take `XXX_comm` apart again; the rest then goes as on the main route."
-    Hint (strict := true) (hidden := true) "Type `cases XXX_comm with h1 h2`."
-    cases XXX_comm with h1 h2
-  Hint "Which operator exchanges `|000⟩` and `|111⟩`? Supply it."
-  Hint (hidden := true) "Type `use X ⊗ X ⊗ X`."
+  Hint (hidden := true) "Which operator exchanges `|000⟩` and `|111⟩`? Supply it."
   use X ⊗ X ⊗ X
-  Hint (strict := true) "The first two properties are the two halves of level 8. Take that result apart: `cases XXX_comm with h1 h2`."
+  Hint (strict := true) (hidden := true) "The first two properties are the two halves of level 8. Take that result apart: `cases XXX_comm with h1 h2`."
   cases XXX_comm with h1 h2
-  Hint (strict := true) (hidden := true) "With `h1` and `h2` among the assumptions, split off the first property. Type `constructor`."
   constructor
-  Hint (strict := true) (hidden := true) "The first property is the first half of level 8, now `h1`. Type `exact h1`."
   exact h1
-  Hint (hidden := true) "Split off the second property. Type `constructor`."
   constructor
-  Hint (hidden := true) "The second property is the second half of level 8, now `h2`. Type `exact h2`."
   exact h2
-  Hint (hidden := true) "Split the last two properties. Type `constructor`."
   constructor
-  Hint (hidden := true) "Let the three `X` act on `|000⟩`, factor by factor. Type `rw [kron_mulVec, kron_mulVec, X_ket0]`."
-  Branch
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `kron_mulVec`. Type `rw [kron_mulVec]`."
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `X_ket0`. Type `rw [X_ket0]`."
-    rw [X_ket0]
   rw [kron_mulVec, kron_mulVec, X_ket0]
-  Hint (hidden := true) "Now `|111⟩`: let the three `X` act on it, factor by factor. Type `rw [kron_mulVec, kron_mulVec, X_ket1]`."
-  Branch
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `kron_mulVec`. Type `rw [kron_mulVec]`."
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `X_ket1`. Type `rw [X_ket1]`."
-    rw [X_ket1]
   rw [kron_mulVec, kron_mulVec, X_ket1]
 
 end QI

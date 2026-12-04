@@ -30,51 +30,16 @@ namespace QI
 Statement XXX_comm :
     (X ⊗ X ⊗ X) * (Z ⊗ Z ⊗ (1 : Op)) = (Z ⊗ Z ⊗ (1 : Op)) * (X ⊗ X ⊗ X)
     ∧ (X ⊗ X ⊗ X) * ((1 : Op) ⊗ Z ⊗ Z) = ((1 : Op) ⊗ Z ⊗ Z) * (X ⊗ X ⊗ X) := by
-  Hint (hidden := true) "The goal is an `∧`. Split it. Type `constructor`."
   constructor
-  Hint (hidden := true) "First check. Multiply qubit by qubit. Type `rw [kron_mul, kron_mul, kron_mul, kron_mul]`."
-  Branch
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [kron_mul, kron_mul, kron_mul, kron_mul]
   Hint "The left side has `X * Z` on the first two qubits. After `X_mul_Z` it contains `-(Z * X) ⊗ -(Z * X)`. Move both signs out of that tensor product, the left one first with `neg_kron` and then the right one with `kron_neg`. In the other order `neg_kron` would act on the outer tensor product."
-  Hint (hidden := true) "Type `rw [X_mul_Z, neg_kron, kron_neg]`."
-  Branch
-    rw [X_mul_Z]
-    Hint "The next rule is `neg_kron`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [neg_kron]`."
-    rw [neg_kron]
-    Hint "The next rule is `kron_neg`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_neg]`."
-    rw [kron_neg]
   rw [X_mul_Z, neg_kron, kron_neg]
-  Hint (hidden := true) "Two signs in a row, and factors `1` on the third qubit: routine. Type `tidy`."
   tidy
   Hint "Second check. On the pair and on the single qubit the two operators anticommute, so the two signs cancel: that is `kron_anti_anti`. Apply it."
   Hint (hidden := true) "Type `apply kron_anti_anti`."
   apply kron_anti_anti
-  Hint "It asks first for the pair: `X ⊗ X` and `1 ⊗ Z` anticommute. Multiply qubit by qubit, exchange `X` and `Z` on the second qubit, and move the sign out of the tensor product with `kron_neg`."
-  Hint (hidden := true) "Type `rw [kron_mul, kron_mul, X_mul_Z, kron_neg]`."
-  Branch
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `X_mul_Z`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [X_mul_Z]`."
-    rw [X_mul_Z]
-    Hint "The next rule is `kron_neg`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_neg]`."
-    rw [kron_neg]
   rw [kron_mul, kron_mul, X_mul_Z, kron_neg]
-  Hint (hidden := true) "The two sides differ only by factors `1`: routine. Type `tidy`."
   tidy
-  Hint (hidden := true) "The last goal says that `X` and `Z` anticommute on the single qubit; that is `X_mul_Z`. Type `exact X_mul_Z`."
   exact X_mul_Z
 
 end QI

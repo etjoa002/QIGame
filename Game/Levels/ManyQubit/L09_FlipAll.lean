@@ -22,15 +22,9 @@ namespace QI
 /-- A flip of every qubit commutes with every neighbour check. -/
 Statement X_all_comm_check {n i : Nat} (h : i + 1 ≤ n) :
     tpow X n * (site n i Z * site n (i + 1) Z) = site n i Z * site n (i + 1) Z * tpow X n := by
-  Branch
-    rw [← mul_assoc]
-    Hint (strict := true) "To pass `tpow X n` through the first `Z` you need that qubit `i` is in the register. State it under the name `h2`."
-    Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
-    have h2 : i ≤ n
-  Hint (strict := true) "State under the name `h2` that qubit `i` is in the register."
+  Hint (strict := true) (hidden := true) "State under the name `h2` that qubit `i` is in the register."
   Hint (strict := true) (hidden := true) "Type `have h2 : i ≤ n`."
   have h2 : i ≤ n
-  Hint (hidden := true) "The goal `i ≤ n` follows from `h` by arithmetic. Type `omega`."
   omega
   Hint "Bring `tpow X n` next to the first `Z` by regrouping, pass it through with `tpow_anti_site h2 X_mul_Z`, move the sign out of the product, and regroup."
   Hint (hidden := true) "Type `rw [← mul_assoc, tpow_anti_site h2 X_mul_Z, neg_mul, mul_assoc]`."
@@ -47,18 +41,6 @@ Statement X_all_comm_check {n i : Nat} (h : i + 1 ≤ n) :
     rw [mul_assoc]
   rw [← mul_assoc, tpow_anti_site h2 X_mul_Z, neg_mul, mul_assoc]
   Hint "Now `tpow X n` stands before the second `Z`, on qubit `i + 1`, whose condition is `h`. Pass it through with the same rule. This time the new sign stands in the right factor of a product, so `mul_neg` moves it out; it cancels the first. Finish by regrouping the left side."
-  Hint (hidden := true) "Type `rw [tpow_anti_site h X_mul_Z, mul_neg, neg_neg, ← mul_assoc]`."
-  Branch
-    rw [tpow_anti_site h X_mul_Z]
-    Hint "The next rule is `mul_neg`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [mul_neg]`."
-    rw [mul_neg]
-    Hint "The next rule is `neg_neg`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [neg_neg]`."
-    rw [neg_neg]
-    Hint "The next rule is `← mul_assoc`, the last of this step."
-    Hint (hidden := true) "Type `rw [← mul_assoc]`."
-    rw [← mul_assoc]
   rw [tpow_anti_site h X_mul_Z, mul_neg, neg_neg, ← mul_assoc]
 
 end QI

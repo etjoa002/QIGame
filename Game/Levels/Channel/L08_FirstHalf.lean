@@ -21,22 +21,9 @@ namespace QI
 /-- The controlled-NOT gate applied from the left to $\rho \otimes P_0$. -/
 Statement CNOT_env (ρ : Op) : CNOT * (ρ ⊗ P0) = (P0 * ρ) ⊗ P0 + (P1 * ρ) ⊗ (P1 * X) := by
   Hint "Unfold the gate, distribute over its two terms with `add_mul`, and multiply factor by factor."
-  Hint (hidden := true) "Type `rw [CNOT_def, add_mul, kron_mul, kron_mul]`."
-  Branch
-    rw [CNOT_def]
-    Hint "The next rule is `add_mul`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [add_mul]`."
-    rw [add_mul]
-    Hint "The next rule is `kron_mul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [CNOT_def, add_mul, kron_mul, kron_mul]
-  Hint (hidden := true) "Write `X * P0` as `P1 * X` with `X_mul_P0`, as in level 5. Type `rw [X_mul_P0]`."
+  Hint (hidden := true) "Write `X * P0` as `P1 * X` with `X_mul_P0`, as in level 5."
   rw [X_mul_P0]
-  Hint (hidden := true) "The factor `1` in `1 * P0` is routine. Type `tidy`."
   tidy
 
 end QI

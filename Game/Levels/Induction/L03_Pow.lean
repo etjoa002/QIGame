@@ -33,8 +33,6 @@ Statement pow_add {k : Nat} (A : Mat k) (m n : Nat) : A ^ (m + n) = A ^ m * A ^ 
     Hint (hidden := true) "Type `rw [pow_zero]`."
     rw [pow_zero]
   rw [Nat.zero_add, pow_zero]
-  Hint "The zero power has become a factor `1` on the right side, which is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "The case `m + 1`. Bring the exponent to the form `(m + n) + 1` with `succ_add`."
   Hint (hidden := true) "Type `rw [succ_add]`."
@@ -50,8 +48,6 @@ Statement pow_add {k : Nat} (A : Mat k) (m n : Nat) : A ^ (m + n) = A ^ m * A ^ 
     Hint (hidden := true) "Type `rw [ih]`."
     rw [ih]
   rw [pow_succ', pow_succ', ih]
-  Hint "Only the brackets differ."
-  Hint (hidden := true) "Type `rw [mul_assoc]`."
   rw [mul_assoc]
 
 end QI

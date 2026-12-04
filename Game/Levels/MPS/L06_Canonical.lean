@@ -26,18 +26,12 @@ namespace QI
 /-- For a tensor in left-canonical form the map $M \mapsto \sum_s A_s M A_s^\dagger$ preserves the trace. -/
 Statement canonical {d D : Nat} (A : Fin d → Mat D) (hA : (∑ s, (A s)ᴴ * A s) = 1) (M : Mat D) :
     trace (∑ s, A s * M * (A s)ᴴ) = trace M := by
-  Hint (strict := true) "State the identity for this tensor as a fact `h`: the trace of `∑ s, A s * M * (A s)ᴴ` equals the trace of `(∑ s, (A s)ᴴ * A s) * M`. Keep the brackets around the sum on the right, so that `* M` stays outside it; without them Lean reads `M` into the sum, and the next step does not fit."
+  Hint (strict := true) (hidden := true) "State the identity for this tensor as a fact `h`: the trace of `∑ s, A s * M * (A s)ᴴ` equals the trace of `(∑ s, (A s)ᴴ * A s) * M`. Keep the brackets around the sum on the right, so that `* M` stays outside it; without them Lean reads `M` into the sum, and the next step does not fit."
   Hint (strict := true) (hidden := true) "Type `have h : trace (∑ s, A s * M * (A s)ᴴ) = trace ((∑ s, (A s)ᴴ * A s) * M)`."
   have h : trace (∑ s, A s * M * (A s)ᴴ) = trace ((∑ s, (A s)ᴴ * A s) * M)
   Hint (hidden := true) "This goal is `sum_cyclic` with the adjoints `(A s)ᴴ` as the second family. Apply it. Type `apply sum_cyclic`."
   apply sum_cyclic
-  Hint (strict := true) (hidden := true) "Use `h` to bring in the sum `∑ s, (A s)ᴴ * A s`, then replace that sum by `1` with the canonical condition `hA`. Type `rw [h, hA]`."
-  Branch
-    rw [h]
-    Hint (hidden := true) "Go on with `hA`. Type `rw [hA]`."
-    rw [hA]
   rw [h, hA]
-  Hint (hidden := true) "What remains is `trace (1 * M) = trace M`. The factor `1` is routine. Type `tidy`."
   tidy
 
 end QI

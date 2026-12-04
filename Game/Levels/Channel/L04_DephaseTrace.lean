@@ -21,20 +21,12 @@ Statement dephase_trace (ρ : Op) : trace (dephase ρ) = trace ρ := by
   Hint (strict := true) "Take the result of level 3 apart: `cases dephase_kraus with K h`."
   Hint (strict := true) (hidden := true) "Type `cases dephase_kraus with K h`."
   cases dephase_kraus with K h
-  Hint "`h` still begins with \"there exists\". Take it apart again, calling the operator `L` and the rest `h`."
-  Hint (hidden := true) "Type `cases h with L h`."
   cases h with L h
-  Hint "Now `h` is an \"and\". Split it into `h1` and `h2`."
-  Hint (hidden := true) "Type `cases h with h1 h2`."
   cases h with h1 h2
-  Hint "`h2` says that the map with the operators `K`, `L` is `dephase`. Use it backwards to replace `dephase ρ` in the goal; `rw` finds by itself for which `ρ` to use `h2`."
-  Hint (hidden := true) "Type `rw [← h2]`."
   rw [← h2]
   Hint "The goal is the conclusion of level 2, `kraus_trace`. As in Logic World, applying the theorem replaces the goal by what the theorem needs."
   Hint (hidden := true) "Type `apply kraus_trace`."
   apply kraus_trace
-  Hint "What it needs is the condition on the Kraus operators, which is `h1`."
-  Hint (hidden := true) "Type `exact h1`."
   exact h1
 
 end QI

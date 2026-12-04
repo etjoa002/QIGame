@@ -22,33 +22,7 @@ namespace QI
 
 /-- The controlled-NOT is its own inverse. -/
 Statement CNOT_sq : CNOT * CNOT = 1 := by
-  Hint "Unfold the gate and expand the product, as you expanded `(X + Z) * (X + Z)` in Pauli World. With `A = P0 ⊗ 1` and `B = P1 ⊗ X` this gives `A * A + B * A + (A * B + B * B)`."
-  Hint (hidden := true) "Type `rw [CNOT_def, mul_add, add_mul, add_mul]`."
-  Branch
-    rw [CNOT_def]
-    Hint "The next rule is `mul_add`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [mul_add]`."
-    rw [mul_add]
-    Hint "The next rule is `add_mul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [add_mul]`."
-    rw [add_mul]
-    Hint "The next rule is `add_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [add_mul]`."
-    rw [add_mul]
   rw [CNOT_def, mul_add, add_mul, add_mul]
-  Hint "Four products of tensor products. Use the mixed-product rule four times."
-  Hint (hidden := true) "Type `rw [kron_mul, kron_mul, kron_mul, kron_mul]`."
-  Branch
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
-    Hint "The next rule is `kron_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [kron_mul, kron_mul, kron_mul, kron_mul]
   Hint "Multiply the projectors. In the two outer terms a projector is squared; the two middle terms contain orthogonal projectors."
   Hint (hidden := true) "Type `rw [P0_sq, P1_sq, P1_mul_P0, P0_mul_P1]`."
@@ -64,11 +38,7 @@ Statement CNOT_sq : CNOT * CNOT = 1 := by
     Hint (hidden := true) "Type `rw [P0_mul_P1]`."
     rw [P0_mul_P1]
   rw [P0_sq, P1_sq, P1_mul_P0, P0_mul_P1]
-  Hint "Simplify `X * X`."
-  Hint (hidden := true) "Type `rw [X_sq]`."
   rw [X_sq]
-  Hint "The two middle terms are `0 ⊗ …`, and one factor is `1 * 1`. All of that is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "The goal is `P0 ⊗ 1 + P1 ⊗ 1 = 1`. Collect the two terms into `(P0 + P1) ⊗ 1` with `← add_kron`, and add the projectors."
   Hint (hidden := true) "Type `rw [← add_kron, P0_add_P1]`."
@@ -78,8 +48,6 @@ Statement CNOT_sq : CNOT * CNOT = 1 := by
     Hint (hidden := true) "Type `rw [P0_add_P1]`."
     rw [P0_add_P1]
   rw [← add_kron, P0_add_P1]
-  Hint "The goal is now the rule `one_kron_one` of Two-Qubit World itself. Hand it over."
-  Hint (hidden := true) "Type `exact one_kron_one`."
   exact one_kron_one
 
 end QI

@@ -41,11 +41,6 @@ Statement tpow_mulVec {k : Nat} (A : Mat k) (v : Vec k) (n : Nat) : tpow A n *áµ
     Hint (hidden := true) "Type `rw [kpow_succ]`."
     rw [kpow_succ]
   rw [tpow_succ, kpow_succ, kpow_succ]
-  Hint (hidden := true) "A tensor product acts on a tensor product: use `kron_mulVec`, then `ih`. Type `rw [kron_mulVec, ih]`."
-  Branch
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `ih`. Type `rw [ih]`."
-    rw [ih]
   rw [kron_mulVec, ih]
 
 end QI

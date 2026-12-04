@@ -17,13 +17,7 @@ namespace QI
 /-- The double layer of a chain is the double layer of the first site times that of the rest. -/
 Statement dbl_cons {d D : Nat} (A : Fin d → Mat D) (s : Fin d) (w : List (Fin d)) :
     dbl A (s :: w) = (A s ⊗ conj (A s)) * dbl A w := by
-  Hint (hidden := true) "Unfold `dbl` on both sides and peel off the first site. Type `rw [dbl_def, dbl_def, wprod_cons]`."
-  Branch
-    rw [dbl_def]
-    Hint (hidden := true) "Go on with `dbl_def`. Type `rw [dbl_def]`."
-    rw [dbl_def]
-    Hint (hidden := true) "Go on with `wprod_cons`. Type `rw [wprod_cons]`."
-    rw [wprod_cons]
+  Hint (hidden := true) "Unfold `dbl` on both sides and peel off the first site."
   rw [dbl_def, dbl_def, wprod_cons]
   Hint "Distribute `conj` over the product on the left. On the right stands a product of two tensor products: multiply it out site by site with the mixed-product rule."
   Hint (hidden := true) "Type `rw [conj_mul, kron_mul]`."

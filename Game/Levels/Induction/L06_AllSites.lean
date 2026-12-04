@@ -43,11 +43,6 @@ Statement tpow_mul {k : Nat} (A B : Mat k) (n : Nat) : tpow A n * tpow B n = tpo
     Hint (hidden := true) "Type `rw [tpow_succ]`."
     rw [tpow_succ]
   rw [tpow_succ, tpow_succ, tpow_succ]
-  Hint (hidden := true) "A product of two tensor products: use the mixed-product rule `kron_mul`, then `ih`. Type `rw [kron_mul, ih]`."
-  Branch
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `ih`. Type `rw [ih]`."
-    rw [ih]
   rw [kron_mul, ih]
 
 end QI

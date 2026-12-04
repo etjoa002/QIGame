@@ -44,12 +44,6 @@ Statement CNOT_table (v : Ket) :
     rw [add_mulVec]
   rw [CNOT_def, add_mulVec]
   Hint "Each term is a tensor product acting on a tensor product. Use `kron_mulVec` twice."
-  Hint (hidden := true) "Type `rw [kron_mulVec, kron_mulVec]`."
-  Branch
-    rw [kron_mulVec]
-    Hint "The next rule is `kron_mulVec`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_mulVec]`."
-    rw [kron_mulVec]
   rw [kron_mulVec, kron_mulVec]
   Hint "Now the projectors act on `ket0`."
   Hint (hidden := true) "Type `rw [P0_ket0, P1_ket0]`."
@@ -60,21 +54,8 @@ Statement CNOT_table (v : Ket) :
     rw [P1_ket0]
   rw [P0_ket0, P1_ket0]
   Hint "What is left is routine: `1` acting on `v`, a tensor product with the zero state, and a sum with zero."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "The control is on. Begin as in the first half."
-  Hint (hidden := true) "Type `rw [CNOT_def, add_mulVec, kron_mulVec, kron_mulVec]`."
-  Branch
-    rw [CNOT_def]
-    Hint "The next rule is `add_mulVec`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [add_mulVec]`."
-    rw [add_mulVec]
-    Hint "The next rule is `kron_mulVec`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [kron_mulVec]`."
-    rw [kron_mulVec]
-    Hint "The next rule is `kron_mulVec`, the last of this step."
-    Hint (hidden := true) "Type `rw [kron_mulVec]`."
-    rw [kron_mulVec]
   rw [CNOT_def, add_mulVec, kron_mulVec, kron_mulVec]
   Hint "The projectors act on `ket1`."
   Hint (hidden := true) "Type `rw [P0_ket1, P1_ket1]`."
@@ -85,7 +66,6 @@ Statement CNOT_table (v : Ket) :
     rw [P1_ket1]
   rw [P0_ket1, P1_ket1]
   Hint "The first term is `0 ⊗ᵥ …`. The rest is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 /-- With the control in `|0⟩` the controlled-NOT does nothing. -/

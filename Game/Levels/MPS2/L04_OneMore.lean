@@ -27,21 +27,6 @@ Statement ghz_step (n : Nat) (B : Mat 2) :
   Hint (hidden := true) "Type `rw [mpsVec_succ]`."
   rw [mpsVec_succ]
   Hint "Open the sum over the last qubit with `sum_two`, then replace the tensor by the projectors and `bket` by the basis vectors, as in level 1."
-  Hint (hidden := true) "Type `rw [sum_two, ghz_zero, ghz_one, bket_zero, bket_one]`."
-  Branch
-    rw [sum_two]
-    Hint "The next rule is `ghz_zero`; four rules of this step are left."
-    Hint (hidden := true) "Type `rw [ghz_zero]`."
-    rw [ghz_zero]
-    Hint "The next rule is `ghz_one`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [ghz_one]`."
-    rw [ghz_one]
-    Hint "The next rule is `bket_zero`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [bket_zero]`."
-    rw [bket_zero]
-    Hint "The next rule is `bket_one`, the last of this step."
-    Hint (hidden := true) "Type `rw [bket_one]`."
-    rw [bket_one]
   rw [sum_two, ghz_zero, ghz_one, bket_zero, bket_one]
 
 end QI

@@ -37,26 +37,14 @@ Statement amp_rotate {d D : Nat} (A : Fin d → Mat D) (s : Fin d) (w : List (Fi
     rw [amp_def]
   rw [amp_def, amp_def]
   Hint "Peel off `s` on the left with `wprod_cons` and move it to the back of the trace with `trace_mul_comm`."
-  Hint (hidden := true) "Type `rw [wprod_cons, trace_mul_comm]`."
-  Branch
-    rw [wprod_cons]
-    Hint "The next rule is `trace_mul_comm`, the last of this step."
-    Hint (hidden := true) "Type `rw [trace_mul_comm]`."
-    rw [trace_mul_comm]
   rw [wprod_cons, trace_mul_comm]
   Hint "On the right, split the joined chain with `wprod_append` from Induction World."
   Hint (hidden := true) "Type `rw [wprod_append]`."
   rw [wprod_append]
   Hint "The right side contains `wprod A [s]`. The list `[s]` is `s :: []`, a single site in front of the empty list. Reduce the product with the two rules of `wprod`, which leave `A s * 1`."
-  Hint (hidden := true) "`wprod_cons` peels off the site and leaves `A s * wprod A []`; `wprod_nil` turns the product along the empty list into `1`. Type `rw [wprod_cons, wprod_nil]`."
-  Branch
-    rw [wprod_cons]
-    Hint "The next rule is `wprod_nil`, the last of this step."
-    Hint (hidden := true) "Type `rw [wprod_nil]`."
-    rw [wprod_nil]
+  Hint (hidden := true) "`wprod_cons` peels off the site and leaves `A s * wprod A []`; `wprod_nil` turns the product along the empty list into `1`."
   rw [wprod_cons, wprod_nil]
   Hint "The factor `1` is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 end QI

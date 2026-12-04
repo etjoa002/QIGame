@@ -16,8 +16,6 @@ Statement ghz_vec (n : Nat) : mpsVec ghz n 1 = kpow ket0 n + kpow ket1 n := by
   Hint "Use level 5 for the boundary matrix `1`."
   Hint (hidden := true) "Type `rw [ghz_vec_boundary]`."
   rw [ghz_vec_boundary]
-  Hint "The factors `1` under the traces are routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "Both projectors have trace one."
   Hint (hidden := true) "Type `rw [trace_P0, trace_P1]`."
@@ -27,7 +25,6 @@ Statement ghz_vec (n : Nat) : mpsVec ghz n 1 = kpow ket0 n + kpow ket1 n := by
     Hint (hidden := true) "Type `rw [trace_P1]`."
     rw [trace_P1]
   rw [trace_P0, trace_P1]
-  Hint (hidden := true) "The factors `1` in front of the vectors are routine as well. Type `tidy`."
   tidy
 
 end QI

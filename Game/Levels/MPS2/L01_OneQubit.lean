@@ -49,12 +49,6 @@ Statement ghz_one_site (B : Mat 2) :
   Hint (hidden := true) "Type `rw [sum_two]`."
   rw [sum_two]
   Hint "Replace `ghz 0` and `ghz 1` by the projectors."
-  Hint (hidden := true) "Type `rw [ghz_zero, ghz_one]`."
-  Branch
-    rw [ghz_zero]
-    Hint "The next rule is `ghz_one`, the last of this step."
-    Hint (hidden := true) "Type `rw [ghz_one]`."
-    rw [ghz_one]
   rw [ghz_zero, ghz_one]
   Hint "Replace `bket 0` and `bket 1` by the basis vectors."
   Hint (hidden := true) "Type `rw [bket_zero, bket_one]`."

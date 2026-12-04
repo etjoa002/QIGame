@@ -41,7 +41,6 @@ Statement bellInv : Inverse (CNOT * (H ⊗ 1)) := by
   Hint (strict := true) "Take the result of level 6 apart into its two equations: `cases bell_undo with h1 h2`."
   cases bell_undo with h1 h2
   Hint "Both equations are among your assumptions. Propose the same gates in the opposite order, with `use`. Lean finds the two proofs itself."
-  Hint (hidden := true) "Type `use (H ⊗ 1) * CNOT`."
   use (H ⊗ 1) * CNOT
 
 end

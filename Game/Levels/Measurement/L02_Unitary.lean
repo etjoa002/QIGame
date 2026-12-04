@@ -25,11 +25,7 @@ Statement unitary_inner {n : Nat} (U : Mat n) (u v : Vec n) (h : Uᴴ * U = 1) :
     Hint (hidden := true) "Type `rw [mulVec_mulVec]`."
     rw [mulVec_mulVec]
   rw [inner_mulVec, mulVec_mulVec]
-  Hint "The left slot contains `Uᴴ * U`. Use `h`."
-  Hint (hidden := true) "Type `rw [h]`."
   rw [h]
-  Hint "The left slot now reads `1 *ᵥ u`. The identity does nothing to a state: routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
 
 end QI

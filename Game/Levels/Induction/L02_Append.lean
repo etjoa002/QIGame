@@ -33,8 +33,6 @@ Statement wprod_append {d D : Nat} (A : Fin d → Mat D) (u v : List (Fin d)) :
     Hint (hidden := true) "Type `rw [wprod_nil]`."
     rw [wprod_nil]
   rw [List.nil_append, wprod_nil]
-  Hint "The right side begins with a factor `1`, which is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "The chain `s :: u`. Move `s` outside the join with `List.cons_append`, so that the left side reads `s :: (u ++ v)`; then peel off `s` on both sides with `wprod_cons`."
   Hint (hidden := true) "Type `rw [List.cons_append, wprod_cons, wprod_cons]`."
@@ -47,11 +45,7 @@ Statement wprod_append {d D : Nat} (A : Fin d → Mat D) (u v : List (Fin d)) :
     Hint (hidden := true) "Type `rw [wprod_cons]`."
     rw [wprod_cons]
   rw [List.cons_append, wprod_cons, wprod_cons]
-  Hint "The left side now contains `wprod A (u ++ v)`, which is what `ih` is about."
-  Hint (hidden := true) "Type `rw [ih]`."
   rw [ih]
-  Hint "Only the brackets differ."
-  Hint (hidden := true) "Type `rw [mul_assoc]`."
   rw [mul_assoc]
 
 end QI

@@ -31,7 +31,6 @@ Statement ketp_norm : ⟪ketp, ketp⟫ = 1 := by
   Hint (hidden := true) "Type `exact inner_ket1_ket1`."
   exact inner_ket1_ket1
   Hint "Then the overlap of `ket0` with `ket1`, which is zero."
-  Hint (hidden := true) "Type `exact inner_ket0_ket1`."
   exact inner_ket0_ket1
   Hint "The last one has the two states in the other order."
   Hint (hidden := true) "Type `exact inner_ket1_ket0`."

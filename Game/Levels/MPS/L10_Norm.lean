@@ -15,24 +15,19 @@ configuration `w` to `trace (f w)`. You will see it in the goal; you never have 
 
 `wsum_congr : (∀ w, f w = g w) → wsum n f = wsum n g`: two sums over configurations agree
 when their terms agree for every `w`.
-
-Start from the right side: `dbl_sum`, used from right to left, replaces the power of the
-transfer matrix by the sum of double layers.
 "
 
 namespace QI
 
 /-- The squared norm of a matrix product state on a ring of $n$ sites is the trace of the $n$-th power of its transfer matrix. -/
 Statement norm_sq {d D : Nat} (A : Fin d → Mat D) (n : Nat) : wsum n (prob A) = trace (E A ^ n) := by
-  Hint (hidden := true) "Rewrite the power of `E` with the last level, `dbl_sum`, read from right to left. Type `rw [← dbl_sum]`."
+  Hint (hidden := true) "Rewrite the power of `E` with the last level, `dbl_sum`, read from right to left."
   rw [← dbl_sum]
-  Hint (hidden := true) "Move the trace inside the sum over configurations with `trace_wsum`. Type `rw [trace_wsum]`."
+  Hint (hidden := true) "Move the trace inside the sum over configurations with `trace_wsum`."
   rw [trace_wsum]
-  Hint "Both sides are sums over configurations. They agree when their terms do: apply `wsum_congr`."
-  Hint (hidden := true) "Type `apply wsum_congr`."
+  Hint (hidden := true) "Both sides are sums over configurations. They agree when their terms do: apply `wsum_congr`."
   apply wsum_congr
-  Hint "What is asked for, for every `w`, is level 7."
-  Hint (hidden := true) "Type `exact prob_eq A`."
+  Hint (hidden := true) "What is asked for, for every `w`, is level 7."
   exact prob_eq A
 
 end QI

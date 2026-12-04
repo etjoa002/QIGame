@@ -25,14 +25,11 @@ Statement error_orth {n : Nat} {S F : Mat n} {ψ : Vec n} (hS : Sᴴ = S)
   Hint "Use level 7 for the states `ψ` and `F *ᵥ ψ`, and tell it which operator is meant."
   Hint (hidden := true) "Type `apply eigen_orth hS`."
   apply eigen_orth hS
-  Hint (hidden := true) "Two goals remain. The first is that `S` fixes `ψ`, which is an assumption. Type `exact hψ`."
   exact hψ
   Hint "The second is that `S` changes the sign of `F *ᵥ ψ`. That is the last level of Logic World."
   Hint (hidden := true) "Type `apply syndrome`."
   apply syndrome
-  Hint (hidden := true) "`syndrome` asks first for the anticommutation of `S` and `F`, which is an assumption. Type `exact hSF`."
   exact hSF
-  Hint (hidden := true) "`syndrome` asks last for the proof that `S` fixes `ψ`. That is your assumption `hψ`. Type `exact hψ`."
   exact hψ
 
 end QI

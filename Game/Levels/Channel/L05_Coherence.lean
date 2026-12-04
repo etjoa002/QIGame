@@ -27,14 +27,8 @@ namespace QI
 
 /-- Dephasing sends $X$ to zero and leaves $P_0$ unchanged. -/
 Statement dephase_acts : dephase X = 0 ∧ dephase P0 = P0 := by
-  Branch
-    rw [dephase_def]
-    Hint "You unfolded before splitting, and only `dephase X` was unfolded: a rule in `rw` is fixed by the first place where it fits. Split the goal now."
-    Hint (hidden := true) "Type `constructor`."
-    constructor
-  Hint (hidden := true) "The goal is an \"and\". Split it. Type `constructor`."
   constructor
-  Hint (hidden := true) "First `X`. Unfold the definition of `dephase`. Type `rw [dephase_def]`."
+  Hint (hidden := true) "First `X`. Unfold the definition of `dephase`."
   rw [dephase_def]
   Hint "The goal is `P0 * X * P0 + P1 * X * P1 = 0`. In each term move `X` past the projector on its right. `mul_assoc` regroups the first term so that `X_mul_P0` fits, and then the second, where `X_mul_P1` fits."
   Hint (hidden := true) "Type `rw [mul_assoc, X_mul_P0, mul_assoc, X_mul_P1]`."
@@ -50,11 +44,6 @@ Statement dephase_acts : dephase X = 0 ∧ dephase P0 = P0 := by
     Hint (hidden := true) "Type `rw [X_mul_P1]`."
     rw [X_mul_P1]
   rw [mul_assoc, X_mul_P0, mul_assoc, X_mul_P1]
-  Hint (hidden := true) "The goal is `P0 * (P1 * X) + P1 * (P0 * X) = 0`. Regroup both terms with `← mul_assoc` so that the two projectors stand together. Type `rw [← mul_assoc, ← mul_assoc]`."
-  Branch
-    rw [← mul_assoc]
-    Hint (hidden := true) "Go on with `← mul_assoc`. Type `rw [← mul_assoc]`."
-    rw [← mul_assoc]
   rw [← mul_assoc, ← mul_assoc]
   Hint "Orthogonal projectors multiply to zero."
   Hint (hidden := true) "Type `rw [P0_mul_P1, P1_mul_P0]`."
@@ -64,22 +53,10 @@ Statement dephase_acts : dephase X = 0 ∧ dephase P0 = P0 := by
     Hint (hidden := true) "Type `rw [P1_mul_P0]`."
     rw [P1_mul_P0]
   rw [P0_mul_P1, P1_mul_P0]
-  Hint (hidden := true) "Both terms now read `0 * X`. The rest is routine. Type `tidy`."
   tidy
-  Hint (hidden := true) "Now `P0`. Unfold the definition of `dephase` again. Type `rw [dephase_def]`."
   rw [dephase_def]
   Hint "The goal is `P0 * P0 * P0 + P1 * P0 * P1 = P0`. The first term needs `P0_sq` twice. The second contains `P1 * P0`, which is zero."
-  Hint (hidden := true) "Type `rw [P0_sq, P0_sq, P1_mul_P0]`."
-  Branch
-    rw [P0_sq]
-    Hint "The next rule is `P0_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [P0_sq]`."
-    rw [P0_sq]
-    Hint "The next rule is `P1_mul_P0`, the last of this step."
-    Hint (hidden := true) "Type `rw [P1_mul_P0]`."
-    rw [P1_mul_P0]
   rw [P0_sq, P0_sq, P1_mul_P0]
-  Hint (hidden := true) "A product with zero and a sum with zero are left: routine. Type `tidy`."
   tidy
 
 end QI

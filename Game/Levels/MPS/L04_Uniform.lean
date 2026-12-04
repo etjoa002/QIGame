@@ -22,7 +22,7 @@ namespace QI
 /-- If $A_s$ equals its own square, the ordered product along $n + 1$ sites $s$ is $A_s$. -/
 Statement wprod_idem {d D : Nat} (A : Fin d → Mat D) (s : Fin d) (h : A s * A s = A s) (n : Nat) :
     wprod A (List.replicate (n + 1) s) = A s := by
-  Hint "Induction on `n`: first a chain of one site, then one site more."
+  Hint (hidden := true) "Induction on `n`: first a chain of one site, then one site more."
   Hint (hidden := true) "Type `induction n with n ih`."
   induction n with n ih
   Hint "One site. Unfold the list with `List.replicate_succ` and `List.replicate_zero`, then the ordered product with its two rules."
@@ -39,22 +39,9 @@ Statement wprod_idem {d D : Nat} (A : Fin d → Mat D) (s : Fin d) (h : A s * A 
     Hint (hidden := true) "Type `rw [wprod_nil]`."
     rw [wprod_nil]
   rw [List.replicate_succ, List.replicate_zero, wprod_cons, wprod_nil]
-  Hint "A factor `1` is left, which is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "One more site. Peel it off the list and off the ordered product, then use `ih`."
-  Hint (hidden := true) "Type `rw [List.replicate_succ, wprod_cons, ih]`."
-  Branch
-    rw [List.replicate_succ]
-    Hint "The next rule is `wprod_cons`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [wprod_cons]`."
-    rw [wprod_cons]
-    Hint "The next rule is `ih`, the last of this step."
-    Hint (hidden := true) "Type `rw [ih]`."
-    rw [ih]
   rw [List.replicate_succ, wprod_cons, ih]
-  Hint "The goal is now the assumption `h`."
-  Hint (hidden := true) "Type `exact h`."
   exact h
 
 end QI

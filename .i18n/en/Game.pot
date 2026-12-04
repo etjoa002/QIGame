@@ -73,7 +73,7 @@ msgid "# Quantum Game\n"
 "\n"
 "**Hints.** A new move is shown in full, with the exact line behind the button *Next hint*.\n"
 "A move you have made before gets a pointer at most, and routine steps get none. The last\n"
-"level of a world is left to you, with at most a hidden pointer at the decisive step.\n"
+"level of a world is left to you, with hidden pointers only at the decisive steps.\n"
 "\n"
 "**If you know the earlier material.** The game opens a world only when the worlds before\n"
 "it are finished. Under *Game Rules* in the menu you can change the setting from *regular*\n"
@@ -184,11 +184,6 @@ msgid "A detected error changes the state"
 msgstr ""
 
 #. §0: `1`
-#: Game/Levels/MPS/L04_Uniform.lean:42
-msgid "A factor §0 is left, which is routine."
-msgstr ""
-
-#. §0: `1`
 #: Game/Levels/Induction/L01_Word.lean:43
 msgid "A factor §0 remains at the end. Removing it is routine: use the tool of Two-Qubit World."
 msgstr ""
@@ -221,7 +216,7 @@ msgstr ""
 msgid "A gate seen through the circuit"
 msgstr ""
 
-#: Game/Levels/Circuit/L03_Square.lean:87
+#: Game/Levels/Circuit/L03_Square.lean:55
 msgid "A gate that is its own inverse can be undone by applying it again. You will use this to run a circuit backwards."
 msgstr ""
 
@@ -367,30 +362,8 @@ msgstr ""
 msgid "A product along two sites"
 msgstr ""
 
-#. §0: `kron_mul`
-#. §1: `ih`
-#. §2: `rw [kron_mul, ih]`
-#: Game/Levels/Induction/L06_AllSites.lean:46
-msgid "A product of two tensor products: use the mixed-product rule §0, then §1. Type §2."
-msgstr ""
-
 #: Game/Levels/TwoQubit/L08_Kets.lean:44
 msgid "A product state stays a product state under a product of operators."
-msgstr ""
-
-#. §0: `tidy`
-#: Game/Levels/Channel/L05_Coherence.lean:82
-msgid "A product with zero and a sum with zero are left: routine. Type §0."
-msgstr ""
-
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:31
-msgid "A product with zero is routine."
-msgstr ""
-
-#. §0: `tidy`
-#. §1: `1`
-#: Game/Levels/MPS/L05_GHZ.lean:86
-msgid "A product with zero is routine: §0 removes zeros as well as factors §1."
 msgstr ""
 
 #. §0: $P$
@@ -425,7 +398,7 @@ msgid "A projective measurement with two outcomes is described by a projector §
 "§11."
 msgstr ""
 
-#: Game/Levels/Probability/L02_NotZero.lean:39
+#: Game/Levels/Probability/L02_NotZero.lean:36
 msgid "A pure state is represented by a normalised vector, so never by the zero vector."
 msgstr ""
 
@@ -685,7 +658,7 @@ msgid "A state §0 is stabilized by §1 when §2. Suppose an error §3 acts on i
 "§27"
 msgstr ""
 
-#: Game/Levels/Induction/L10_GHZ.lean:51
+#: Game/Levels/Induction/L10_GHZ.lean:32
 msgid "A statement about a state of any number of qubits, in three lines. The work was done once,\n"
 "by induction, in the previous level. Stabilizer codes and circuits on many qubits are\n"
 "handled in the same way: prove the rule for a register of any size once, then compute."
@@ -706,7 +679,7 @@ msgstr ""
 #. §0: $d^n$
 #. §1: $n$
 #. §2: $D^2 \\times D^2$
-#: Game/Levels/MPS/L09_Transfer.lean:68
+#: Game/Levels/MPS/L09_Transfer.lean:64
 msgid "A sum over §0 configurations has become the §1-th power of one §2 matrix."
 msgstr ""
 
@@ -718,13 +691,6 @@ msgstr ""
 #. §1: $S$
 #: Game/Levels/Stabilizer/L03_Subspace.lean:22
 msgid "A superposition of two states fixed by §0 is fixed by §1."
-msgstr ""
-
-#. §0: `kron_mulVec`
-#. §1: `ih`
-#. §2: `rw [kron_mulVec, ih]`
-#: Game/Levels/Induction/L09_ProductStates.lean:44
-msgid "A tensor product acts on a tensor product: use §0, then §1. Type §2."
 msgstr ""
 
 #: Game/Levels/Measurement/L02_Unitary.lean:18
@@ -754,7 +720,7 @@ msgid "After the last rewrite both sides read §0, and §1 closed the goal by it
 msgstr ""
 
 #. §0: `0 = 1`
-#: Game/Levels/Probability/L02_NotZero.lean:22
+#: Game/Levels/Probability/L02_NotZero.lean:20
 msgid "Aim at §0 again."
 msgstr ""
 
@@ -857,11 +823,11 @@ msgid "An operator on the code space"
 msgstr ""
 
 #. §0: `comm_fixed`
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:39
+#: Game/Levels/Stabilizer/L06_CommFixed.lean:27
 msgid "An operator that commutes with every check maps the code space to itself. You will use §0 in the next level and its idea at the end of the world."
 msgstr ""
 
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:66
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:48
 msgid "An operator that commutes with every check sends code states to code states."
 msgstr ""
 
@@ -910,23 +876,9 @@ msgstr ""
 msgid "And for the second, with §0 for §1."
 msgstr ""
 
-#. §0: `S`
-#. §1: `exact «{h}»ψ`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:32
-msgid "And for the vector that §0 fixes. Type §1."
-msgstr ""
-
 #. §0: `h`
 #: Game/Levels/Logic/L03_Intro.lean:20
 msgid "And past the second: regroup the other way, then use §0 again."
-msgstr ""
-
-#. §0: `B`
-#. §1: `A`
-#. §2: `s`
-#. §3: `hB`
-#: Game/Levels/MPS/L03_GaugeAmp.lean:33
-msgid "And the relation between §0 and §1, for every §2. The assumption §3 is that whole statement, so nothing has to be introduced."
 msgstr ""
 
 #: Game/Levels/Pauli/L05_Sign.lean:5
@@ -942,35 +894,9 @@ msgstr ""
 msgid "Applying the gate twice does nothing: if the system is in §0 the environment is left alone both times, and if it is in §1 the environment is flipped twice, and §2. So §3; Quantum Circuit World proves this in Lean. With this level, §4: the gate is unitary."
 msgstr ""
 
-#. §0: `h`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:22
-msgid "Assume that the error leaves the vector as it is. Call the assumption §0."
-msgstr ""
-
-#. §0: `h`
-#: Game/Levels/Probability/L10_NotCommute.lean:25
-msgid "Assume that the two products are equal. Call the assumption §0."
-msgstr ""
-
-#. §0: `h`
-#: Game/Levels/Probability/L03_Different.lean:20
-msgid "Assume that the two states are equal. Call the assumption §0."
-msgstr ""
-
-#. §0: `ψ`
-#. §1: `h0`
-#: Game/Levels/Probability/L02_NotZero.lean:19
-msgid "Assume that §0 is the zero vector. Call the assumption §1."
-msgstr ""
-
 #. §0: `intro h`
 #: Game/Levels/Logic/L03_Intro.lean:16
 msgid "Assume the premise: §0."
-msgstr ""
-
-#. §0: `amp_def`
-#: Game/Levels/MPS/L05_GHZ.lean:35
-msgid "Both amplitudes are unfolded. Split the goal. In each half the first rule of the step, §0, is then already done."
 msgstr ""
 
 #. §0: `use Z * X`
@@ -984,17 +910,17 @@ msgid "Both equations are among your assumptions. Propose the same gates in the 
 msgstr ""
 
 #. §0: `bell_undo`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:51
+#: Game/Levels/Circuit/L07_UndoTwo.lean:46
 msgid "Both equations are now one result, §0. The general statement was proved once, in Logic World, and it serves for every pair of gates of this kind."
 msgstr ""
 
-#: Game/Levels/MPS2/L06_Ring.lean:22
+#: Game/Levels/MPS2/L06_Ring.lean:20
 msgid "Both projectors have trace one."
 msgstr ""
 
 #. §0: `h2`
 #. §1: `i`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:38
+#: Game/Levels/ManyQubit/L08_GHZ.lean:21
 msgid "Both qubits of the check must be in the register. State under the name §0 that qubit §1 is, as in level 4."
 msgstr ""
 
@@ -1008,15 +934,14 @@ msgid "Both sides are identical. Type §0 and press Enter."
 msgstr ""
 
 #. §0: `wsum_congr`
-#: Game/Levels/MPS/L10_Norm.lean:31
+#: Game/Levels/MPS/L10_Norm.lean:28
 msgid "Both sides are sums over configurations. They agree when their terms do: apply §0."
 msgstr ""
 
 #. §0: `one_kron_one`
 #. §1: `pow_zero`
-#. §2: `rw [one_kron_one, pow_zero]`
 #: Game/Levels/MPS/L09_Transfer.lean:46
-msgid "Both sides are the identity: §0 on the left, §1 on the right. Type §2."
+msgid "Both sides are the identity: §0 on the left, §1 on the right."
 msgstr ""
 
 #. §0: `add_comm : A + B = B + A`
@@ -1025,23 +950,17 @@ msgstr ""
 #. §3: `apply add_comm`
 #. §4: `A`
 #. §5: `B`
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:62
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:37
 msgid "Both sides have the same two terms in opposite order, so the goal is a case of the rule §0. A rule that holds for any §1 and §2 can be applied: §3 lets Lean find §4 and §5. The rule has no conditions, so nothing is left to prove."
 msgstr ""
 
 #. §0: `P *ᵥ ψ`
-#: Game/Levels/Probability/L07_ProbNonneg.lean:36
+#: Game/Levels/Probability/L07_ProbNonneg.lean:24
 msgid "Both slots now hold the same vector, §0."
 msgstr ""
 
-#. §0: `0 * X`
-#. §1: `tidy`
-#: Game/Levels/Channel/L05_Coherence.lean:67
-msgid "Both terms now read §0. The rest is routine. Type §1."
-msgstr ""
-
 #. §0: `mpsVec`
-#: Game/Levels/MPS2/L06_Ring.lean:35
+#: Game/Levels/MPS2/L06_Ring.lean:32
 msgid "Both weights are one. Level 5 of Matrix Product State World I found the same pattern in the amplitudes: one for a uniform configuration, zero across a domain wall. That the coefficients of §0 are those amplitudes is the reading of level 1, which the game does not prove."
 msgstr ""
 
@@ -1083,7 +1002,7 @@ msgstr ""
 #. §0: `tpow X n`
 #. §1: `Z`
 #. §2: `tpow_anti_site h2 X_mul_Z`
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:35
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:29
 msgid "Bring §0 next to the first §1 by regrouping, pass it through with §2, move the sign out of the product, and regroup."
 msgstr ""
 
@@ -1097,7 +1016,7 @@ msgstr ""
 #. §1: `Z`
 #. §2: `site_comm «{h1}»`
 #. §3: `i`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:49
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:40
 msgid "Bring §0 next to the §1 on its own qubit: regroup the left side to the right, exchange the operators on the two different qubits with §2, and regroup both sides to the left, so that each begins with the two operators on qubit §3."
 msgstr ""
 
@@ -1123,7 +1042,7 @@ msgstr ""
 #. §3: $p$
 #. §4: $q$
 #. §5: $ap + bq$
-#: Game/Levels/Probability/L06_NotNegative.lean:43
+#: Game/Levels/Probability/L06_NotNegative.lean:41
 msgid "Choose one of two preparations with probabilities §0 and §1, where §2. If they give an outcome with probabilities §3 and §4, the outcome occurs with probability §5. This level shows that such a number is not negative."
 msgstr ""
 
@@ -1140,7 +1059,7 @@ msgstr ""
 #. §0: `mulVec_mulVec`
 #. §1: `CNOT`
 #. §2: `h1`
-#: Game/Levels/Circuit/L10_Dense.lean:59
+#: Game/Levels/Circuit/L10_Dense.lean:35
 msgid "Combine the two gates of the preparation first: giving §0 the first factor §1 selects that pair. Then combine the result with the inverse circuit on its left, and cancel with §2."
 msgstr ""
 
@@ -1150,19 +1069,6 @@ msgstr ""
 #. §3: `ψ`
 #: Game/Levels/Probability/L08_AtMostOne.lean:23
 msgid "Combine the two inner products into one with §0 and the two actions into one with §1. Then use §2: the identity does nothing, and §3 is normalised."
-msgstr ""
-
-#. §0: `mulVec_mulVec`
-#. §1: `h`
-#. §2: `rw [mulVec_mulVec, h]`
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:24
-msgid "Combine the two operators into a product with §0 and exchange them with §1. Type §2."
-msgstr ""
-
-#. §0: `mulVec_mulVec`
-#. §1: `X_sq`
-#: Game/Levels/Stabilizer/L08_Recover.lean:21
-msgid "Combine the two operators into one with §0, multiply qubit by qubit, and use §1 on the first qubit."
 msgstr ""
 
 #. §0: `mulVec_mulVec`
@@ -1178,7 +1084,7 @@ msgstr ""
 
 #. §0: `Z ⊗ (Z * Z) ⊗ Z`
 #. §1: `Z * Z`
-#: Game/Levels/Stabilizer/L01_Checks.lean:48
+#: Game/Levels/Stabilizer/L01_Checks.lean:35
 msgid "Commuting checks have common eigenstates and can be measured together, in any order. Both sides became §0; there was no need to simplify §1."
 msgstr ""
 
@@ -1226,9 +1132,8 @@ msgstr ""
 
 #. §0: `B s`
 #. §1: `B s * A s`
-#. §2: `rw [trace_mul_comm, ← mul_assoc]`
-#: Game/Levels/Induction/L05_Congr.lean:39
-msgid "Cyclicity of the trace moves §0 to the front. Then regroup so that §1 stands together. Type §2."
+#: Game/Levels/Induction/L05_Congr.lean:33
+msgid "Cyclicity of the trace moves §0 to the front. Then regroup so that §1 stands together."
 msgstr ""
 
 #: Game/Levels/Logic/L09_Define.lean:5
@@ -1255,7 +1160,7 @@ msgstr ""
 #. §5: $\\rho \\mapsto \\frac{1}{2}(\\rho + Z\\rho Z)$
 #. §6: $Z\\rho Z$
 #. §7: $\\rho$
-#: Game/Levels/Channel/L03_Dephasing.lean:77
+#: Game/Levels/Channel/L03_Dephasing.lean:73
 msgid "Dephasing is a channel with Kraus operators §0 and §1. The choice is not unique. With\n"
 "the number §2 of Pauli World, the operators §3 and §4 give the map\n"
 "§5, a phase flip that happens with probability one half. §6\n"
@@ -1275,7 +1180,7 @@ msgstr ""
 #. §5: $\\rho$
 #. §6: `CNOT`
 #. §7: `CNOT * CNOT = 1`
-#: Game/Levels/Channel/L10_Dilation.lean:98
+#: Game/Levels/Channel/L10_Dilation.lean:57
 msgid "Dephasing is unitary evolution of the qubit together with an environment, seen by someone\n"
 "who has only the qubit. Level 9 showed that the coherence is still there in the pair; this\n"
 "level shows that the qubit alone has none. That is decoherence in its smallest example.\n"
@@ -1333,7 +1238,7 @@ msgid "Different qubits commute"
 msgstr ""
 
 #. §0: `conj`
-#: Game/Levels/MPS/L08_Step.lean:28
+#: Game/Levels/MPS/L08_Step.lean:22
 msgid "Distribute §0 over the product on the left. On the right stands a product of two tensor products: multiply it out site by site with the mixed-product rule."
 msgstr ""
 
@@ -1344,20 +1249,12 @@ msgstr ""
 msgid "Do induction on §0: first a register of one site, then one site more. Type §1."
 msgstr ""
 
-#. §0: `|11…1⟩`
-#. §1: `tpow_mulVec`
-#. §2: `X_ket1`
-#. §3: `rw [tpow_mulVec, X_ket1]`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:72
-msgid "Do the same for §0: use §1, then §2. Type §3."
-msgstr ""
-
 #: Game/Levels/Logic/L02_BothSides.lean:5
 msgid "Doing the same to both sides"
 msgstr ""
 
 #. §0: `tpow X n * tpow X n = 1`
-#: Game/Levels/Induction/L08_FlipBack.lean:30
+#: Game/Levels/Induction/L08_FlipBack.lean:29
 msgid "Each of the two equations is §0, the conclusion of the last level. Apply it."
 msgstr ""
 
@@ -1375,7 +1272,7 @@ msgstr ""
 #. §0: `X`
 #. §1: `ket0`
 #. §2: `ket1`
-#: Game/Levels/Induction/L10_GHZ.lean:32
+#: Game/Levels/Induction/L10_GHZ.lean:26
 msgid "Each term is a product state. Use the previous level twice, then the action of §0 on §1 and §2."
 msgstr ""
 
@@ -1392,21 +1289,14 @@ msgstr ""
 msgid "Each term is a tensor product acting on a tensor product. Use §0 twice."
 msgstr ""
 
-#. §0: `ptrace_kron`
-#. §1: `rw [ptrace_kron, ptrace_kron, ptrace_kron, ptrace_kron]`
-#: Game/Levels/Channel/L10_Dilation.lean:71
-msgid "Each term is a tensor product: use §0, four times. Type §1."
-msgstr ""
-
 #. §0: $+1$
 #. §1: $-1$
 #: Game/Levels/Measurement/L07_Eigen.lean:26
 msgid "Eigenvectors of a Hermitian operator for the eigenvalues §0 and §1 are orthogonal."
 msgstr ""
 
-#. §0: `rw [trace_P0, trace_P0_X, trace_P1_X, trace_P1]`
-#: Game/Levels/Channel/L10_Dilation.lean:81
-msgid "Evaluate the four traces in the order in which they stand, with the four rules of the introduction. Type §0."
+#: Game/Levels/Channel/L10_Dilation.lean:50
+msgid "Evaluate the four traces in the order in which they stand, with the four rules of the introduction."
 msgstr ""
 
 #. §0: `X`
@@ -1472,28 +1362,15 @@ msgstr ""
 msgid "Finish with §0."
 msgstr ""
 
-#. §0: `rw [kron_mul, kron_mul, kron_mul, kron_mul]`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:35
-msgid "First check. Multiply qubit by qubit. Type §0."
-msgstr ""
-
 #: Game/Levels/TwoQubit/L07_Unitary.lean:32
 msgid "First equation. Distribute the adjoint over the sites, then multiply site by site."
-msgstr ""
-
-#. §0: `Z ⊗ Z`
-#. §1: `X ⊗ 1`
-#. §2: `X`
-#. §3: `Z`
-#: Game/Levels/Measurement/L10_Correlation.lean:43
-msgid "First goal: §0 and §1 anticommute. Multiply qubit by qubit on both sides. On the first qubit exchange §2 and §3, and move the sign out of the tensor product."
 msgstr ""
 
 #. §0: `h`
 #. §1: `ghz`
 #. §2: `List.replicate (n + 1) 0`
 #. §3: `ghz 0`
-#: Game/Levels/MPS/L05_GHZ.lean:43
+#: Game/Levels/MPS/L05_GHZ.lean:31
 msgid "First half. State as a fact §0 that the ordered product of §1 along §2 is §3."
 msgstr ""
 
@@ -1501,7 +1378,7 @@ msgstr ""
 #. §1: `kpow_succ`
 #. §2: `kpow ket0 (n + 1)`
 #. §3: `kpow ket0 n ⊗ᵥ ket0`
-#: Game/Levels/MPS2/L05_Boundary.lean:93
+#: Game/Levels/MPS2/L05_Boundary.lean:84
 msgid "First move both numbers out of the tensor products with §0. Then write both product states on the right with §1, by which §2 is §3."
 msgstr ""
 
@@ -1523,7 +1400,7 @@ msgstr ""
 msgid "First the Hadamard: let §0 act factor by factor, and use the last level."
 msgstr ""
 
-#: Game/Levels/Channel/L03_Dephasing.lean:43
+#: Game/Levels/Channel/L03_Dephasing.lean:41
 msgid "First the condition on the Kraus operators. The projectors are Hermitian, square to themselves and add up to one. Use these facts in that order."
 msgstr ""
 
@@ -1537,32 +1414,25 @@ msgstr ""
 #. §0: `|000⟩`
 #. §1: `Z`
 #. §2: `ket0`
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:28
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:26
 msgid "First §0. Let the operator act factor by factor; there are two tensor products, so the rule is needed twice. Then §1 leaves §2 alone."
 msgstr ""
 
 #. §0: `|00…0⟩`
 #. §1: `site_fix`
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:37
+#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:36
 msgid "First §0. The goal has the form of the conclusion of §1. Apply that rule."
 msgstr ""
 
 #. §0: `X`
 #. §1: `dephase`
-#. §2: `rw [dephase_def]`
-#: Game/Levels/Channel/L05_Coherence.lean:37
-msgid "First §0. Unfold the definition of §1. Type §2."
+#: Game/Levels/Channel/L05_Coherence.lean:31
+msgid "First §0. Unfold the definition of §1."
 msgstr ""
 
 #. §0: `intro ψ`
 #: Game/Levels/Logic/L06_States.lean:26
 msgid "Fix an arbitrary state: §0."
-msgstr ""
-
-#. §0: `X_ket0`
-#. §1: `X_ket1`
-#: Game/Levels/MPS2/L07_GHZ.lean:53
-msgid "Flip the two basis states with §0 and §1."
 msgstr ""
 
 #: Game/Levels/Logic/L06_States.lean:24
@@ -1611,7 +1481,7 @@ msgstr ""
 #. §1: $P$
 #. §2: $\\langle \\psi|\\psi\\rangle = 1$
 #. §3: $P\\psi$
-#: Game/Levels/Probability/L09_Impossible.lean:73
+#: Game/Levels/Probability/L09_Impossible.lean:49
 msgid "For a normalised vector, §0 gives the outcome §1 the weight §2: the outcome is certain. An ideal projective measurement, which leaves §3 behind, then does not change the state."
 msgstr ""
 
@@ -1643,7 +1513,7 @@ msgstr ""
 #. §0: `tpow X n`
 #. §1: $|00\\cdots0\\rangle$
 #. §2: $|11\\cdots1\\rangle$
-#: Game/Levels/Induction/L09_ProductStates.lean:53
+#: Game/Levels/Induction/L09_ProductStates.lean:48
 msgid "For example §0 sends §1 to §2."
 msgstr ""
 
@@ -1653,7 +1523,7 @@ msgstr ""
 #. §3: `trace_diff P1_mul_P0`
 #. §4: `trace (P1 * B * P0)`
 #. §5: `trace_diff P0_mul_P1`
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:40
+#: Game/Levels/MPS2/L03_DifferentEnds.lean:27
 msgid "For the GHZ tensor the two facts are §0 and §1. Mind the order: §2 is handled by §3, and §4 by §5, because the factor at the back moves to the front and stands before the first."
 msgstr ""
 
@@ -1664,7 +1534,7 @@ msgstr ""
 #. §0: `Z ⊗ Z`
 #. §1: `have`
 #. §2: `hS`
-#: Game/Levels/Measurement/L10_Correlation.lean:31
+#: Game/Levels/Measurement/L10_Correlation.lean:25
 msgid "For the first, the check is §0. State that it is Hermitian as an intermediate fact, with §1, under the name §2."
 msgstr ""
 
@@ -1673,26 +1543,6 @@ msgstr ""
 #. §2: `H_X_H`
 #: Game/Levels/Logic/L07_And.lean:28
 msgid "For the second part, write §0 as §1: the rule §2, read from right to left."
-msgstr ""
-
-#: Game/Levels/Measurement/L03_Superposition.lean:51
-msgid "Four overlaps. Your four assumptions give their values."
-msgstr ""
-
-#: Game/Levels/Circuit/L03_Square.lean:39
-msgid "Four products of tensor products. Use the mixed-product rule four times."
-msgstr ""
-
-#. §0: `kron_mul`
-#. §1: `rw [kron_mul, kron_mul, kron_mul, kron_mul]`
-#: Game/Levels/Channel/L09_Joint.lean:38
-msgid "Four products of tensor products: use the mixed-product rule §0, four times. Type §1."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Channel/L10_Dilation.lean:38
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:45
-msgid "Four statements are joined by \"and\". Split off the first. Type §0."
 msgstr ""
 
 #. §0: `X * Z`
@@ -1708,7 +1558,7 @@ msgstr ""
 #. §4: `trace_diff P1_mul_P0`
 #. §5: `P0_mul_P1`
 #. §6: `P1_sq`
-#: Game/Levels/MPS2/L05_Boundary.lean:76
+#: Game/Levels/MPS2/L05_Boundary.lean:69
 msgid "Four traces, taken from left to right. The first has §0 at both ends: §1. The second has §2 in front and §3 at the back: §4. The third and fourth are their mirror images, with §5 and §6."
 msgstr ""
 
@@ -1784,23 +1634,14 @@ msgstr ""
 #: Game/Levels/Logic/L09_Define.lean:60
 #: Game/Levels/Logic/L09_Define.lean:66
 #: Game/Levels/Logic/L09_Define.lean:68
-#: Game/Levels/Induction/L05_Congr.lean:42
 #: Game/Levels/Induction/L06_AllSites.lean:30
 #: Game/Levels/Induction/L06_AllSites.lean:32
-#: Game/Levels/Induction/L06_AllSites.lean:49
 #: Game/Levels/Induction/L09_ProductStates.lean:28
 #: Game/Levels/Induction/L09_ProductStates.lean:30
-#: Game/Levels/Induction/L09_ProductStates.lean:47
-#: Game/Levels/Induction/L10_GHZ.lean:27
-#: Game/Levels/Induction/L10_GHZ.lean:29
-#: Game/Levels/MPS/L05_GHZ.lean:56
-#: Game/Levels/MPS/L05_GHZ.lean:58
-#: Game/Levels/MPS/L05_GHZ.lean:60
-#: Game/Levels/MPS/L05_GHZ.lean:83
-#: Game/Levels/MPS/L06_Canonical.lean:37
-#: Game/Levels/MPS/L08_Step.lean:23
-#: Game/Levels/MPS/L08_Step.lean:25
-#: Game/Levels/MPS/L09_Transfer.lean:49
+#: Game/Levels/MPS/L05_GHZ.lean:44
+#: Game/Levels/MPS/L05_GHZ.lean:46
+#: Game/Levels/MPS/L05_GHZ.lean:48
+#: Game/Levels/MPS/L05_GHZ.lean:71
 #: Game/Levels/Circuit/L05_Superposition.lean:33
 #: Game/Levels/Circuit/L05_Superposition.lean:35
 #: Game/Levels/Circuit/L06_BellPrep.lean:29
@@ -1809,43 +1650,7 @@ msgstr ""
 #: Game/Levels/Circuit/L06_BellPrep.lean:43
 #: Game/Levels/Circuit/L06_BellPrep.lean:49
 #: Game/Levels/Circuit/L06_BellPrep.lean:51
-#: Game/Levels/Circuit/L06_BellPrep.lean:76
-#: Game/Levels/Circuit/L09_Conjugate.lean:44
-#: Game/Levels/Circuit/L09_Conjugate.lean:46
-#: Game/Levels/Circuit/L10_Dense.lean:88
-#: Game/Levels/Circuit/L10_Dense.lean:90
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:27
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:33
-#: Game/Levels/Stabilizer/L08_Recover.lean:40
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:38
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:40
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:42
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:61
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:63
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:69
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:71
-#: Game/Levels/Channel/L05_Coherence.lean:56
-#: Game/Levels/Channel/L09_Joint.lean:41
-#: Game/Levels/Channel/L09_Joint.lean:43
-#: Game/Levels/Channel/L09_Joint.lean:45
-#: Game/Levels/Channel/L10_Dilation.lean:74
-#: Game/Levels/Channel/L10_Dilation.lean:76
-#: Game/Levels/Channel/L10_Dilation.lean:78
-#: Game/Levels/Channel/L10_Dilation.lean:84
-#: Game/Levels/Channel/L10_Dilation.lean:86
-#: Game/Levels/Channel/L10_Dilation.lean:88
-#: Game/Levels/ManyQubit/L08_GHZ.lean:63
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:75
-#: Game/Levels/Measurement/L06_Born.lean:47
-#: Game/Levels/Measurement/L06_Born.lean:49
-#: Game/Levels/Measurement/L06_Born.lean:51
-#: Game/Levels/Measurement/L06_Born.lean:57
-#: Game/Levels/Measurement/L07_Eigen.lean:46
-#: Game/Levels/Measurement/L09_BellNorm.lean:38
-#: Game/Levels/Measurement/L09_BellNorm.lean:45
-#: Game/Levels/Measurement/L09_BellNorm.lean:53
-#: Game/Levels/Measurement/L10_Correlation.lean:37
-#: Game/Levels/Measurement/L10_Correlation.lean:95
+#: Game/Levels/ManyQubit/L08_GHZ.lean:30
 msgid "Go on with §0. Type §1."
 msgstr ""
 
@@ -2001,7 +1806,7 @@ msgstr ""
 #. §0: $i$
 #. §1: $i - 1$
 #. §2: $i$
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:77
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:56
 msgid "If §0 is not the first qubit, the check on qubits §1 and §2 anticommutes with the same error too. Every other check commutes with it, because it acts on other qubits."
 msgstr ""
 
@@ -2189,7 +1994,7 @@ msgstr ""
 #. §1: $P_0 B$
 #. §2: $|1\\rangle$
 #. §3: $P_1 B$
-#: Game/Levels/MPS2/L04_OneMore.lean:49
+#: Game/Levels/MPS2/L04_OneMore.lean:34
 msgid "In the first branch the last qubit is §0 and the others carry the boundary matrix §1. In the second it is §2 and the boundary matrix is §3."
 msgstr ""
 
@@ -2201,7 +2006,7 @@ msgstr ""
 #. §5: $\\operatorname{CNOT}\\,(1 \\otimes Z) = (Z \\otimes Z)\\,\\operatorname{CNOT}$
 #. §6: $Z$
 #. §7: $Z$
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:67
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:42
 msgid "In the language of measurements: measuring §0 on the control after the gate is the same as measuring §1 before it. The reading works in both directions because the gate is Hermitian and its own inverse.\n"
 "\n"
 "A phase flip spreads in the other direction, from the target to the control. The same computation with §2 on the target, with one minus sign on each side (from §3 and from §4), gives §5: a §6 on the target before the gate is a §7 on both qubits after it. The control is not only a control. (This identity is stated here without proof and is not in your list.)"
@@ -2239,7 +2044,7 @@ msgstr ""
 #. §19: $(|0\\rangle + |1\\rangle)/\\sqrt{2}$
 #. §20: $|0\\rangle$
 #. §21: $|1\\rangle$
-#: Game/Levels/Channel/L05_Coherence.lean:87
+#: Game/Levels/Channel/L05_Coherence.lean:64
 msgid "In the same way §0, and §1 has no diagonal entries either, so\n"
 "§2. Now §3 is §4, and §5 is §6 minus §7, since §8 acts as §9 on\n"
 "§10 and as §11 on §12. Dephasing is linear, so §13 and §14.\n"
@@ -2316,39 +2121,8 @@ msgstr ""
 #. §2: `«{h0}»`
 #. §3: `+ 0`
 #. §4: `add_zero`
-#: Game/Levels/Probability/L09_Impossible.lean:56
+#: Game/Levels/Probability/L09_Impossible.lean:34
 msgid "In §0, let the sum act term by term with §1, use §2, and remove the §3 with §4."
-msgstr ""
-
-#. §0: `«{h1}»`
-#. §1: `ψ`
-#. §2: `F *ᵥ ψ`
-#. §3: `«{h}»`
-#. §4: `⟪ψ, ψ⟫`
-#. §5: `1`
-#. §6: `hn`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:34
-msgid "In §0, put §1 for §2 with §3. The left side is then §4, which is §5 by §6."
-msgstr ""
-
-#. §0: `«{h1}»`
-#. §1: `X * Z`
-#. §2: `Z * X`
-#. §3: `«{h}»`
-#. §4: `X`
-#. §5: `Z`
-#. §6: `inner_neg_right`
-#: Game/Levels/Probability/L10_NotCommute.lean:45
-msgid "In §0, replace §1 by §2 with §3, and compute the matrix element again. Now §4 acts first, and §5 gives a sign, which comes out of the right slot with §6."
-msgstr ""
-
-#. §0: `«{h1}»`
-#. §1: `ket1`
-#. §2: `ket0`
-#. §3: `«{h}»`
-#. §4: `ket0`
-#: Game/Levels/Probability/L03_Different.lean:29
-msgid "In §0, replace §1 by §2, using §3 from right to left. The overlap of §4 with itself is known."
 msgstr ""
 
 #: Game/Levels/Induction.lean:13
@@ -2374,7 +2148,7 @@ msgstr ""
 
 #. §0: `n`
 #. §1: `∀`
-#: Game/Levels/MPS2/L05_Boundary.lean:46
+#: Game/Levels/MPS2/L05_Boundary.lean:42
 msgid "Induction on §0: first one qubit, then one qubit more. Leave the §1 closed for now."
 msgstr ""
 
@@ -2395,37 +2169,10 @@ msgstr ""
 msgid "Inside the minus sign you have §0. Expose §1."
 msgstr ""
 
-#. §0: `intro`
-#. §1: `S`
-#. §2: `F`
-#. §3: `h`
-#. §4: `ψ`
-#. §5: `hψ`
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:21
-msgid "Introduce the operators, the commutation relation, the state, and the fact that it is fixed, all with one §0. Call them §1, §2, §3, §4 and §5."
-msgstr ""
-
-#. §0: `ψ`
-#. §1: `h1`
-#. §2: `h2`
-#. §3: `intro ψ h1 h2`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:25
-msgid "Introduce the state and the two assumptions. Call them §0, §1 and §2. Type §3."
-msgstr ""
-
-#. §0: `X ⊗ X`
-#. §1: `1 ⊗ Z`
-#. §2: `X`
-#. §3: `Z`
-#. §4: `kron_neg`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:61
-msgid "It asks first for the pair: §0 and §1 anticommute. Multiply qubit by qubit, exchange §2 and §3 on the second qubit, and move the sign out of the tensor product with §4."
-msgstr ""
-
 #. §0: `|00⟩`
 #. §1: `inner_kprod`
 #. §2: `ket0`
-#: Game/Levels/Measurement/L09_BellNorm.lean:25
+#: Game/Levels/Measurement/L09_BellNorm.lean:24
 msgid "It asks for four overlaps of product states. The first is §0 with itself. Factorise it with §1 and put in the overlap of §2 with itself."
 msgstr ""
 
@@ -2434,14 +2181,8 @@ msgstr ""
 msgid "It asks for four overlaps, in the order of its assumptions. The first is §0, a fact from level 1."
 msgstr ""
 
-#. §0: `exact hSF`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:30
-msgid "It asks for the anticommutation, which is an assumption. Type §0."
-msgstr ""
-
 #. §0: `h`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:32
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:46
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:38
 msgid "It follows from §0 by arithmetic."
 msgstr ""
 
@@ -2449,13 +2190,6 @@ msgstr ""
 #. §1: `eq_zero_of_neg_eq`
 #: Game/Levels/Measurement/L07_Eigen.lean:29
 msgid "It is enough to show that the overlap equals its own negative, §0. That is what §1 asks for."
-msgstr ""
-
-#. §0: `i`
-#. §1: `h`
-#. §2: `intro`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:54
-msgid "It speaks of every check. Introduce the qubit §0 and its condition under the name §1, with one §2, as in the last level of Logic World."
 msgstr ""
 
 #: Game/Levels/Induction/L02_Append.lean:5
@@ -2467,25 +2201,13 @@ msgid "Kraus operators"
 msgstr ""
 
 #. §0: `exact ZZI_anti_X1`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:32
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:30
 msgid "Lean asks for the anticommutation relation of the first check with the error. You proved it in level 4. Type §0."
-msgstr ""
-
-#. §0: `ψ`
-#. §1: `exact h1`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:34
-msgid "Lean now asks for the fact that the first check fixes §0, which is an assumption. Type §1."
 msgstr ""
 
 #. §0: `kron_mulVec`
 #: Game/Levels/TwoQubit/L08_Kets.lean:27
 msgid "Let each operator act on its own factor with §0."
-msgstr ""
-
-#. §0: `mulVec_add`
-#. §1: `tpow_mulVec`
-#: Game/Levels/MPS2/L07_GHZ.lean:42
-msgid "Let the operator act on each term with §0, and on each product state with §1."
 msgstr ""
 
 #. §0: $P_0 \\otimes 1 + P_1 \\otimes X$
@@ -2516,13 +2238,6 @@ msgid "Let the qubit interact with a second qubit, which plays the environment. 
 "§8 and §9"
 msgstr ""
 
-#. §0: `X`
-#. §1: `|000⟩`
-#. §2: `rw [kron_mulVec, kron_mulVec, X_ket0]`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:58
-msgid "Let the three §0 act on §1, factor by factor. Type §2."
-msgstr ""
-
 #. §0: `S`
 #. §1: `mulVec_add`
 #. §2: `mulVec_smul`
@@ -2534,13 +2249,6 @@ msgstr ""
 #. §1: `ket0`
 #: Game/Levels/Measurement/L01_Orthogonal.lean:23
 msgid "Let §0 act on §1 first. What remains is one of the four values above."
-msgstr ""
-
-#. §0: `Z ⊗ X`
-#. §1: `ket0 ⊗ᵥ ket0`
-#. §2: `rw [kron_mulVec, Z_ket0, X_ket0]`
-#: Game/Levels/Circuit/L10_Dense.lean:85
-msgid "Let §0 act on §1. Type §2."
 msgstr ""
 
 #. §0: `X`
@@ -2612,16 +2320,16 @@ msgstr ""
 #. §1: `ghz 0`
 #. §2: `ghz_zero`
 #. §3: `rw [ghz_zero]`
-#: Game/Levels/MPS/L05_GHZ.lean:49
+#: Game/Levels/MPS/L05_GHZ.lean:37
 msgid "Level 4 asks that §0. Write §1 as the projector with §2. Type §3."
 msgstr ""
 
-#: Game/Levels/Probability/L07_ProbNonneg.lean:42
+#: Game/Levels/Probability/L07_ProbNonneg.lean:30
 msgid "Level 5 showed from the rules for the inner product that this weight equals its own conjugate. Now it is also not negative."
 msgstr ""
 
 #. §0: `X_all_comm_check`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:57
+#: Game/Levels/ManyQubit/L10_LogicalX.lean:35
 msgid "Level 8 proved this under the condition that both qubits are in the register. Apply §0; the condition is asked for next."
 msgstr ""
 
@@ -2742,7 +2450,7 @@ msgstr ""
 
 #. §0: $\\psi$
 #. §1: $X \\otimes 1 \\otimes 1$
-#: Game/Levels/Stabilizer/L08_Recover.lean:48
+#: Game/Levels/Stabilizer/L08_Recover.lean:28
 msgid "Measure the checks, read the syndrome, apply the matching flip: when at most one bit flip has occurred, that is one round of error correction. Level 6 needed §0 to be a code state, so that the checks locate the flip; the repair itself works on every state, because §1 is its own inverse."
 msgstr ""
 
@@ -2760,21 +2468,14 @@ msgstr ""
 msgid "Move the brackets with §0."
 msgstr ""
 
-#. §0: `P`
-#. §1: `trace_mul_comm`
-#: Game/Levels/MPS2/L02_SameEnds.lean:23
-msgid "Move the last factor §0 to the front with §1."
-msgstr ""
-
 #. §0: `mul_smul_comm`
 #: Game/Levels/Pauli/L06_XY.lean:26
 msgid "Move the number to the front with §0."
 msgstr ""
 
 #. §0: `trace_wsum`
-#. §1: `rw [trace_wsum]`
-#: Game/Levels/MPS/L10_Norm.lean:29
-msgid "Move the trace inside the sum over configurations with §0. Type §1."
+#: Game/Levels/MPS/L10_Norm.lean:26
+msgid "Move the trace inside the sum over configurations with §0."
 msgstr ""
 
 #. §0: `P`
@@ -2785,7 +2486,7 @@ msgstr ""
 #. §5: `P * P`
 #. §6: `P`
 #. §7: `hPP`
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:38
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:35
 msgid "Move the §0 in the left slot to the right slot with §1. It arrives as §2, which is §3 by §4. Then the two projectors combine into §5, which is §6 by §7."
 msgstr ""
 
@@ -2812,20 +2513,6 @@ msgstr ""
 msgid "Move §0 to the front with §1, then bring §2 and §3 together with §4."
 msgstr ""
 
-#. §0: `T'`
-#. §1: `trace_mul_comm`
-#. §2: `T`
-#: Game/Levels/MPS/L03_GaugeAmp.lean:47
-msgid "Move §0 to the front with §1, then cancel it against §2."
-msgstr ""
-
-#. §0: `Q`
-#. §1: `P`
-#. §2: `h`
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:20
-msgid "Move §0 to the front, bring it next to §1, and use §2."
-msgstr ""
-
 #: Game/Levels/Pauli/L04_RwBack.lean:40
 msgid "Moving brackets back and forth to expose a product you know is the basic move of this world."
 msgstr ""
@@ -2844,7 +2531,7 @@ msgstr ""
 msgid "Multiply site by site with the mixed-product rule."
 msgstr ""
 
-#: Game/Levels/Circuit/L03_Square.lean:53
+#: Game/Levels/Circuit/L03_Square.lean:27
 msgid "Multiply the projectors. In the two outer terms a projector is squared; the two middle terms contain orthogonal projectors."
 msgstr ""
 
@@ -2872,7 +2559,7 @@ msgid "No computation is needed here. Level 3 gives Kraus operators for dephasin
 "Logic World."
 msgstr ""
 
-#: Game/Levels/Measurement/L04_Plus.lean:42
+#: Game/Levels/Measurement/L04_Plus.lean:41
 msgid "No computation was needed: the computation is level 3."
 msgstr ""
 
@@ -2883,15 +2570,10 @@ msgstr ""
 msgid "No condition on §0 was needed. For §1 beyond the register the statement reads §2, which is true as well."
 msgstr ""
 
-#. §0: `1`
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:71
-msgid "No sign this time, only factors of §0 in four different products: routine."
-msgstr ""
-
 #. §0: $S$
 #. §1: $+1$
 #. §2: $-1$
-#: Game/Levels/Measurement/L07_Eigen.lean:52
+#: Game/Levels/Measurement/L07_Eigen.lean:47
 msgid "Normalised orthogonal states can be told apart with certainty by a measurement. Here: a system prepared in an eigenstate of §0 for §1 never gives the outcome §2, and the other way round."
 msgstr ""
 
@@ -2929,7 +2611,7 @@ msgstr ""
 #. §0: `← trace_add`
 #. §1: `ρ`
 #. §2: `← add_mul`
-#: Game/Levels/Channel/L02_Kraus.lean:52
+#: Game/Levels/Channel/L02_Kraus.lean:45
 msgid "Now go backwards: join the two traces with §0, and factor out §1 with §2."
 msgstr ""
 
@@ -2957,7 +2639,7 @@ msgstr ""
 #. §1: `ψ`
 #. §2: `(P + Q) *ᵥ ψ = ψ`
 #. §3: `e`
-#: Game/Levels/Probability/L09_Impossible.lean:45
+#: Game/Levels/Probability/L09_Impossible.lean:30
 msgid "Now state what §0 says about §1, namely §2, as a fact §3."
 msgstr ""
 
@@ -3079,13 +2761,8 @@ msgid "Now the gate on the right. A product of two sums has four terms. To obtai
 "§3 and is used nowhere else."
 msgstr ""
 
-#. §0: `ρ`
-#: Game/Levels/Channel/L03_Dephasing.lean:60
-msgid "Now the map itself, for every §0. Fix one."
-msgstr ""
-
 #. §0: `ket0`
-#: Game/Levels/Circuit/L01_Table.lean:54
+#: Game/Levels/Circuit/L01_Table.lean:48
 msgid "Now the projectors act on §0."
 msgstr ""
 
@@ -3106,12 +2783,8 @@ msgstr ""
 msgid "Now use the action of §0 on §1 and of §2 on §3."
 msgstr ""
 
-#: Game/Levels/Stabilizer/L03_Subspace.lean:36
-msgid "Now use the two assumptions."
-msgstr ""
-
 #. §0: `X_ket0`
-#: Game/Levels/Circuit/L06_BellPrep.lean:79
+#: Game/Levels/Circuit/L06_BellPrep.lean:75
 msgid "Now use the two levels on the gate, and §0."
 msgstr ""
 
@@ -3125,28 +2798,14 @@ msgstr ""
 #. §1: `hS`
 #. §2: `hS`
 #. §3: `eigen_orth`
-#: Game/Levels/Measurement/L10_Correlation.lean:40
+#: Game/Levels/Measurement/L10_Correlation.lean:29
 msgid "Now use §0 of level 8 with this check: give it §1, as level 8 gave §2 to §3."
-msgstr ""
-
-#. §0: `T' * T`
-#. §1: `h2`
-#. §2: `one_mul`
-#: Game/Levels/MPS/L02_Gauge.lean:63
-msgid "Now §0 appears. Cancel it with §1 and §2."
 msgstr ""
 
 #. §0: `Z * X + (-(Z * X) + 1)`
 #. §1: `add_neg_cancel_left`
 #: Game/Levels/Pauli/L08_Sum.lean:48
 msgid "Now §0 has the shape of §1."
-msgstr ""
-
-#. §0: `h`
-#. §1: `h1`
-#. §2: `h2`
-#: Game/Levels/Channel/L04_DephaseTrace.lean:27
-msgid "Now §0 is an \"and\". Split it into §1 and §2."
 msgstr ""
 
 #. §0: `h`
@@ -3166,7 +2825,7 @@ msgstr ""
 #. §2: `i + 1`
 #. §3: `h`
 #. §4: `mul_neg`
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:49
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:43
 msgid "Now §0 stands before the second §1, on qubit §2, whose condition is §3. Pass it through with the same rule. This time the new sign stands in the right factor of a product, so §4 moves it out; it cancels the first. Finish by regrouping the left side."
 msgstr ""
 
@@ -3178,7 +2837,7 @@ msgstr ""
 
 #. §0: `|111⟩`
 #. §1: `Z_ket1`
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:42
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:38
 msgid "Now §0. Begin in the same way. This time §1 puts a sign on each of the first two qubits; one rewrite does both, since they are the same expression."
 msgstr ""
 
@@ -3190,25 +2849,11 @@ msgstr ""
 
 #. §0: `|11…1⟩`
 #. §1: `site_flip`
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:43
+#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:41
 msgid "Now §0. The goal has the form of the conclusion of §1. Apply that rule."
 msgstr ""
 
-#. §0: `P0`
-#. §1: `dephase`
-#. §2: `rw [dephase_def]`
-#: Game/Levels/Channel/L05_Coherence.lean:69
-msgid "Now §0. Unfold the definition of §1 again. Type §2."
-msgstr ""
-
-#. §0: `|111⟩`
-#. §1: `X`
-#. §2: `rw [kron_mulVec, kron_mulVec, X_ket1]`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:66
-msgid "Now §0: let the three §1 act on it, factor by factor. Type §2."
-msgstr ""
-
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:47
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:44
 msgid "On a chain of at least two qubits, a bit flip on any qubit is detected by a neighbouring\n"
 "check: by the check to its right, as you proved, or, for the last qubit, by the check to\n"
 "its left. A chain of one qubit has no checks. On two qubits both single flips give the same sign; from three qubits on, the pattern of signs says which qubit was flipped. A phase flip is not detected by any of\n"
@@ -3282,24 +2927,18 @@ msgstr ""
 
 #. §0: `X`
 #. §1: `X * X`
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:48
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:25
 msgid "On the right side, move §0 past the projectors, and simplify §1."
 msgstr ""
 
 #. §0: `wprod_append`
-#: Game/Levels/MPS/L01_Rotate.lean:47
+#: Game/Levels/MPS/L01_Rotate.lean:41
 msgid "On the right, split the joined chain with §0 from Induction World."
-msgstr ""
-
-#. §0: `1`
-#. §1: `ket0`
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:39
-msgid "On the third qubit §0 acts on §1: routine."
 msgstr ""
 
 #. §0: `|00…0⟩`
 #. §1: `rw [Z_site_zeros, Z_site_zeros]`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:60
+#: Game/Levels/ManyQubit/L08_GHZ.lean:27
 msgid "On §0 both factors of the check do nothing: use level 5, twice. Type §1."
 msgstr ""
 
@@ -3309,12 +2948,12 @@ msgstr ""
 #. §3: `mulVec_neg`
 #. §4: `i`
 #. §5: `h2`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:66
+#: Game/Levels/ManyQubit/L08_GHZ.lean:33
 msgid "On §0 each factor gives a sign. The inner factor acts on qubit §1, so level 5 needs §2. Its sign passes the outer operator by §3. The outer factor acts on qubit §4 and needs §5. Then two signs cancel."
 msgstr ""
 
 #. §0: `ih`
-#: Game/Levels/MPS/L04_Uniform.lean:45
+#: Game/Levels/MPS/L04_Uniform.lean:43
 msgid "One more site. Peel it off the list and off the ordered product, then use §0."
 msgstr ""
 
@@ -3334,10 +2973,6 @@ msgstr ""
 msgid "One qubit more"
 msgstr ""
 
-#: Game/Levels/MPS2/L05_Boundary.lean:62
-msgid "One qubit more. Take an arbitrary boundary matrix again."
-msgstr ""
-
 #: Game/Levels/ManyQubit/L01_Site.lean:5
 msgid "One qubit of many"
 msgstr ""
@@ -3351,7 +2986,7 @@ msgstr ""
 #. §6: $|01\\rangle$
 #. §7: $|10\\rangle$
 #. §8: $|11\\rangle$
-#: Game/Levels/Circuit/L10_Dense.lean:96
+#: Game/Levels/Circuit/L10_Dense.lean:45
 msgid "One qubit was sent, and it carried a bit that the receiver reads with certainty, although\n"
 "the sender touched only her own half of the shared state. If she also chooses,\n"
 "independently, whether to apply §0, the four choices §1, §2, §3, §4 are decoded as\n"
@@ -3359,12 +2994,6 @@ msgid "One qubit was sent, and it carried a bit that the receiver reads with cer
 "\n"
 "You have worked through the standard toolkit of two-qubit circuits: truth tables,\n"
 "inverses, the way Pauli operators pass through a gate, and a first protocol."
-msgstr ""
-
-#. §0: `∀ B`
-#. §1: `intro B`
-#: Game/Levels/MPS2/L05_Boundary.lean:49
-msgid "One qubit. The goal starts with §0. Take an arbitrary boundary matrix: §1."
 msgstr ""
 
 #. §0: `tpow_succ`
@@ -3402,17 +3031,12 @@ msgid "One site. Unfold the operator with §0 and the two states with §1. Type 
 msgstr ""
 
 #. §0: `T`
-#: Game/Levels/MPS/L02_Gauge.lean:71
+#: Game/Levels/MPS/L02_Gauge.lean:31
 msgid "Only brackets differ. Move them to the left, then one back, naming §0 as its first factor."
 msgstr ""
 
 #: Game/Levels/Logic/L03_Intro.lean:22
 msgid "Only the brackets differ now."
-msgstr ""
-
-#: Game/Levels/Induction/L02_Append.lean:53
-#: Game/Levels/Induction/L03_Pow.lean:53
-msgid "Only the brackets differ."
 msgstr ""
 
 #. §0: `inner_self_eq_zero : ⟪u, u⟫ = 0 → u = 0`
@@ -3489,7 +3113,7 @@ msgstr ""
 msgid "Operators that act on every site multiply site by site."
 msgstr ""
 
-#: Game/Levels/Channel/L05_Coherence.lean:59
+#: Game/Levels/Channel/L05_Coherence.lean:48
 msgid "Orthogonal projectors multiply to zero."
 msgstr ""
 
@@ -3524,12 +3148,6 @@ msgid "Pauli World began with §0. By itself this did not say that §1\n"
 "If the products were equal, §8 would follow, and then §9 by\n"
 "\n"
 "§10."
-msgstr ""
-
-#. §0: `ih`
-#. §1: `hB`
-#: Game/Levels/MPS/L02_Gauge.lean:38
-msgid "Peel off the first site on both sides, then use §0 and §1."
 msgstr ""
 
 #. §0: `wprod_cons`
@@ -3576,9 +3194,8 @@ msgstr ""
 
 #. §0: `⟪ket0, ket0⟫`
 #. §1: `⟪ket1, ket0⟫`
-#. §2: `rw [inner_ket0_ket0, inner_ket1_ket0]`
-#: Game/Levels/Measurement/L06_Born.lean:54
-msgid "Put in the two overlaps of basis states: §0 and §1, from level 1. Type §2."
+#: Game/Levels/Measurement/L06_Born.lean:45
+msgid "Put in the two overlaps of basis states: §0 and §1, from level 1."
 msgstr ""
 
 #: Game/Levels/Channel.lean:13
@@ -3598,14 +3215,14 @@ msgid "Quantum information, one tactic at a time."
 msgstr ""
 
 #. §0: `1`
-#: Game/Levels/Stabilizer/L01_Checks.lean:42
+#: Game/Levels/Stabilizer/L01_Checks.lean:30
 msgid "Qubit by qubit, the two sides differ only by factors of §0. Removing them is routine: use the tool of Two-Qubit World."
 msgstr ""
 
 #. §0: `i`
 #. §1: `i + 1`
 #. §2: `h2`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:43
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:35
 msgid "Qubit §0 is in the register, because qubit §1 is. State it under the name §2."
 msgstr ""
 
@@ -3619,7 +3236,7 @@ msgstr ""
 #. §7: $F$
 #. §8: $\\psi$
 #. §9: $\\psi$
-#: Game/Levels/Measurement/L08_Error.lean:40
+#: Game/Levels/Measurement/L08_Error.lean:37
 msgid "Read in two ways, for a normalised state §0. First: provided §1 is not zero, which\n"
 "a unitary error guarantees by level 2, the damaged state lies in the eigenspace of the\n"
 "check §2 for §3, while §4 lies in the one for §5. So measuring §6 tells the\n"
@@ -3648,7 +3265,7 @@ msgstr ""
 #. §17: $(|0\\rangle + |1\\rangle)/\\sqrt{2}$
 #. §18: $(|00\\rangle + |11\\rangle)/\\sqrt{2}$
 #. §19: $|\\Phi\\rangle$
-#: Game/Levels/Channel/L09_Joint.lean:63
+#: Game/Levels/Channel/L09_Joint.lean:46
 msgid "Read the four terms. The second factors are matrices with a single entry §0: §1 in the\n"
 "upper left corner, §2 in the upper right, §3 in the lower left and §4 in the\n"
 "lower right; in bra-ket notation §5, §6, §7, §8. The diagonal blocks\n"
@@ -3665,7 +3282,7 @@ msgid "Reading a bit through the Bell state"
 msgstr ""
 
 #. §0: `dephase`
-#: Game/Levels/Channel/L03_Dephasing.lean:63
+#: Game/Levels/Channel/L03_Dephasing.lean:59
 msgid "Remove the adjoints and unfold the definition of §0."
 msgstr ""
 
@@ -3675,7 +3292,7 @@ msgstr ""
 
 #. §0: `bket 0`
 #. §1: `bket 1`
-#: Game/Levels/MPS2/L01_OneQubit.lean:59
+#: Game/Levels/MPS2/L01_OneQubit.lean:53
 msgid "Replace §0 and §1 by the basis vectors."
 msgstr ""
 
@@ -3687,7 +3304,7 @@ msgstr ""
 
 #. §0: `Phi`
 #. §1: `bell_prep`
-#: Game/Levels/Circuit/L10_Dense.lean:51
+#: Game/Levels/Circuit/L10_Dense.lean:30
 msgid "Replace §0 by the circuit that prepares it: §1, read from right to left. This acts in both halves of the goal."
 msgstr ""
 
@@ -3695,7 +3312,7 @@ msgstr ""
 #. §1: `CNOT`
 #. §2: `CNOT_adjoint`
 #. §3: `joint`
-#: Game/Levels/Channel/L10_Dilation.lean:52
+#: Game/Levels/Channel/L10_Dilation.lean:45
 msgid "Replace §0 by §1 and insert the joint state of level 9. The two results are §2 and §3."
 msgstr ""
 
@@ -3707,9 +3324,8 @@ msgstr ""
 
 #. §0: `E`
 #. §1: `dbl_sum`
-#. §2: `rw [← dbl_sum]`
-#: Game/Levels/MPS/L10_Norm.lean:27
-msgid "Rewrite the power of §0 with the last level, §1, read from right to left. Type §2."
+#: Game/Levels/MPS/L10_Norm.lean:24
+msgid "Rewrite the power of §0 with the last level, §1, read from right to left."
 msgstr ""
 
 #. §0: `kron_mul`
@@ -3737,30 +3353,24 @@ msgstr ""
 msgid "Rotating a configuration around the ring does not change its amplitude."
 msgstr ""
 
-#: Game/Levels/Circuit/L08_Backwards.lean:51
+#: Game/Levels/Circuit/L08_Backwards.lean:50
 msgid "Running this inverse circuit and then measuring both qubits in the computational basis is a measurement in the Bell basis: the circuit sends the four basis states to the four Bell states, so its inverse sends them back."
 msgstr ""
 
 #. §0: `kron_anti_anti`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:58
+#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:38
 msgid "Second check. On the pair and on the single qubit the two operators anticommute, so the two signs cancel: that is §0. Apply it."
-msgstr ""
-
-#. §0: `Z ⊗ Z`
-#. §1: `Phi`
-#: Game/Levels/Measurement/L10_Correlation.lean:59
-msgid "Second goal: §0 fixes the Bell state. Unfold §1 and let the operator act on each product state."
 msgstr ""
 
 #. §0: `ghz 0`
 #. §1: `ghz 1`
-#: Game/Levels/MPS/L05_GHZ.lean:63
+#: Game/Levels/MPS/L05_GHZ.lean:51
 msgid "Second half, the domain wall. Unfold the amplitude, peel off the first two sites, and replace §0 and §1 by the projectors."
 msgstr ""
 
 #. §0: `← add_mulVec`
 #. §1: `h`
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:52
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:49
 msgid "Second half. Go backwards: join the two overlaps into one, with the rule for a sum in the right slot read from right to left; then the two operators into one with §0; and use §1."
 msgstr ""
 
@@ -3773,11 +3383,6 @@ msgstr ""
 msgid "Simplify §0, remove the factor §1, and simplify §2. Type §3."
 msgstr ""
 
-#. §0: `X * X`
-#: Game/Levels/Circuit/L03_Square.lean:67
-msgid "Simplify §0."
-msgstr ""
-
 #. §0: $2c^2 = 1$
 #. §1: $c^2$
 #. §2: $P_0 + P_1 = 1$
@@ -3785,7 +3390,7 @@ msgstr ""
 #. §4: $1$
 #. §5: $1$
 #. §6: $1 - c^2$
-#: Game/Levels/Measurement/L06_Born.lean:65
+#: Game/Levels/Measurement/L06_Born.lean:51
 msgid "Since §0, the weight §1 is one half. This is the Born rule applied to one normalised state and one projector. For the other outcome: §2, so by the second half of level 5 the two weights add up to §3, which is §4 by level 4. The weight of the outcome §5 is therefore §6, also one half."
 msgstr ""
 
@@ -3874,51 +3479,13 @@ msgid "So far the game has had states but no way to compare two of them. This wo
 msgstr ""
 
 #. §0: `rw [wsum_succ_mul (dbl_cons A)]`
-#: Game/Levels/MPS/L09_Transfer.lean:52
+#: Game/Levels/MPS/L09_Transfer.lean:48
 msgid "Split off the first site: §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:52
-msgid "Split off the next statement. Type §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:52
-msgid "Split off the second property. Type §0."
 msgstr ""
 
 #. §0: `constructor`
 #: Game/Levels/Logic/L07_And.lean:24
 msgid "Split the goal: §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:56
-msgid "Split the last two properties. Type §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:62
-msgid "Split the last two statements. Type §0."
-msgstr ""
-
-#. §0: `← mulVec_mulVec`
-#. §1: `Z`
-#. §2: `X`
-#. §3: `ket1`
-#: Game/Levels/Probability/L10_NotCommute.lean:31
-msgid "Split the product into two actions with §0, let §1 and then §2 act on the state, and use that §3 is normalised."
-msgstr ""
-
-#. §0: `F * S`
-#. §1: `← mulVec_mulVec`
-#. §2: `S`
-#. §3: `ψ`
-#. §4: `hψ`
-#. §5: `rw [← mulVec_mulVec, hψ]`
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:30
-msgid "Split the product §0 again with §1, so that §2 acts on §3 first, and use §4. Type §5."
 msgstr ""
 
 #. §0: `trace_add`
@@ -3936,7 +3503,7 @@ msgstr ""
 #. §1: `«{ih}»`
 #. §2: `P0 * «{B}»`
 #. §3: `P1 * «{B}»`
-#: Game/Levels/MPS2/L05_Boundary.lean:65
+#: Game/Levels/MPS2/L05_Boundary.lean:58
 msgid "Split the vector into its two branches with §0, and use §1 once for each branch. Lean takes §2 for the boundary matrix in the first and §3 in the second."
 msgstr ""
 
@@ -4049,19 +3616,19 @@ msgstr ""
 #. §2: `ket0`
 #. §3: `⟪ket1, (X * Z) *ᵥ ket0⟫ = 1`
 #. §4: `h1`
-#: Game/Levels/Probability/L10_NotCommute.lean:28
+#: Game/Levels/Probability/L10_NotCommute.lean:26
 msgid "State the matrix element of §0 between §1 and §2, §3, as a fact §4."
 msgstr ""
 
 #. §0: `⟪ket0, ket1⟫ = 0`
 #. §1: `h1`
-#: Game/Levels/Probability/L03_Different.lean:23
+#: Game/Levels/Probability/L03_Different.lean:21
 msgid "State the overlap that is known to be zero, §0, as a fact §1."
 msgstr ""
 
 #. §0: `h2`
 #. §1: `i`
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:30
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:25
 msgid "State under the name §0 that qubit §1 is in the register."
 msgstr ""
 
@@ -4069,14 +3636,14 @@ msgstr ""
 #. §1: `∀ s`
 #. §2: `A s * M * B s`
 #. §3: `B s * A s * M`
-#: Game/Levels/Induction/L05_Congr.lean:34
+#: Game/Levels/Induction/L05_Congr.lean:29
 msgid "State what cyclicity does to one term, as a fact §0 that begins with §1: the trace of §2 equals the trace of §3."
 msgstr ""
 
 #. §0: `error_orth`
 #. §1: `⟪ψ, F *ᵥ ψ⟫ = 0`
 #. §2: `h1`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:25
+#: Game/Levels/Probability/L04_ErrorChanges.lean:23
 msgid "State what §0 gives for this error, §1, as a fact §2."
 msgstr ""
 
@@ -4088,7 +3655,7 @@ msgstr ""
 msgid "Superpositions"
 msgstr ""
 
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:42
+#: Game/Levels/ManyQubit/L10_LogicalX.lean:27
 msgid "Supply the operator that flips every qubit."
 msgstr ""
 
@@ -4232,9 +3799,12 @@ msgstr ""
 msgid "Take the factor §0 out of the sum. The rule §1 is used from right to left."
 msgstr ""
 
+#: Game/Levels/Circuit/L06_BellPrep.lean:73
+msgid "Take the number and the sum out of the action of the gate."
+msgstr ""
+
 #. §0: `rw [mulVec_smul, mulVec_add]`
 #: Game/Levels/Circuit/L06_BellPrep.lean:40
-#: Game/Levels/Circuit/L06_BellPrep.lean:73
 msgid "Take the number and the sum out of the action of the gate. Type §0."
 msgstr ""
 
@@ -4258,31 +3828,13 @@ msgid "Take the result of level 6 apart into its two equations: §0."
 msgstr ""
 
 #. §0: `M`
-#: Game/Levels/Induction/L05_Congr.lean:52
+#: Game/Levels/Induction/L05_Congr.lean:42
 msgid "Take the trace out again, and then the factor §0."
-msgstr ""
-
-#. §0: `P1 * 1`
-#. §1: `tidy`
-#: Game/Levels/Channel/L09_Joint.lean:58
-msgid "That leaves §0: routine again. Type §1."
 msgstr ""
 
 #: Game/Levels/Pauli/L01_Rfl.lean:27
 msgid "That was the last free level. From now on the two sides will differ, and you will\n"
 "have to transform one into the other."
-msgstr ""
-
-#. §0: `Q`
-#. §1: `exact hQ`
-#: Game/Levels/Probability/L08_AtMostOne.lean:48
-msgid "That §0 is Hermitian is an assumption. Type §1."
-msgstr ""
-
-#. §0: `Q`
-#. §1: `exact hQQ`
-#: Game/Levels/Probability/L08_AtMostOne.lean:50
-msgid "That §0 is a projector is an assumption. Type §1."
 msgstr ""
 
 #: Game/Levels/Measurement/L09_BellNorm.lean:5
@@ -4355,7 +3907,7 @@ msgid "The GHZ state and its symmetry"
 msgstr ""
 
 #. §0: $c$
-#: Game/Levels/MPS2/L07_GHZ.lean:26
+#: Game/Levels/MPS2/L07_GHZ.lean:25
 msgid "The GHZ state is §0 times the matrix product state of the GHZ tensor on a ring, and a flip of every qubit leaves that matrix product state unchanged."
 msgstr ""
 
@@ -4384,7 +3936,7 @@ msgid "The GHZ state §0 is §1, by §2. In both\n"
 "§3."
 msgstr ""
 
-#: Game/Levels/MPS2/L07_GHZ.lean:31
+#: Game/Levels/MPS2/L07_GHZ.lean:29
 msgid "The GHZ state. Unfold it on the left, and use level 6 on the right."
 msgstr ""
 
@@ -4490,12 +4042,11 @@ msgstr ""
 #. §0: `adjoint_kron`
 #. §1: `Z`
 #. §2: `Z_adjoint`
-#. §3: `rw [adjoint_kron, Z_adjoint]`
-#: Game/Levels/Measurement/L10_Correlation.lean:34
-msgid "The adjoint of a tensor product is taken factor by factor with §0, and §1 is Hermitian by §2. Type §3."
+#: Game/Levels/Measurement/L10_Correlation.lean:27
+msgid "The adjoint of a tensor product is taken factor by factor with §0, and §1 is Hermitian by §2."
 msgstr ""
 
-#: Game/Levels/MPS/L01_Rotate.lean:64
+#: Game/Levels/MPS/L01_Rotate.lean:52
 msgid "The amplitude depends only on the configuration up to rotation of the ring."
 msgstr ""
 
@@ -4510,7 +4061,7 @@ msgstr ""
 #. §1: $Z$
 #. §2: $X$
 #. §3: $Z$
-#: Game/Levels/Probability/L10_NotCommute.lean:76
+#: Game/Levels/Probability/L10_NotCommute.lean:38
 msgid "The anticommutation of Pauli World now has its usual meaning: §0 and §1 do not commute.\n"
 "Two operators with a common eigenbasis commute, so §2 and §3 have none.\n"
 "\n"
@@ -4525,22 +4076,10 @@ msgstr ""
 msgid "The assumption §0 contains §1. Simplify it there: §2."
 msgstr ""
 
-#. §0: `h`
-#: Game/Levels/Channel/L02_Kraus.lean:60
-msgid "The assumption §0 fits."
-msgstr ""
-
 #. §0: `|0⟩`
 #: Game/Doc/Definitions.lean:32
 #: Game/Doc/Definitions.lean:35
 msgid "The basis state §0 of a qubit."
-msgstr ""
-
-#. §0: `1 + 0`
-#. §1: `1`
-#. §2: `tidy`
-#: Game/Levels/Measurement/L06_Born.lean:60
-msgid "The bracket is §0, and then a factor §1 is left: routine. Type §2."
 msgstr ""
 
 #. §0: `Z * X * Z`
@@ -4556,7 +4095,7 @@ msgstr ""
 #. §0: `m + 1`
 #. §1: `(m + n) + 1`
 #. §2: `succ_add`
-#: Game/Levels/Induction/L03_Pow.lean:39
+#: Game/Levels/Induction/L03_Pow.lean:37
 msgid "The case §0. Bring the exponent to the form §1 with §2."
 msgstr ""
 
@@ -4573,7 +4112,7 @@ msgstr ""
 #. §3: `s :: (u ++ v)`
 #. §4: `s`
 #. §5: `wprod_cons`
-#: Game/Levels/Induction/L02_Append.lean:39
+#: Game/Levels/Induction/L02_Append.lean:37
 msgid "The chain §0. Move §1 outside the join with §2, so that the left side reads §3; then peel off §4 on both sides with §5."
 msgstr ""
 
@@ -4606,8 +4145,6 @@ msgstr ""
 #. §10: `L`
 #. §11: `use`
 #. §12: `X ⊗ X ⊗ X`
-#. §13: `tpow_sq`
-#. §14: `tpow_mulVec`
 #: Game/Levels/ManyQubit/L10_LogicalX.lean:7
 msgid "The closing level of this world, and the counterpart of the closing level of Stabilizer\n"
 "Code World. The repetition code on §0 qubits has the checks\n"
@@ -4619,9 +4156,7 @@ msgid "The closing level of this world, and the counterpart of the closing level
 "You are asked to supply the logical §5: an operator §6 that squares to one, commutes\n"
 "with every check, and exchanges §7 and §8. The first condition is new: the closing\n"
 "level of Stabilizer Code World did not ask for it. The statement begins with §9,\n"
-"\"there exists an §10\"; the tactic §11 supplies it, as it supplied §12 there. You need the result of\n"
-"level 8 and two results of Induction World, §13 and §14, which are in\n"
-"your list."
+"\"there exists an §10\"; the tactic §11 supplies it, as it supplied §12 there."
 msgstr ""
 
 #. §0: $\\operatorname{tr}_2$
@@ -4670,8 +4205,6 @@ msgstr ""
 #. §6: `ghz_vec`
 #. §7: `ghz`
 #. §8: $c$
-#. §9: `mulVec_add`
-#. §10: `add_comm : a + b = b + a`
 #: Game/Levels/MPS2/L07_GHZ.lean:7
 msgid "The closing level of this world. Induction World defined the GHZ state of §0 qubits with\n"
 "its normalisation,\n"
@@ -4685,8 +4218,7 @@ msgid "The closing level of this world. Induction World defined the GHZ state of
 "where §4 is §5 on every qubit. Level 6 is in your list as §6. With it both\n"
 "facts carry over to the matrix product state. The GHZ state is the matrix product state of\n"
 "the tensor §7 on a ring, times §8; and a flip of every qubit leaves that matrix\n"
-"product state unchanged. For the second statement you need §9, by which an operator acts on a\n"
-"sum term by term, and §10."
+"product state unchanged."
 msgstr ""
 
 #. §0: $X$
@@ -4697,8 +4229,6 @@ msgstr ""
 #. §5: $X \\otimes 1$
 #. §6: $Z$
 #. §7: `Z_adjoint : Zᴴ = Z`
-#. §8: `adjoint_kron`
-#. §9: `XX_Phi`
 #: Game/Levels/Measurement/L10_Correlation.lean:7
 msgid "The closing level of this world. Measure §0 on the first qubit of a Bell pair; the\n"
 "expectation value is §1. Measure §2 on both and multiply the\n"
@@ -4706,9 +4236,9 @@ msgid "The closing level of this world. Measure §0 on the first qubit of a Bell
 "\n"
 "The first needs no computation of overlaps. §4 is Hermitian, it fixes the Bell state,\n"
 "and it anticommutes with §5. That is the situation of level 8. You need that §6 is\n"
-"Hermitian, §7, and §8 from Two-Qubit World.\n"
+"Hermitian, §7.\n"
 "\n"
-"The second follows from §9 of Two-Qubit World and level 9."
+"The second follows from results you already have."
 msgstr ""
 
 #. §0: $n + 1$
@@ -4805,17 +4335,8 @@ msgstr ""
 
 #. §0: `IZZ_comm_X1`
 #. §1: `exact IZZ_comm_X1`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:39
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:36
 msgid "The commutation relation of the second check with the error is §0, from level 4. Type §1."
-msgstr ""
-
-#. §0: `check_anti`
-#. §1: `i + 1 ≤ n`
-#. §2: `h`
-#. §3: `exact h`
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:40
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:60
-msgid "The condition that §0 asks for is that §1. This is the assumption §2. Type §3."
 msgstr ""
 
 #. §0: `CNOT_def`
@@ -4824,7 +4345,7 @@ msgstr ""
 msgid "The control is off. Unfold the gate with §0 and let its two terms act with §1."
 msgstr ""
 
-#: Game/Levels/Circuit/L01_Table.lean:65
+#: Game/Levels/Circuit/L01_Table.lean:58
 msgid "The control is on. Begin as in the first half."
 msgstr ""
 
@@ -4854,7 +4375,7 @@ msgid "The controlled-NOT is its own inverse."
 msgstr ""
 
 #. §0: `exact CNOT_sq`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:39
+#: Game/Levels/Circuit/L07_UndoTwo.lean:37
 msgid "The controlled-NOT squares to one. That is level 2. Type §0."
 msgstr ""
 
@@ -4909,11 +4430,6 @@ msgstr ""
 msgid "The empty chain. Use §0, unfold the double layer and the empty product §1, and use §2."
 msgstr ""
 
-#. §0: `1`
-#: Game/Levels/MPS/L02_Gauge.lean:24
-msgid "The empty chain: both ordered products are §0."
-msgstr ""
-
 #. §0: $|0\\rangle$
 #. §1: $P_0$
 #. §2: $\\rho \\otimes P_0$
@@ -4944,7 +4460,7 @@ msgstr ""
 
 #. §0: $X$
 #. §1: $Z$
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:82
+#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:42
 msgid "The error and the first check overlap on one qubit, where one has §0 and the other §1: they anticommute. The second check acts on other qubits, and operators that act on different qubits commute. Both results return in the level on the syndrome."
 msgstr ""
 
@@ -4981,43 +4497,13 @@ msgid "The example at the end of level 5, that §0 and §1 commute, is in your l
 "§15"
 msgstr ""
 
-#. §0: `∀ s`
-#. §1: `intro s`
-#: Game/Levels/Induction/L05_Congr.lean:37
-msgid "The fact to prove begins with §0. Fix an index. Type §1."
-msgstr ""
-
 #. §0: `1`
-#. §1: `1 * P0`
-#. §2: `tidy`
-#: Game/Levels/Channel/L08_FirstHalf.lean:39
-msgid "The factor §0 in §1 is routine. Type §2."
-msgstr ""
-
-#. §0: `1`
-#: Game/Levels/MPS/L01_Rotate.lean:58
-#: Game/Levels/Measurement/L03_Superposition.lean:71
+#: Game/Levels/MPS/L01_Rotate.lean:47
 msgid "The factor §0 is routine."
 msgstr ""
 
-#. §0: `1`
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:59
-msgid "The factors §0 are routine."
-msgstr ""
-
-#. §0: `1`
-#. §1: `tidy`
-#: Game/Levels/MPS2/L06_Ring.lean:30
-msgid "The factors §0 in front of the vectors are routine as well. Type §1."
-msgstr ""
-
-#. §0: `1`
-#: Game/Levels/MPS2/L06_Ring.lean:19
-msgid "The factors §0 under the traces are routine."
-msgstr ""
-
 #. §0: `syndrome`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:29
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:27
 msgid "The first check anticommutes with the error, so the theorem §0 of Logic World gives the sign. Apply it."
 msgstr ""
 
@@ -5027,76 +4513,34 @@ msgstr ""
 msgid "The first check fixes §0 and §1."
 msgstr ""
 
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:29
-msgid "The first check. Multiply qubit by qubit on both sides."
-msgstr ""
-
 #. §0: `h1`
 #. §1: `exact h1`
 #: Game/Levels/Circuit/L08_Backwards.lean:34
 msgid "The first equation is §0. Hand it over. Type §1."
 msgstr ""
 
-#. §0: `H`
-#. §1: `exact H_sq`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:44
-msgid "The first factor is §0, which squares to one. Type §1."
-msgstr ""
-
-#. §0: `i`
-#. §1: `h`
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:46
-msgid "The first goal is that §0 is a qubit of the register. This is the assumption §1."
-msgstr ""
-
 #. §0: `check_anti`
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:37
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:36
 msgid "The first goal says that the check and the error anticommute. Level 4 proved it under a condition, so apply §0; the condition is asked for next."
-msgstr ""
-
-#. §0: `n + 1`
-#. §1: `ghz 0`
-#. §2: `h`
-#: Game/Levels/MPS/L05_GHZ.lean:38
-msgid "The first half asks for the trace of a product of §0 copies of §1. Level 4 computes that product; state what it gives as a fact §2."
-msgstr ""
-
-#. §0: `P`
-#. §1: `hP`
-#. §2: `hPP`
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:35
-msgid "The first half begins with two arrows: it holds if §0 is Hermitian and equal to its own square. Assume both, under the names §1 and §2, as you assumed a premise in Logic World."
 msgstr ""
 
 #. §0: $P$
 #. §1: $P\\psi$
 #. §2: $P\\psi$
 #. §3: $P + Q = 1$
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:68
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:64
 msgid "The first half belongs to the projection postulate: for a projective measurement on a normalised state, whenever the outcome of §0 occurs, so that §1 is not zero, the state afterwards is §2 divided by its norm, and the square of that norm is the Born weight. The game states this in words and does not form the normalised vector. The second half says that the two weights add up to one. For a projective measurement they are the probabilities of the two outcomes, which therefore exhaust the possibilities. The identity itself uses only §3."
 msgstr ""
 
 #. §0: $|11\\cdots1\\rangle$
 #. §1: `i ≤ n`
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:60
+#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:54
 msgid "The first half did not use the condition: beyond the register the operator is the identity, which fixes the state too. The second half needs it. Beyond the register it would say that §0 equals minus itself, which is false for a state that is not zero. From the next level on each half is a rule in your list: the first without the condition §1, the second with it."
-msgstr ""
-
-#. §0: `T * T' = 1`
-#. §1: `h1`
-#: Game/Levels/MPS/L03_GaugeAmp.lean:27
-msgid "The first is §0, which is §1."
 msgstr ""
 
 #. §0: `H_X_H`
 #: Game/Levels/Logic/L07_And.lean:26
 msgid "The first part is §0 from Pauli World."
-msgstr ""
-
-#. §0: `h1`
-#. §1: `exact h1`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:50
-msgid "The first property is the first half of level 8, now §0. Type §1."
 msgstr ""
 
 #. §0: `A * A`
@@ -5107,31 +4551,25 @@ msgstr ""
 msgid "The first site carries §0 and the second §1. Use §2 and §3 to replace the two squares by identities."
 msgstr ""
 
-#. §0: `exact P0_adjoint`
-#: Game/Levels/Channel/L10_Dilation.lean:40
-msgid "The first statement says that this state is Hermitian. That is a rule you own. Type §0."
-msgstr ""
-
 #. §0: `0 ⊗ᵥ …`
-#: Game/Levels/Circuit/L01_Table.lean:87
+#: Game/Levels/Circuit/L01_Table.lean:68
 msgid "The first term is §0. The rest is routine."
 msgstr ""
 
 #. §0: `cases XXX_comm with h1 h2`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:46
+#: Game/Levels/Stabilizer/L10_LogicalX.lean:35
 msgid "The first two properties are the two halves of level 8. Take that result apart: §0."
 msgstr ""
 
 #. §0: `decode_X`
-#. §1: `rw [decode_X]`
-#: Game/Levels/Circuit/L10_Dense.lean:83
-msgid "The five factors of the operator product are the left side of §0, the last level. Type §1."
+#: Game/Levels/Circuit/L10_Dense.lean:39
+msgid "The five factors of the operator product are the left side of §0, the last level."
 msgstr ""
 
 #. §0: $Z$
 #. §1: $X$
 #. §2: $|00\\rangle$
-#: Game/Levels/Circuit/L09_Conjugate.lean:54
+#: Game/Levels/Circuit/L09_Conjugate.lean:36
 msgid "The flip on one qubit has become §0 on the first and §1 on the second. Acting on §2, that changes only the second qubit."
 msgstr ""
 
@@ -5173,23 +4611,15 @@ msgstr ""
 #. §1: `← mul_assoc`
 #. §2: `P0_mul_P1`
 #. §3: `rw [← mul_assoc, P0_mul_P1]`
-#: Game/Levels/MPS/L05_GHZ.lean:80
+#: Game/Levels/MPS/L05_GHZ.lean:68
 msgid "The goal contains §0. Bring the projectors together with §1; they are orthogonal, so §2 applies. Type §3."
-msgstr ""
-
-#. §0: `P * (P * B)`
-#. §1: `P`
-#. §2: `← mul_assoc`
-#. §3: `h`
-#: Game/Levels/MPS2/L02_SameEnds.lean:26
-msgid "The goal contains §0. Bring the two §1 together with §2 and use the assumption §3."
 msgstr ""
 
 #. §0: `-ket1 ⊗ᵥ -ket1`
 #. §1: `neg_kprod`
 #. §2: `kprod_neg`
 #. §3: `neg_kprod`
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:53
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:40
 msgid "The goal contains §0. Move both signs out of that tensor product, first the left one with §1 and then the right one with §2. In the other order §3 would act on the outer tensor product, and the two signs would not end up next to each other."
 msgstr ""
 
@@ -5207,29 +4637,13 @@ msgstr ""
 
 #. §0: `a ≤ a + b`
 #. §1: `b`
-#: Game/Levels/Probability/L08_AtMostOne.lean:43
+#: Game/Levels/Probability/L08_AtMostOne.lean:26
 msgid "The goal has the form §0. It holds if §1 is not negative."
 msgstr ""
 
 #. §0: `apply add_nonneg`
 #: Game/Levels/Probability/L06_NotNegative.lean:29
 msgid "The goal is a sum. It is not negative if both terms are not negative: §0."
-msgstr ""
-
-#: Game/Levels/Channel/L03_Dephasing.lean:40
-msgid "The goal is an \"and\" of two statements. Split it."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Measurement/L10_Correlation.lean:29
-msgid "The goal is an \"and\". Split it into the two statements. Type §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/MPS/L05_GHZ.lean:41
-#: Game/Levels/Channel/L05_Coherence.lean:35
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:33
-msgid "The goal is an \"and\". Split it. Type §0."
 msgstr ""
 
 #. §0: `X * A`
@@ -5239,19 +4653,6 @@ msgstr ""
 msgid "The goal is an equation between §0 and §1. Reduce it with §2."
 msgstr ""
 
-#. §0: `∧`
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:25
-msgid "The goal is an §0 of two statements. Split it."
-msgstr ""
-
-#. §0: `∧`
-#. §1: `constructor`
-#: Game/Levels/Circuit/L10_Dense.lean:54
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:27
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:33
-msgid "The goal is an §0. Split it. Type §1."
-msgstr ""
-
 #. §0: `h`
 #. §1: `h1`
 #. §2: `h2`
@@ -5259,24 +4660,14 @@ msgstr ""
 msgid "The goal is back, and the claim §0 is among your assumptions. Take it apart into §1 and §2."
 msgstr ""
 
-#. §0: `h`
-#: Game/Levels/MPS/L04_Uniform.lean:56
-msgid "The goal is now the assumption §0."
-msgstr ""
-
-#. §0: `one_kron_one`
-#: Game/Levels/Circuit/L03_Square.lean:81
-msgid "The goal is now the rule §0 of Two-Qubit World itself. Hand it over."
-msgstr ""
-
 #. §0: `omega`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:41
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:33
 msgid "The goal is now this statement about numbers. §0 proves it."
 msgstr ""
 
 #. §0: `P0 * P0 = P0`
 #. §1: `exact P0_sq`
-#: Game/Levels/MPS/L05_GHZ.lean:51
+#: Game/Levels/MPS/L05_GHZ.lean:39
 msgid "The goal is now §0, one of the facts listed in the introduction. Type §1."
 msgstr ""
 
@@ -5289,19 +4680,12 @@ msgstr ""
 
 #. §0: `tpow X n`
 #. §1: `tpow_sq`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:47
+#: Game/Levels/ManyQubit/L10_LogicalX.lean:30
 msgid "The goal is that §0 squares to one. That is §1 of Induction World. Apply it."
 msgstr ""
 
-#. §0: `X`
-#. §1: `X_sq`
-#. §2: `exact X_sq`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:50
-msgid "The goal is that §0 squares to one: the fact §1 from Pauli World. Type §2."
-msgstr ""
-
 #. §0: `kraus_trace`
-#: Game/Levels/Channel/L04_DephaseTrace.lean:33
+#: Game/Levels/Channel/L04_DephaseTrace.lean:27
 msgid "The goal is the conclusion of level 2, §0. As in Logic World, applying the theorem replaces the goal by what the theorem needs."
 msgstr ""
 
@@ -5338,33 +4722,13 @@ msgstr ""
 msgid "The goal is the conclusion of §0. Type §1."
 msgstr ""
 
-#. §0: `Q *ᵥ ψ`
-#. §1: `Q`
-#. §2: `inner_mulVec_left`
-#: Game/Levels/Probability/L09_Impossible.lean:28
-msgid "The goal is the squared length of §0. Move the §1 of the left slot to the right slot with §2. There the two projectors combine into one, as in level 7."
-msgstr ""
-
 #. §0: `constructor`
 #: Game/Levels/Circuit/L01_Table.lean:36
 msgid "The goal is two statements joined by \"and\". Split it with §0."
 msgstr ""
 
 #. §0: `1 = 0`
-#. §1: `«{h1}»`
-#: Game/Levels/Probability/L03_Different.lean:40
-msgid "The goal is §0, which is §1."
-msgstr ""
-
-#. §0: `1 • ρ = ρ`
-#. §1: `1`
-#. §2: `tidy`
-#: Game/Levels/Channel/L06_PartialTrace.lean:39
-msgid "The goal is §0. A factor §1 in front of an operator is routine. Type §2."
-msgstr ""
-
-#. §0: `1 = 0`
-#: Game/Levels/Probability/L10_NotCommute.lean:68
+#: Game/Levels/Probability/L10_NotCommute.lean:32
 msgid "The goal is §0. A number that equals its own negative is zero."
 msgstr ""
 
@@ -5377,7 +4741,7 @@ msgstr ""
 #. §0: `P0 ⊗ 1 + P1 ⊗ 1 = 1`
 #. §1: `(P0 + P1) ⊗ 1`
 #. §2: `← add_kron`
-#: Game/Levels/Circuit/L03_Square.lean:73
+#: Game/Levels/Circuit/L03_Square.lean:43
 msgid "The goal is §0. Collect the two terms into §1 with §2, and add the projectors."
 msgstr ""
 
@@ -5391,7 +4755,7 @@ msgstr ""
 #. §2: `mul_assoc`
 #. §3: `X_mul_P0`
 #. §4: `X_mul_P1`
-#: Game/Levels/Channel/L05_Coherence.lean:39
+#: Game/Levels/Channel/L05_Coherence.lean:33
 msgid "The goal is §0. In each term move §1 past the projector on its right. §2 regroups the first term so that §3 fits, and then the second, where §4 fits."
 msgstr ""
 
@@ -5406,21 +4770,8 @@ msgstr ""
 #. §2: `inner_smul_left`
 #. §3: `conj_c`
 #. §4: `inner_add_left`
-#. §5: `rw [inner_smul_right, inner_smul_left, conj_c, inner_add_left]`
-#: Game/Levels/Measurement/L06_Born.lean:44
-msgid "The goal is §0. Pull the two numbers out as in level 3, with §1, §2 and §3, and expand the sum in the left slot with §4. Type §5."
-msgstr ""
-
-#. §0: `trace (Kᴴ * (K * ρ)) + trace (Lᴴ * (L * ρ)) = trace ρ`
-#: Game/Levels/Channel/L02_Kraus.lean:44
-msgid "The goal is §0. Regroup both products."
-msgstr ""
-
-#. §0: `P0 * (P1 * X) + P1 * (P0 * X) = 0`
-#. §1: `← mul_assoc`
-#. §2: `rw [← mul_assoc, ← mul_assoc]`
-#: Game/Levels/Channel/L05_Coherence.lean:53
-msgid "The goal is §0. Regroup both terms with §1 so that the two projectors stand together. Type §2."
+#: Game/Levels/Measurement/L06_Born.lean:43
+msgid "The goal is §0. Pull the two numbers out as in level 3, with §1, §2 and §3, and expand the sum in the left slot with §4."
 msgstr ""
 
 #. §0: `False`
@@ -5429,16 +4780,10 @@ msgstr ""
 msgid "The goal is §0. The contradiction will be §1. Apply the fact that says this is impossible."
 msgstr ""
 
-#. §0: `1 = T * 1 * T'`
-#. §1: `1`
-#: Game/Levels/MPS/L02_Gauge.lean:32
-msgid "The goal is §0. The factor §1 is routine."
-msgstr ""
-
 #. §0: `P0 * P0 * P0 + P1 * P0 * P1 = P0`
 #. §1: `P0_sq`
 #. §2: `P1 * P0`
-#: Game/Levels/Channel/L05_Coherence.lean:71
+#: Game/Levels/Channel/L05_Coherence.lean:58
 msgid "The goal is §0. The first term needs §1 twice. The second contains §2, which is zero."
 msgstr ""
 
@@ -5451,39 +4796,9 @@ msgid "The goal is §0. The rules §1, §2 and §3\n"
 "dispose of the signs in that order."
 msgstr ""
 
-#. §0: `c * (c * (1 + 0 + (0 + 1))) = 1`
-#: Game/Levels/Measurement/L03_Superposition.lean:65
-msgid "The goal is §0. The zeros are routine."
-msgstr ""
-
-#. §0: `«{h1}»`
-#. §1: `exact «{h1}»`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:44
-#: Game/Levels/Probability/L10_NotCommute.lean:71
-msgid "The goal is §0. Type §1."
-msgstr ""
-
 #. §0: `intro h`
 #: Game/Levels/Probability/L01_NotEqual.lean:31
 msgid "The goal says that two numbers are different. Assume that they are equal: §0."
-msgstr ""
-
-#. §0: `i ≤ n`
-#. §1: `h`
-#. §2: `omega`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:41
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:33
-msgid "The goal §0 follows from §1 by arithmetic. Type §2."
-msgstr ""
-
-#. §0: `tidy`
-#: Game/Levels/Stabilizer/L08_Recover.lean:43
-msgid "The identity acting on a state does nothing: removing it is routine. Type §0."
-msgstr ""
-
-#. §0: `tidy`
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:63
-msgid "The identity does nothing to a state: routine. Type §0."
 msgstr ""
 
 #. §0: `tpow_one : tpow 1 n = 1`
@@ -5507,7 +4822,7 @@ msgid "The identity on every qubit is the identity of the register:\n"
 "done it."
 msgstr ""
 
-#: Game/Levels/MPS/L02_Gauge.lean:82
+#: Game/Levels/MPS/L02_Gauge.lean:36
 msgid "The inner factors cancelled in pairs. This is why the matrices of a matrix product state are not unique."
 msgstr ""
 
@@ -5608,14 +4923,6 @@ msgstr ""
 msgid "The joint state"
 msgstr ""
 
-#. §0: `X`
-#. §1: `Z`
-#. §2: `X_mul_Z`
-#. §3: `exact X_mul_Z`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:77
-msgid "The last goal says that §0 and §1 anticommute on the single qubit; that is §2. Type §3."
-msgstr ""
-
 #. §0: `kron_sq : A * A = 1 → B * B = 1 → (A ⊗ B) * (A ⊗ B) = 1`
 #. §1: `hA`
 #. §2: `hB`
@@ -5643,23 +4950,14 @@ msgid "The last level is now a rule in your list:\n"
 "§11. Each is a fact in your list, and §12 hands it over, as in Logic World."
 msgstr ""
 
-#: Game/Levels/Measurement/L04_Plus.lean:36
+#: Game/Levels/Measurement/L04_Plus.lean:35
 msgid "The last one has the two states in the other order."
-msgstr ""
-
-#. §0: `|11⟩`
-#. §1: `|00⟩`
-#. §2: `inner_kprod`
-#. §3: `⟪ket1, ket0⟫`
-#. §4: `rw [inner_kprod, inner_ket1_ket0]`
-#: Game/Levels/Measurement/L09_BellNorm.lean:50
-msgid "The last overlap is §0 with §1: factorise it with §2 and put in §3, which is zero. Type §4."
 msgstr ""
 
 #. §0: `P1 * X * X`
 #. §1: `X_sq`
 #. §2: `mul_assoc`
-#: Game/Levels/Channel/L09_Joint.lean:50
+#: Game/Levels/Channel/L09_Joint.lean:40
 msgid "The last term has §0 as its second factor. Move the bracket there and use §1. Give §2 its three factors, so that it moves this bracket and no other."
 msgstr ""
 
@@ -5667,7 +4965,7 @@ msgstr ""
 #. §1: `X * Z`
 #. §2: `X_mul_Z`
 #. §3: `neg_kron`
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:43
+#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:29
 msgid "The left side has §0 on the first qubit and the right side §1. Rewrite with §2, and move the sign out through both tensor products with §3, twice."
 msgstr ""
 
@@ -5677,14 +4975,13 @@ msgstr ""
 #. §3: `neg_kron`
 #. §4: `kron_neg`
 #. §5: `neg_kron`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:45
+#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:35
 msgid "The left side has §0 on the first two qubits. After §1 it contains §2. Move both signs out of that tensor product, the left one first with §3 and then the right one with §4. In the other order §5 would act on the outer tensor product."
 msgstr ""
 
 #. §0: `Phi`
-#. §1: `rw [Phi_def]`
-#: Game/Levels/Circuit/L06_BellPrep.lean:90
-msgid "The left side is the Bell superposition. Unfold §0 on the right. Type §1."
+#: Game/Levels/Circuit/L06_BellPrep.lean:86
+msgid "The left side is the Bell superposition. Unfold §0 on the right."
 msgstr ""
 
 #. §0: `T * A s * T' * (T * wprod A w * T')`
@@ -5694,7 +4991,7 @@ msgstr ""
 #. §4: `(T * A s)`
 #. §5: `← mul_assoc`
 #. §6: `T'`
-#: Game/Levels/MPS/L02_Gauge.lean:52
+#: Game/Levels/MPS/L02_Gauge.lean:28
 msgid "The left side is §0. Bring §1 next to §2 by naming the factors: §3 with §4 as its first factor, in brackets because it is a product, then §5 with §6, twice."
 msgstr ""
 
@@ -5710,40 +5007,7 @@ msgstr ""
 msgid "The left side is §0: the first minus sign belongs to §1 and the second to §2. One sits in the left factor and one in the right, so each of the two rules is needed once."
 msgstr ""
 
-#. §0: `wprod A (u ++ v)`
-#. §1: `ih`
-#: Game/Levels/Induction/L02_Append.lean:50
-msgid "The left side now contains §0, which is what §1 is about."
-msgstr ""
-
-#. §0: `Sᴴ *ᵥ ψ`
-#. §1: `S`
-#. §2: `hS`
-#. §3: `ψ`
-#. §4: `hψ`
-#. §5: `rw [hS, hψ]`
-#: Game/Levels/Measurement/L07_Eigen.lean:43
-msgid "The left slot contains §0. Use that §1 is Hermitian, §2, and that it fixes §3, §4. Type §5."
-msgstr ""
-
-#. §0: `Pᴴ`
-#. §1: `P`
-#: Game/Levels/Probability/L07_ProbNonneg.lean:33
-msgid "The left slot contains §0. Use that §1 is Hermitian."
-msgstr ""
-
-#. §0: `Uᴴ * U`
-#. §1: `h`
-#: Game/Levels/Measurement/L02_Unitary.lean:28
-msgid "The left slot contains §0. Use §1."
-msgstr ""
-
-#. §0: `1 *ᵥ u`
-#: Game/Levels/Measurement/L02_Unitary.lean:31
-msgid "The left slot now reads §0. The identity does nothing to a state: routine."
-msgstr ""
-
-#: Game/Levels/MPS/L06_Canonical.lean:45
+#: Game/Levels/MPS/L06_Canonical.lean:39
 msgid "The left-canonical condition on the tensor is the statement that its matrices are the Kraus operators of a channel."
 msgstr ""
 
@@ -5753,12 +5017,6 @@ msgstr ""
 
 #: Game/Levels/ManyQubit/L10_LogicalX.lean:5
 msgid "The logical X of a chain of any length"
-msgstr ""
-
-#. §0: `ρ`
-#. §1: `intro ρ`
-#: Game/Levels/Channel/L10_Dilation.lean:50
-msgid "The main claim remains, for every §0. Fix one. Type §1."
 msgstr ""
 
 #. §0: $M \\mapsto \\sum_s A_s M A_s^\\dagger$
@@ -5801,194 +5059,97 @@ msgstr ""
 #: Game/Levels/TwoQubit/L09_BellXX.lean:31
 #: Game/Levels/Induction/L01_Word.lean:39
 #: Game/Levels/Induction/L02_Append.lean:32
-#: Game/Levels/Induction/L02_Append.lean:46
+#: Game/Levels/Induction/L02_Append.lean:44
 #: Game/Levels/Induction/L03_Pow.lean:32
-#: Game/Levels/Induction/L03_Pow.lean:49
-#: Game/Levels/Induction/L05_Congr.lean:48
-#: Game/Levels/Induction/L05_Congr.lean:56
+#: Game/Levels/Induction/L03_Pow.lean:47
+#: Game/Levels/Induction/L05_Congr.lean:38
 #: Game/Levels/Induction/L06_AllSites.lean:42
 #: Game/Levels/Induction/L07_AllSquare.lean:31
 #: Game/Levels/Induction/L09_ProductStates.lean:40
-#: Game/Levels/Induction/L10_GHZ.lean:42
 #: Game/Levels/MPS/L01_Rotate.lean:35
-#: Game/Levels/MPS/L01_Rotate.lean:43
-#: Game/Levels/MPS/L01_Rotate.lean:54
-#: Game/Levels/MPS/L02_Gauge.lean:28
-#: Game/Levels/MPS/L02_Gauge.lean:48
-#: Game/Levels/MPS/L02_Gauge.lean:59
-#: Game/Levels/MPS/L02_Gauge.lean:67
-#: Game/Levels/MPS/L02_Gauge.lean:75
-#: Game/Levels/MPS/L03_GaugeAmp.lean:43
-#: Game/Levels/MPS/L03_GaugeAmp.lean:57
 #: Game/Levels/MPS/L04_Uniform.lean:38
-#: Game/Levels/MPS/L04_Uniform.lean:52
-#: Game/Levels/MPS/L05_GHZ.lean:76
+#: Game/Levels/MPS/L05_GHZ.lean:64
 #: Game/Levels/MPS/L07_Double.lean:33
 #: Game/Levels/MPS/L07_Double.lean:41
-#: Game/Levels/MPS/L08_Step.lean:32
+#: Game/Levels/MPS/L08_Step.lean:26
 #: Game/Levels/MPS/L09_Transfer.lean:42
-#: Game/Levels/MPS/L09_Transfer.lean:61
-#: Game/Levels/MPS2/L01_OneQubit.lean:55
-#: Game/Levels/MPS2/L01_OneQubit.lean:63
-#: Game/Levels/MPS2/L02_SameEnds.lean:30
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:27
-#: Game/Levels/MPS2/L04_OneMore.lean:42
-#: Game/Levels/MPS2/L05_Boundary.lean:58
-#: Game/Levels/MPS2/L05_Boundary.lean:72
-#: Game/Levels/MPS2/L05_Boundary.lean:86
-#: Game/Levels/MPS2/L05_Boundary.lean:103
-#: Game/Levels/MPS2/L06_Ring.lean:26
-#: Game/Levels/MPS2/L07_GHZ.lean:35
-#: Game/Levels/MPS2/L07_GHZ.lean:49
-#: Game/Levels/MPS2/L07_GHZ.lean:57
+#: Game/Levels/MPS/L09_Transfer.lean:57
+#: Game/Levels/MPS2/L01_OneQubit.lean:57
+#: Game/Levels/MPS2/L05_Boundary.lean:53
+#: Game/Levels/MPS2/L05_Boundary.lean:65
+#: Game/Levels/MPS2/L05_Boundary.lean:79
+#: Game/Levels/MPS2/L05_Boundary.lean:94
+#: Game/Levels/MPS2/L06_Ring.lean:24
 #: Game/Levels/Circuit/L01_Table.lean:42
-#: Game/Levels/Circuit/L01_Table.lean:50
-#: Game/Levels/Circuit/L01_Table.lean:58
-#: Game/Levels/Circuit/L01_Table.lean:75
-#: Game/Levels/Circuit/L01_Table.lean:83
-#: Game/Levels/Circuit/L03_Square.lean:35
-#: Game/Levels/Circuit/L03_Square.lean:49
-#: Game/Levels/Circuit/L03_Square.lean:63
-#: Game/Levels/Circuit/L03_Square.lean:77
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:30
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:44
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:55
+#: Game/Levels/Circuit/L01_Table.lean:52
+#: Game/Levels/Circuit/L01_Table.lean:64
+#: Game/Levels/Circuit/L03_Square.lean:37
+#: Game/Levels/Circuit/L03_Square.lean:47
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:32
 #: Game/Levels/Circuit/L05_Superposition.lean:26
 #: Game/Levels/Circuit/L06_BellPrep.lean:61
 #: Game/Levels/Circuit/L06_BellPrep.lean:69
-#: Game/Levels/Circuit/L06_BellPrep.lean:86
+#: Game/Levels/Circuit/L06_BellPrep.lean:82
 #: Game/Levels/Circuit/L09_Conjugate.lean:24
-#: Game/Levels/Circuit/L09_Conjugate.lean:35
-#: Game/Levels/Circuit/L10_Dense.lean:66
-#: Game/Levels/Circuit/L10_Dense.lean:79
-#: Game/Levels/Stabilizer/L01_Checks.lean:38
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:35
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:49
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:57
-#: Game/Levels/Stabilizer/L03_Subspace.lean:32
-#: Game/Levels/Stabilizer/L03_Subspace.lean:40
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:39
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:50
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:67
-#: Game/Levels/Stabilizer/L08_Recover.lean:31
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:52
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:71
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:33
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:44
 #: Game/Levels/Channel/L01_Unitary.lean:27
 #: Game/Levels/Channel/L02_Kraus.lean:40
-#: Game/Levels/Channel/L02_Kraus.lean:48
-#: Game/Levels/Channel/L02_Kraus.lean:56
-#: Game/Levels/Channel/L03_Dephasing.lean:56
-#: Game/Levels/Channel/L03_Dephasing.lean:70
-#: Game/Levels/Channel/L05_Coherence.lean:49
-#: Game/Levels/Channel/L05_Coherence.lean:63
-#: Game/Levels/Channel/L05_Coherence.lean:78
+#: Game/Levels/Channel/L03_Dephasing.lean:54
+#: Game/Levels/Channel/L03_Dephasing.lean:66
+#: Game/Levels/Channel/L05_Coherence.lean:43
+#: Game/Levels/Channel/L05_Coherence.lean:52
 #: Game/Levels/Channel/L06_PartialTrace.lean:35
 #: Game/Levels/Channel/L07_Hermitian.lean:39
 #: Game/Levels/Channel/L07_Hermitian.lean:53
-#: Game/Levels/Channel/L08_FirstHalf.lean:33
 #: Game/Levels/Channel/L09_Joint.lean:34
-#: Game/Levels/Channel/L09_Joint.lean:54
-#: Game/Levels/Channel/L10_Dilation.lean:56
-#: Game/Levels/Channel/L10_Dilation.lean:67
 #: Game/Levels/ManyQubit/L01_Site.lean:33
 #: Game/Levels/ManyQubit/L03_SameSite.lean:32
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:59
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:70
-#: Game/Levels/ManyQubit/L08_GHZ.lean:56
-#: Game/Levels/ManyQubit/L08_GHZ.lean:76
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:45
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:59
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:68
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:49
+#: Game/Levels/ManyQubit/L08_GHZ.lean:43
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:39
 #: Game/Levels/Measurement/L01_Orthogonal.lean:27
 #: Game/Levels/Measurement/L02_Unitary.lean:24
 #: Game/Levels/Measurement/L03_Superposition.lean:36
 #: Game/Levels/Measurement/L03_Superposition.lean:47
-#: Game/Levels/Measurement/L03_Superposition.lean:61
-#: Game/Levels/Measurement/L03_Superposition.lean:78
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:48
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:59
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:45
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:56
 #: Game/Levels/Measurement/L06_Born.lean:38
 #: Game/Levels/Measurement/L07_Eigen.lean:39
-#: Game/Levels/Measurement/L09_BellNorm.lean:29
-#: Game/Levels/Measurement/L10_Correlation.lean:53
-#: Game/Levels/Measurement/L10_Correlation.lean:72
-#: Game/Levels/Measurement/L10_Correlation.lean:86
+#: Game/Levels/Measurement/L09_BellNorm.lean:28
 #: Game/Levels/Probability/L01_NotEqual.lean:46
-#: Game/Levels/Probability/L02_NotZero.lean:32
-#: Game/Levels/Probability/L03_Different.lean:33
-#: Game/Levels/Probability/L04_ErrorChanges.lean:38
+#: Game/Levels/Probability/L02_NotZero.lean:29
 #: Game/Levels/Probability/L05_Real.lean:29
-#: Game/Levels/Probability/L07_ProbNonneg.lean:29
-#: Game/Levels/Probability/L08_AtMostOne.lean:36
-#: Game/Levels/Probability/L09_Impossible.lean:38
-#: Game/Levels/Probability/L09_Impossible.lean:52
-#: Game/Levels/Probability/L09_Impossible.lean:63
-#: Game/Levels/Probability/L10_NotCommute.lean:41
-#: Game/Levels/Probability/L10_NotCommute.lean:61
+#: Game/Levels/Probability/L09_Impossible.lean:41
 msgid "The next rule is §0, the last of this step."
 msgstr ""
 
-#. §0: `← mulVec_mulVec`
-#: Game/Levels/Probability/L10_NotCommute.lean:49
-msgid "The next rule is §0; five rules of this step are left."
-msgstr ""
-
 #. §0: `wprod_cons`
-#: Game/Levels/MPS/L05_GHZ.lean:67
-#: Game/Levels/MPS2/L04_OneMore.lean:33
-#: Game/Levels/Channel/L03_Dephasing.lean:47
+#: Game/Levels/MPS/L05_GHZ.lean:55
+#: Game/Levels/Channel/L03_Dephasing.lean:45
 #: Game/Levels/Channel/L09_Joint.lean:25
-#: Game/Levels/ManyQubit/L08_GHZ.lean:47
 #: Game/Levels/Measurement/L06_Born.lean:29
-#: Game/Levels/Measurement/L10_Correlation.lean:63
-#: Game/Levels/Probability/L08_AtMostOne.lean:27
-#: Game/Levels/Probability/L10_NotCommute.lean:52
 msgid "The next rule is §0; four rules of this step are left."
 msgstr ""
 
-#. §0: `tpow_mulVec`
-#: Game/Levels/Induction/L10_GHZ.lean:36
-#: Game/Levels/MPS/L02_Gauge.lean:42
-#: Game/Levels/MPS/L03_GaugeAmp.lean:51
+#. §0: `List.replicate_zero`
 #: Game/Levels/MPS/L04_Uniform.lean:32
-#: Game/Levels/MPS/L05_GHZ.lean:70
+#: Game/Levels/MPS/L05_GHZ.lean:58
 #: Game/Levels/MPS/L09_Transfer.lean:36
-#: Game/Levels/MPS2/L04_OneMore.lean:36
-#: Game/Levels/MPS2/L05_Boundary.lean:80
-#: Game/Levels/MPS2/L05_Boundary.lean:97
-#: Game/Levels/Circuit/L01_Table.lean:69
-#: Game/Levels/Circuit/L03_Square.lean:29
-#: Game/Levels/Circuit/L03_Square.lean:43
-#: Game/Levels/Circuit/L03_Square.lean:57
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:38
-#: Game/Levels/Stabilizer/L01_Checks.lean:32
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:33
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:61
-#: Game/Levels/Stabilizer/L08_Recover.lean:25
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:65
-#: Game/Levels/Channel/L03_Dephasing.lean:50
-#: Game/Levels/Channel/L05_Coherence.lean:43
+#: Game/Levels/MPS2/L05_Boundary.lean:73
+#: Game/Levels/MPS2/L05_Boundary.lean:88
+#: Game/Levels/Circuit/L03_Square.lean:31
+#: Game/Levels/Channel/L03_Dephasing.lean:48
+#: Game/Levels/Channel/L05_Coherence.lean:37
 #: Game/Levels/Channel/L07_Hermitian.lean:33
 #: Game/Levels/Channel/L07_Hermitian.lean:47
-#: Game/Levels/Channel/L08_FirstHalf.lean:27
 #: Game/Levels/Channel/L09_Joint.lean:28
 #: Game/Levels/ManyQubit/L03_SameSite.lean:26
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:53
-#: Game/Levels/ManyQubit/L08_GHZ.lean:50
-#: Game/Levels/ManyQubit/L08_GHZ.lean:70
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:39
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:53
-#: Game/Levels/Measurement/L03_Superposition.lean:55
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:42
+#: Game/Levels/ManyQubit/L08_GHZ.lean:37
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:33
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:39
 #: Game/Levels/Measurement/L06_Born.lean:32
-#: Game/Levels/Measurement/L10_Correlation.lean:47
-#: Game/Levels/Measurement/L10_Correlation.lean:66
-#: Game/Levels/Measurement/L10_Correlation.lean:80
 #: Game/Levels/Probability/L01_NotEqual.lean:40
-#: Game/Levels/Probability/L08_AtMostOne.lean:30
-#: Game/Levels/Probability/L09_Impossible.lean:32
-#: Game/Levels/Probability/L10_NotCommute.lean:35
-#: Game/Levels/Probability/L10_NotCommute.lean:55
 msgid "The next rule is §0; three rules of this step are left."
 msgstr ""
 
@@ -5996,93 +5157,52 @@ msgstr ""
 #: Game/Levels/Pauli/L07_YSq.lean:54
 #: Game/Levels/Pauli/L08_Sum.lean:35
 #: Game/Levels/TwoQubit/L09_BellXX.lean:28
-#: Game/Levels/Induction/L02_Append.lean:43
-#: Game/Levels/Induction/L03_Pow.lean:46
+#: Game/Levels/Induction/L02_Append.lean:41
+#: Game/Levels/Induction/L03_Pow.lean:44
 #: Game/Levels/Induction/L06_AllSites.lean:39
 #: Game/Levels/Induction/L07_AllSquare.lean:28
 #: Game/Levels/Induction/L09_ProductStates.lean:37
-#: Game/Levels/Induction/L10_GHZ.lean:39
-#: Game/Levels/MPS/L02_Gauge.lean:45
-#: Game/Levels/MPS/L02_Gauge.lean:56
-#: Game/Levels/MPS/L03_GaugeAmp.lean:40
-#: Game/Levels/MPS/L03_GaugeAmp.lean:54
 #: Game/Levels/MPS/L04_Uniform.lean:35
-#: Game/Levels/MPS/L04_Uniform.lean:49
-#: Game/Levels/MPS/L05_GHZ.lean:73
+#: Game/Levels/MPS/L05_GHZ.lean:61
 #: Game/Levels/MPS/L07_Double.lean:30
 #: Game/Levels/MPS/L09_Transfer.lean:39
-#: Game/Levels/MPS/L09_Transfer.lean:58
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:24
-#: Game/Levels/MPS2/L04_OneMore.lean:39
-#: Game/Levels/MPS2/L05_Boundary.lean:55
-#: Game/Levels/MPS2/L05_Boundary.lean:69
-#: Game/Levels/MPS2/L05_Boundary.lean:83
-#: Game/Levels/MPS2/L05_Boundary.lean:100
-#: Game/Levels/MPS2/L07_GHZ.lean:46
-#: Game/Levels/Circuit/L01_Table.lean:72
-#: Game/Levels/Circuit/L03_Square.lean:32
-#: Game/Levels/Circuit/L03_Square.lean:46
-#: Game/Levels/Circuit/L03_Square.lean:60
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:27
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:41
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:52
+#: Game/Levels/MPS/L09_Transfer.lean:54
+#: Game/Levels/MPS2/L05_Boundary.lean:50
+#: Game/Levels/MPS2/L05_Boundary.lean:62
+#: Game/Levels/MPS2/L05_Boundary.lean:76
+#: Game/Levels/MPS2/L05_Boundary.lean:91
+#: Game/Levels/Circuit/L03_Square.lean:34
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:29
 #: Game/Levels/Circuit/L05_Superposition.lean:23
 #: Game/Levels/Circuit/L06_BellPrep.lean:58
-#: Game/Levels/Circuit/L06_BellPrep.lean:83
-#: Game/Levels/Circuit/L09_Conjugate.lean:32
-#: Game/Levels/Circuit/L10_Dense.lean:63
-#: Game/Levels/Circuit/L10_Dense.lean:76
-#: Game/Levels/Stabilizer/L01_Checks.lean:35
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:32
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:46
-#: Game/Levels/Stabilizer/L03_Subspace.lean:29
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:36
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:47
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:64
-#: Game/Levels/Stabilizer/L08_Recover.lean:28
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:49
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:68
+#: Game/Levels/Circuit/L06_BellPrep.lean:79
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:30
 #: Game/Levels/Channel/L02_Kraus.lean:37
-#: Game/Levels/Channel/L03_Dephasing.lean:53
-#: Game/Levels/Channel/L03_Dephasing.lean:67
-#: Game/Levels/Channel/L05_Coherence.lean:46
-#: Game/Levels/Channel/L05_Coherence.lean:75
+#: Game/Levels/Channel/L03_Dephasing.lean:51
+#: Game/Levels/Channel/L03_Dephasing.lean:63
+#: Game/Levels/Channel/L05_Coherence.lean:40
 #: Game/Levels/Channel/L07_Hermitian.lean:36
 #: Game/Levels/Channel/L07_Hermitian.lean:50
-#: Game/Levels/Channel/L08_FirstHalf.lean:30
 #: Game/Levels/Channel/L09_Joint.lean:31
-#: Game/Levels/Channel/L10_Dilation.lean:64
 #: Game/Levels/ManyQubit/L01_Site.lean:30
 #: Game/Levels/ManyQubit/L03_SameSite.lean:29
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:56
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:67
-#: Game/Levels/ManyQubit/L08_GHZ.lean:53
-#: Game/Levels/ManyQubit/L08_GHZ.lean:73
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:42
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:56
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:46
+#: Game/Levels/ManyQubit/L08_GHZ.lean:40
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:36
 #: Game/Levels/Measurement/L03_Superposition.lean:33
 #: Game/Levels/Measurement/L03_Superposition.lean:44
-#: Game/Levels/Measurement/L03_Superposition.lean:58
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:45
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:56
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:42
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:53
 #: Game/Levels/Measurement/L06_Born.lean:35
 #: Game/Levels/Measurement/L07_Eigen.lean:36
-#: Game/Levels/Measurement/L10_Correlation.lean:50
-#: Game/Levels/Measurement/L10_Correlation.lean:69
-#: Game/Levels/Measurement/L10_Correlation.lean:83
 #: Game/Levels/Probability/L01_NotEqual.lean:43
-#: Game/Levels/Probability/L02_NotZero.lean:29
+#: Game/Levels/Probability/L02_NotZero.lean:26
 #: Game/Levels/Probability/L05_Real.lean:26
-#: Game/Levels/Probability/L07_ProbNonneg.lean:26
-#: Game/Levels/Probability/L08_AtMostOne.lean:33
-#: Game/Levels/Probability/L09_Impossible.lean:35
-#: Game/Levels/Probability/L09_Impossible.lean:60
-#: Game/Levels/Probability/L10_NotCommute.lean:38
-#: Game/Levels/Probability/L10_NotCommute.lean:58
+#: Game/Levels/Probability/L09_Impossible.lean:38
 msgid "The next rule is §0; two rules of this step are left."
 msgstr ""
 
-#: Game/Levels/Probability/L04_ErrorChanges.lean:49
+#: Game/Levels/Probability/L04_ErrorChanges.lean:37
 msgid "The normalisation served only to exclude the zero vector. For the zero vector the statement is false: every operator sends it to itself."
 msgstr ""
 
@@ -6137,13 +5257,6 @@ msgid "The numbers of the game are complex. For them §0 means that §1 is real 
 "Type §14 as §15."
 msgstr ""
 
-#. §0: `1 ⊗ 1 ⊗ 1`
-#. §1: `one_kron_one`
-#. §2: `rw [one_kron_one, one_kron_one]`
-#: Game/Levels/Stabilizer/L08_Recover.lean:37
-msgid "The operator is now §0. Collect the three identities into one with §1, twice. Type §2."
-msgstr ""
-
 #. §0: `X_add_Z_sq`
 #: Game/Levels/Pauli/L09_HSq.lean:25
 msgid "The operator part is the result of the previous level, §0."
@@ -6192,7 +5305,7 @@ msgstr ""
 msgid "The ordered product of a joined chain is the product of the two ordered products."
 msgstr ""
 
-#: Game/Levels/Induction/L01_Word.lean:49
+#: Game/Levels/Induction/L01_Word.lean:48
 msgid "The ordered product of a list is the product of its matrices, read from left to right."
 msgstr ""
 
@@ -6208,12 +5321,6 @@ msgid "The other case: the projectors at the two ends are different and orthogon
 "The argument is that of the last level. At the end you need §2."
 msgstr ""
 
-#. §0: `1 * 1`
-#. §1: `tidy`
-#: Game/Levels/Stabilizer/L08_Recover.lean:35
-msgid "The other two qubits carry §0: removing it is routine. Type §1."
-msgstr ""
-
 #. §0: $X$
 #. §1: $+1$
 #. §2: $-1$
@@ -6224,7 +5331,7 @@ msgstr ""
 #. §7: $X \\otimes X$
 #. §8: $Z \\otimes 1$
 #. §9: $Z \\otimes Z$
-#: Game/Levels/Measurement/L10_Correlation.lean:101
+#: Game/Levels/Measurement/L10_Correlation.lean:42
 msgid "The outcomes of §0 are §1 and §2. Expectation zero on one qubit means that the two are\n"
 "equally likely. Expectation one for the product means that the two qubits always give the\n"
 "same outcome. So measuring §3 on both qubits of a Bell pair gives §4 or §5, each with\n"
@@ -6245,7 +5352,7 @@ msgstr ""
 #. §4: $(-1, -1)$
 #. §5: $(+1, -1)$
 #. §6: $(+1, +1)$
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:46
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:42
 msgid "The pair of signs §0 is the *syndrome* of a flip on the first qubit. It is the same\n"
 "for every code state: it does not depend on §1 and §2 in §3, so measuring\n"
 "the checks reveals the error and nothing about the stored qubit.\n"
@@ -6261,15 +5368,8 @@ msgid "The partial trace"
 msgstr ""
 
 #. §0: `ptrace_add`
-#: Game/Levels/Channel/L10_Dilation.lean:60
+#: Game/Levels/Channel/L10_Dilation.lean:47
 msgid "The partial trace of a sum of four terms: §0, once for each of the three plus signs."
-msgstr ""
-
-#. §0: `1`
-#. §1: `0`
-#. §2: `tidy`
-#: Game/Levels/Channel/L10_Dilation.lean:91
-msgid "The populations carry the factor §0 and the coherences the factor §1. Removing those factors, and the zero terms that result, is routine. Type §2."
 msgstr ""
 
 #. §0: $A^n$
@@ -6300,7 +5400,7 @@ msgstr ""
 msgid "The previous level simplifies a part of §0."
 msgstr ""
 
-#: Game/Levels/Channel/L01_Unitary.lean:40
+#: Game/Levels/Channel/L01_Unitary.lean:38
 msgid "The probabilities add up to one before and after the evolution."
 msgstr ""
 
@@ -6323,13 +5423,13 @@ msgid "The projector §0."
 msgstr ""
 
 #. §0: `ket1`
-#: Game/Levels/Circuit/L01_Table.lean:79
+#: Game/Levels/Circuit/L01_Table.lean:60
 msgid "The projectors act on §0."
 msgstr ""
 
 #. §0: $X$
 #. §1: $X^2 = 1$
-#: Game/Levels/Induction/L08_FlipBack.lean:42
+#: Game/Levels/Induction/L08_FlipBack.lean:40
 msgid "The proof did not look at the size of the register, and all it used about §0 is that §1: every operator that squares to one gives a register operator that is its own inverse."
 msgstr ""
 
@@ -6338,7 +5438,7 @@ msgid "The reduced state of a product state is its first factor."
 msgstr ""
 
 #. §0: $X$
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:25
+#: Game/Levels/ManyQubit/L10_LogicalX.lean:23
 msgid "The repetition code of any length has a logical §0."
 msgstr ""
 
@@ -6348,14 +5448,9 @@ msgstr ""
 msgid "The reversal of the order is the reason a quantum circuit is undone by applying the inverse gates in reverse. In this level each of the two gates is its own inverse, so §0 is undone by §1."
 msgstr ""
 
-#. §0: `1`
-#: Game/Levels/Induction/L02_Append.lean:36
-msgid "The right side begins with a factor §0, which is routine."
-msgstr ""
-
 #. §0: `site n i X * site n i Z`
 #. §1: `same_anti «{h2}»`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:63
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:42
 msgid "The right side contains §0. Level 3 turns it into minus the product in the other order: use §1. Then move the sign out of the product and cancel the two signs."
 msgstr ""
 
@@ -6364,7 +5459,7 @@ msgstr ""
 #. §2: `s :: []`
 #. §3: `wprod`
 #. §4: `A s * 1`
-#: Game/Levels/MPS/L01_Rotate.lean:50
+#: Game/Levels/MPS/L01_Rotate.lean:44
 msgid "The right side contains §0. The list §1 is §2, a single site in front of the empty list. Reduce the product with the two rules of §3, which leave §4."
 msgstr ""
 
@@ -6372,11 +5467,6 @@ msgstr ""
 #. §1: `h`
 #: Game/Levels/Logic/L04_Apply.lean:21
 msgid "The right side is §0, which is the left side of §1 up to brackets."
-msgstr ""
-
-#. §0: `1`
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:54
-msgid "The right side now has two signs in a row, and only factors of §0 are left besides: routine."
 msgstr ""
 
 #: Game/Levels/MPS2/L06_Ring.lean:5
@@ -6391,7 +5481,7 @@ msgid "The rule asks for its first assumption, now with §0 for §1. It is in yo
 msgstr ""
 
 #. §0: $|00\\cdots0\\rangle + |11\\cdots1\\rangle$
-#: Game/Levels/MPS/L05_GHZ.lean:93
+#: Game/Levels/MPS/L05_GHZ.lean:80
 msgid "The same argument gives amplitude one for the configuration of all ones. Every configuration that is not uniform contains, somewhere around the ring, a zero followed by a one. By translation invariance (level 1) its amplitude is therefore zero. On a ring of at least one site the state is the unnormalised GHZ state §0."
 msgstr ""
 
@@ -6411,26 +5501,16 @@ msgid "The same qubit, and a junk value"
 msgstr ""
 
 #. §0: `comm_fixed`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:36
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:33
 msgid "The second check commutes with the error. That is the case of the last level, §0."
-msgstr ""
-
-#. §0: `ψ`
-#. §1: `exact h2`
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:41
-msgid "The second check fixes §0, which is an assumption. Type §1."
 msgstr ""
 
 #. §0: $1 \\otimes Z \\otimes Z$
 #. §1: $Z$
 #. §2: $|000\\rangle$
 #. §3: $|111\\rangle$
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:67
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:52
 msgid "The second check, §0, with its two §1 on qubits 2 and 3, fixes both states for the same reason. So §2 and §3 lie in the code space."
-msgstr ""
-
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:57
-msgid "The second check. Multiply qubit by qubit again."
 msgstr ""
 
 #. §0: `h2`
@@ -6451,54 +5531,22 @@ msgstr ""
 msgid "The second equation. Assumptions made in the first goal do not carry over, so take level 6 apart here, again into §0 and §1."
 msgstr ""
 
-#. §0: `1 * 1 = 1`
-#. §1: `tidy`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:46
-msgid "The second factor is the identity, and §0 is routine. Type §1."
-msgstr ""
-
-#. §0: `Z`
-#. §1: `ket1`
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:49
-msgid "The second goal is how §0 acts on §1, a fact from Two-Qubit World."
-msgstr ""
-
-#. §0: `Phi`
-#: Game/Levels/Circuit/L10_Dense.lean:38
-msgid "The second half still contains §0. Replace it here too."
-msgstr ""
-
 #. §0: `S`
 #. §1: `F *ᵥ ψ`
-#: Game/Levels/Measurement/L08_Error.lean:30
+#: Game/Levels/Measurement/L08_Error.lean:29
 msgid "The second is that §0 changes the sign of §1. That is the last level of Logic World."
 msgstr ""
 
 #. §0: `|11⟩`
 #. §1: `inner_kprod`
 #. §2: `ket1`
-#. §3: `rw [inner_kprod, inner_ket1_ket1]`
-#: Game/Levels/Measurement/L09_BellNorm.lean:35
-msgid "The second overlap is §0 with itself: factorise it with §1 and put in the overlap of §2 with itself. Type §3."
-msgstr ""
-
-#. §0: `h2`
-#. §1: `exact h2`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:54
-msgid "The second property is the second half of level 8, now §0. Type §1."
-msgstr ""
-
-#. §0: `1 * X * 1`
-#. §1: `1`
-#. §2: `tidy`
-#: Game/Levels/Circuit/L09_Conjugate.lean:49
-msgid "The second site reads §0. Removing the factors §1 is routine. Type §2."
+#: Game/Levels/Measurement/L09_BellNorm.lean:33
+msgid "The second overlap is §0 with itself: factorise it with §1 and put in the overlap of §2 with itself."
 msgstr ""
 
 #. §0: `X ⊗ X`
-#. §1: `rw [XX_Phi, Phi_norm]`
-#: Game/Levels/Measurement/L10_Correlation.lean:92
-msgid "The second statement: §0 fixes the Bell state by Two-Qubit World, and the Bell state is normalised by level 9. Type §1."
+#: Game/Levels/Measurement/L10_Correlation.lean:37
+msgid "The second statement: §0 fixes the Bell state by Two-Qubit World, and the Bell state is normalised by level 9."
 msgstr ""
 
 #. §0: `kprod_neg`
@@ -6549,7 +5597,7 @@ msgstr ""
 
 #. §0: $n$
 #. §1: $n$
-#: Game/Levels/MPS/L10_Norm.lean:25
+#: Game/Levels/MPS/L10_Norm.lean:22
 msgid "The squared norm of a matrix product state on a ring of §0 sites is the trace of the §1-th power of its transfer matrix."
 msgstr ""
 
@@ -6560,7 +5608,6 @@ msgstr ""
 #. §4: `trace (f w)`
 #. §5: `wsum_congr : (∀ w, f w = g w) → wsum n f = wsum n g`
 #. §6: `w`
-#. §7: `dbl_sum`
 #: Game/Levels/MPS/L10_Norm.lean:7
 msgid "The squared norm of the state on a ring of §0 sites is the sum of the weights of all\n"
 "configurations. Two more rules for sums over configurations:\n"
@@ -6571,10 +5618,7 @@ msgid "The squared norm of the state on a ring of §0 sites is the sum of the we
 "configuration §3 to §4. You will see it in the goal; you never have to type it.\n"
 "\n"
 "§5: two sums over configurations agree\n"
-"when their terms agree for every §6.\n"
-"\n"
-"Start from the right side: §7, used from right to left, replaces the power of the\n"
-"transfer matrix by the sum of double layers."
+"when their terms agree for every §6."
 msgstr ""
 
 #: Game/Levels/MPS2/L01_OneQubit.lean:5
@@ -6681,11 +5725,6 @@ msgid "The sum of §0 over all values of the index §1 is written §2. Type §3 
 "The trace is cyclic, §10: §11."
 msgstr ""
 
-#. §0: `ghz_vec`
-#: Game/Levels/MPS2/L07_GHZ.lean:39
-msgid "The symmetry. Write the matrix product state as a vector of the register with §0. It occurs on both sides, and one rewrite replaces both."
-msgstr ""
-
 #: Game/Levels/Stabilizer/L07_Syndrome.lean:5
 msgid "The syndrome"
 msgstr ""
@@ -6714,17 +5753,6 @@ msgstr ""
 msgid "The tensor product §0 of two single-qubit states."
 msgstr ""
 
-#. §0: `ket1`
-#. §1: `tidy`
-#: Game/Levels/Measurement/L06_Born.lean:42
-msgid "The term with §0 has become the zero vector. Removing it is routine. Type §1."
-msgstr ""
-
-#. §0: `0 • …`
-#: Game/Levels/MPS2/L05_Boundary.lean:90
-msgid "The terms §0 are routine."
-msgstr ""
-
 #: Game/Levels/Pauli/L06_XY.lean:5
 msgid "The third Pauli operator"
 msgstr ""
@@ -6747,15 +5775,6 @@ msgid "The third fact relates the two operators, §0:\n"
 "§5 when the sign sits in the left factor."
 msgstr ""
 
-#. §0: `|00⟩`
-#. §1: `|11⟩`
-#. §2: `inner_kprod`
-#. §3: `⟪ket0, ket1⟫`
-#. §4: `rw [inner_kprod, inner_ket0_ket1]`
-#: Game/Levels/Measurement/L09_BellNorm.lean:42
-msgid "The third overlap is §0 with §1: factorise it with §2. Both factors are §3, which is zero. Type §4."
-msgstr ""
-
 #: Game/Levels/TwoQubit/L04_Trace.lean:5
 msgid "The trace factorises"
 msgstr ""
@@ -6776,9 +5795,8 @@ msgid "The trace of an operator is written §0. On a tensor product it factorise
 "In a tensor diagram, closing both wires of §3 gives two separate loops."
 msgstr ""
 
-#. §0: `exact trace_P0`
-#: Game/Levels/Channel/L10_Dilation.lean:48
-msgid "The trace of this state is one. Type §0."
+#: Game/Levels/Channel/L10_Dilation.lean:42
+msgid "The trace of this state is one."
 msgstr ""
 
 #: Game/Levels/MPS/L09_Transfer.lean:5
@@ -6834,14 +5852,8 @@ msgstr ""
 msgid "The two checks of the three-qubit code commute."
 msgstr ""
 
-#. §0: `1`
-#. §1: `tidy`
-#: Game/Levels/Circuit/L09_Conjugate.lean:39
-msgid "The two gates left a factor §0. That is routine. Type §1."
-msgstr ""
-
 #. §0: $v$
-#: Game/Levels/Circuit/L01_Table.lean:98
+#: Game/Levels/Circuit/L01_Table.lean:78
 msgid "The two halves are the truth table of the gate. They hold for every state §0 of the target, and because the gate is linear they determine what it does to every state. From the next level on each half is a rule in your list."
 msgstr ""
 
@@ -6919,49 +5931,19 @@ msgstr ""
 msgid "The two halves of §0 were assumptions of the first goal only. Here §1 is still in one piece: take it apart again."
 msgstr ""
 
-#. §0: `0 ⊗ …`
-#. §1: `1 * 1`
-#: Game/Levels/Circuit/L03_Square.lean:70
-msgid "The two middle terms are §0, and one factor is §1. All of that is routine."
-msgstr ""
-
 #. §0: $|00\\rangle$
 #. §1: $|11\\rangle$
-#: Game/Levels/Measurement/L09_BellNorm.lean:60
+#: Game/Levels/Measurement/L09_BellNorm.lean:43
 msgid "The two product states §0 and §1 are orthogonal and normalised, and the Bell state is their equal superposition."
 msgstr ""
 
 #. §0: `have h1 : i + 1 ≠ i`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:38
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:30
 msgid "The two qubits of the check are different. State this as a fact: §0."
-msgstr ""
-
-#: Game/Levels/MPS2/L02_SameEnds.lean:34
-msgid "The two sides differ by the order under the trace."
-msgstr ""
-
-#. §0: `1`
-#. §1: `tidy`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:75
-msgid "The two sides differ only by factors §0: routine. Type §1."
 msgstr ""
 
 #: Game/Levels/Pauli/L10_HXH.lean:33
 msgid "The two sides differ only in the order of the terms."
-msgstr ""
-
-#. §0: `tidy`
-#: Game/Levels/Measurement/L10_Correlation.lean:90
-msgid "The two signs cancel: routine. Type §0."
-msgstr ""
-
-#: Game/Levels/MPS2/L07_GHZ.lean:61
-msgid "The two terms have changed places."
-msgstr ""
-
-#. §0: `rw [add_comm]`
-#: Game/Levels/Induction/L10_GHZ.lean:46
-msgid "The two terms have exchanged places, and addition is commutative. Type §0."
 msgstr ""
 
 #. §0: `add_comm`
@@ -7020,7 +6002,7 @@ msgstr ""
 
 #. §0: `Q`
 #. §1: `apply prob_nonneg`
-#: Game/Levels/Probability/L08_AtMostOne.lean:46
+#: Game/Levels/Probability/L08_AtMostOne.lean:29
 msgid "The weight of §0 is not negative by the last level. §1 leaves its two premises as goals."
 msgstr ""
 
@@ -7035,19 +6017,13 @@ msgstr ""
 msgid "The word product: §0, the product of the matrices of the tensor §1 along a configuration."
 msgstr ""
 
-#. §0: `1`
-#: Game/Levels/Induction/L03_Pow.lean:36
-msgid "The zero power has become a factor §0 on the right side, which is routine."
-msgstr ""
-
 #. §0: `ket0`
 #. §1: `ket1`
 #: Game/Levels/Measurement/L04_Plus.lean:33
 msgid "Then the overlap of §0 with §1, which is zero."
 msgstr ""
 
-#. §0: `T' * T = 1`
-#: Game/Levels/MPS/L03_GaugeAmp.lean:30
+#. §0: `⟪ket1, ket1⟫ = 1`
 #: Game/Levels/Measurement/L04_Plus.lean:30
 msgid "Then §0."
 msgstr ""
@@ -7058,23 +6034,13 @@ msgstr ""
 msgid "There is an operator that commutes with both checks and exchanges §0 and §1."
 msgstr ""
 
-#. §0: `i`
-#. §1: `i + 1`
-#. §2: `h2`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:23
-#: Game/Levels/ManyQubit/L08_GHZ.lean:26
-#: Game/Levels/ManyQubit/L08_GHZ.lean:29
-#: Game/Levels/ManyQubit/L08_GHZ.lean:32
-msgid "This computation will need that qubit §0 is in the register, as well as qubit §1. State that now, under the name §2, then go on."
-msgstr ""
-
 #. §0: `h`
 #: Game/Levels/Logic/L02_BothSides.lean:19
 msgid "This follows from §0 by rewriting."
 msgstr ""
 
 #. §0: $T$
-#: Game/Levels/MPS/L03_GaugeAmp.lean:64
+#: Game/Levels/MPS/L03_GaugeAmp.lean:36
 msgid "This freedom is what canonical forms use: one looks for a §0 that makes the matrices satisfy a convenient condition. Level 6 starts from a tensor that satisfies such a condition; when one can be reached is a separate question."
 msgstr ""
 
@@ -7095,22 +6061,18 @@ msgid "This identity is the reason the squared norm of a translation-invariant m
 "state on a ring is the trace of a power of its transfer matrix, as you will prove in Matrix Product State World."
 msgstr ""
 
-#: Game/Levels/Induction/L05_Congr.lean:63
+#: Game/Levels/Induction/L05_Congr.lean:47
 msgid "This identity returns in Matrix Product State World, for a tensor in canonical form. The\n"
 "same algebra is the reason a quantum channel preserves the trace.\n"
 "\n"
 "The remaining levels of this world build registers of any number of qubits."
 msgstr ""
 
-#: Game/Levels/Probability/L03_Different.lean:26
-msgid "This is a fact from Measurement World."
-msgstr ""
-
 #: Game/Levels/Probability/L01_NotEqual.lean:53
 msgid "This is a proof by contradiction in three moves: assume the equation, choose the impossible statement to aim at, and derive it."
 msgstr ""
 
-#: Game/Levels/Channel/L08_FirstHalf.lean:44
+#: Game/Levels/Channel/L08_FirstHalf.lean:31
 msgid "This is half of the evolution and not yet a state. The next level multiplies from the right."
 msgstr ""
 
@@ -7123,12 +6085,8 @@ msgstr ""
 #. §0: `ghz`
 #. §1: `0`
 #. §2: `wprod_idem`
-#: Game/Levels/MPS/L05_GHZ.lean:46
+#: Game/Levels/MPS/L05_GHZ.lean:34
 msgid "This is level 4 for the tensor §0 and the index §1. Apply §2."
-msgstr ""
-
-#: Game/Levels/Probability/L09_Impossible.lean:42
-msgid "This is the assumption that the outcome does not occur."
 msgstr ""
 
 #. §0: `X_sq`
@@ -7137,7 +6095,7 @@ msgstr ""
 msgid "This is the fact §0 from Pauli World."
 msgstr ""
 
-#: Game/Levels/Induction/L02_Append.lean:59
+#: Game/Levels/Induction/L02_Append.lean:53
 msgid "This is the first statement of the game that holds for chains of every length."
 msgstr ""
 
@@ -7172,40 +6130,12 @@ msgid "This level is about any two operators §0 and §1 that square to one. Wha
 "§5"
 msgstr ""
 
-#: Game/Levels/Probability/L06_NotNegative.lean:37
-msgid "This number is not negative by one of your assumptions."
-msgstr ""
-
-#. §0: `exact P0_sq`
-#: Game/Levels/Channel/L10_Dilation.lean:44
-msgid "This statement says that the state equals its own square, a rule you own. Type §0."
-msgstr ""
-
 #: Game/Levels/TwoQubit/L03_PauliString.lean:34
 msgid "Three lines, and no computation: the computation was done in level 2. A result with\n"
 "assumptions is used by applying it and then supplying the assumptions. You will do this\n"
 "often from now on.\n"
 "\n"
 "Tensor products of Pauli operators are called Pauli strings. They return in Stabilizer Code World."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Channel/L10_Dilation.lean:42
-msgid "Three statements remain, joined by \"and\". Split off the next. Type §0."
-msgstr ""
-
-#. §0: `H_X_H`
-#. §1: `rw [kron_mul, kron_mul, H_X_H]`
-#: Game/Levels/Circuit/L09_Conjugate.lean:41
-msgid "Three tensor products remain. Multiply them site by site, and use §0. Type §1."
-msgstr ""
-
-#. §0: `tpow X n`
-#. §1: `Z`
-#. §2: `i`
-#. §3: `h2`
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:27
-msgid "To pass §0 through the first §1 you need that qubit §2 is in the register. State it under the name §3."
 msgstr ""
 
 #. §0: $\\operatorname{CNOT}\\,(H \\otimes 1)$
@@ -7247,7 +6177,7 @@ msgstr ""
 #. §0: $Z$
 #. §1: $|00\\cdots0\\rangle$
 #. §2: $|11\\cdots1\\rangle$
-#: Game/Levels/ManyQubit/L08_GHZ.lean:83
+#: Game/Levels/ManyQubit/L08_GHZ.lean:50
 msgid "Together with the last level of Induction World: the GHZ state of any number of qubits is\n"
 "unchanged by every neighbour check and by a flip of all qubits. These operators commute:\n"
 "the checks with one another because they are made of §0 alone, and with the flip of all\n"
@@ -7289,15 +6219,8 @@ msgstr ""
 #. §0: $|0\\rangle$
 #. §1: $|a, 0\\rangle$
 #. §2: $|a, a\\rangle$
-#: Game/Levels/Circuit/L06_BellPrep.lean:95
+#: Game/Levels/Circuit/L06_BellPrep.lean:91
 msgid "Two gates turn a product state into a maximally entangled one. The Hadamard creates the superposition, and the controlled-NOT, with the target in §0, sends each basis term §1 to §2."
-msgstr ""
-
-#. §0: `S`
-#. §1: `ψ`
-#. §2: `exact hψ`
-#: Game/Levels/Measurement/L08_Error.lean:28
-msgid "Two goals remain. The first is that §0 fixes §1, which is an assumption. Type §2."
 msgstr ""
 
 #. §0: `u`
@@ -7325,15 +6248,7 @@ msgid "Two lists §0 and §1 are joined by §2. Joining is defined by\n"
 "case the assumption for §8 is called §9, and you use it with §10."
 msgstr ""
 
-#. §0: `1`
-#. §1: `P0 * 1`
-#. §2: `P1 * X * 1`
-#. §3: `tidy`
-#: Game/Levels/Channel/L09_Joint.lean:48
-msgid "Two of the second factors are a product with §0, namely §1 and §2: routine. Type §3."
-msgstr ""
-
-#: Game/Levels/Probability/L03_Different.lean:46
+#: Game/Levels/Probability/L03_Different.lean:33
 msgid "Two orthogonal normalised vectors are different: the same proof works for any such pair."
 msgstr ""
 
@@ -7404,42 +6319,8 @@ msgstr ""
 msgid "Two signs cancel"
 msgstr ""
 
-#. §0: `1`
-#. §1: `tidy`
-#: Game/Levels/Measurement/L10_Correlation.lean:57
-msgid "Two signs in a row and factors §0 are left: routine. Type §1."
-msgstr ""
-
-#. §0: `1`
-#. §1: `tidy`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:56
-msgid "Two signs in a row, and factors §0 on the third qubit: routine. Type §1."
-msgstr ""
-
-#. §0: `1`
-#. §1: `ket1`
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:61
-msgid "Two signs in a row, and §0 acting on §1: routine."
-msgstr ""
-
 #: Game/Levels/TwoQubit/L01_MixedProduct.lean:5
 msgid "Two sites"
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/MPS2/L07_GHZ.lean:29
-msgid "Two statements joined by \"and\". Split them with §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:27
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:35
-msgid "Two statements joined by \"and\": split them with §0."
-msgstr ""
-
-#. §0: `constructor`
-#: Game/Levels/Channel/L10_Dilation.lean:46
-msgid "Two statements remain, joined by \"and\". Split off the next. Type §0."
 msgstr ""
 
 #: Game/Levels/MPS/L03_GaugeAmp.lean:18
@@ -7499,211 +6380,103 @@ msgstr ""
 #: Game/Levels/Induction/L01_Word.lean:33
 #: Game/Levels/Induction/L01_Word.lean:36
 #: Game/Levels/Induction/L01_Word.lean:40
-#: Game/Levels/Induction/L01_Word.lean:44
 #: Game/Levels/Induction/L02_Append.lean:29
 #: Game/Levels/Induction/L02_Append.lean:33
-#: Game/Levels/Induction/L02_Append.lean:37
-#: Game/Levels/Induction/L02_Append.lean:40
-#: Game/Levels/Induction/L02_Append.lean:44
-#: Game/Levels/Induction/L02_Append.lean:47
-#: Game/Levels/Induction/L02_Append.lean:51
-#: Game/Levels/Induction/L02_Append.lean:54
+#: Game/Levels/Induction/L02_Append.lean:38
+#: Game/Levels/Induction/L02_Append.lean:42
+#: Game/Levels/Induction/L02_Append.lean:45
 #: Game/Levels/Induction/L03_Pow.lean:29
 #: Game/Levels/Induction/L03_Pow.lean:33
-#: Game/Levels/Induction/L03_Pow.lean:37
-#: Game/Levels/Induction/L03_Pow.lean:40
-#: Game/Levels/Induction/L03_Pow.lean:43
-#: Game/Levels/Induction/L03_Pow.lean:47
-#: Game/Levels/Induction/L03_Pow.lean:50
-#: Game/Levels/Induction/L03_Pow.lean:54
+#: Game/Levels/Induction/L03_Pow.lean:38
+#: Game/Levels/Induction/L03_Pow.lean:41
+#: Game/Levels/Induction/L03_Pow.lean:45
+#: Game/Levels/Induction/L03_Pow.lean:48
 #: Game/Levels/Induction/L04_Sum.lean:26
 #: Game/Levels/Induction/L04_Sum.lean:29
-#: Game/Levels/Induction/L05_Congr.lean:32
-#: Game/Levels/Induction/L05_Congr.lean:35
-#: Game/Levels/Induction/L05_Congr.lean:49
-#: Game/Levels/Induction/L05_Congr.lean:53
-#: Game/Levels/Induction/L05_Congr.lean:57
+#: Game/Levels/Induction/L05_Congr.lean:30
+#: Game/Levels/Induction/L05_Congr.lean:39
 #: Game/Levels/Induction/L06_AllSites.lean:36
 #: Game/Levels/Induction/L06_AllSites.lean:40
 #: Game/Levels/Induction/L06_AllSites.lean:43
 #: Game/Levels/Induction/L07_AllSquare.lean:25
 #: Game/Levels/Induction/L07_AllSquare.lean:29
 #: Game/Levels/Induction/L07_AllSquare.lean:32
-#: Game/Levels/Induction/L08_FlipBack.lean:28
-#: Game/Levels/Induction/L08_FlipBack.lean:31
+#: Game/Levels/Induction/L08_FlipBack.lean:30
 #: Game/Levels/Induction/L09_ProductStates.lean:34
 #: Game/Levels/Induction/L09_ProductStates.lean:38
 #: Game/Levels/Induction/L09_ProductStates.lean:41
-#: Game/Levels/Induction/L10_GHZ.lean:33
-#: Game/Levels/Induction/L10_GHZ.lean:37
-#: Game/Levels/Induction/L10_GHZ.lean:40
-#: Game/Levels/Induction/L10_GHZ.lean:43
 #: Game/Levels/MPS/L01_Rotate.lean:32
 #: Game/Levels/MPS/L01_Rotate.lean:36
-#: Game/Levels/MPS/L01_Rotate.lean:40
-#: Game/Levels/MPS/L01_Rotate.lean:44
-#: Game/Levels/MPS/L01_Rotate.lean:48
-#: Game/Levels/MPS/L01_Rotate.lean:55
-#: Game/Levels/MPS/L01_Rotate.lean:59
+#: Game/Levels/MPS/L01_Rotate.lean:42
 #: Game/Levels/MPS/L02_Gauge.lean:22
-#: Game/Levels/MPS/L02_Gauge.lean:25
-#: Game/Levels/MPS/L02_Gauge.lean:29
-#: Game/Levels/MPS/L02_Gauge.lean:33
-#: Game/Levels/MPS/L02_Gauge.lean:36
-#: Game/Levels/MPS/L02_Gauge.lean:39
-#: Game/Levels/MPS/L02_Gauge.lean:43
-#: Game/Levels/MPS/L02_Gauge.lean:46
-#: Game/Levels/MPS/L02_Gauge.lean:49
-#: Game/Levels/MPS/L02_Gauge.lean:53
-#: Game/Levels/MPS/L02_Gauge.lean:57
-#: Game/Levels/MPS/L02_Gauge.lean:60
-#: Game/Levels/MPS/L02_Gauge.lean:64
-#: Game/Levels/MPS/L02_Gauge.lean:68
-#: Game/Levels/MPS/L02_Gauge.lean:72
-#: Game/Levels/MPS/L02_Gauge.lean:76
 #: Game/Levels/MPS/L03_GaugeAmp.lean:22
 #: Game/Levels/MPS/L03_GaugeAmp.lean:25
-#: Game/Levels/MPS/L03_GaugeAmp.lean:28
-#: Game/Levels/MPS/L03_GaugeAmp.lean:31
-#: Game/Levels/MPS/L03_GaugeAmp.lean:34
-#: Game/Levels/MPS/L03_GaugeAmp.lean:37
-#: Game/Levels/MPS/L03_GaugeAmp.lean:41
-#: Game/Levels/MPS/L03_GaugeAmp.lean:44
-#: Game/Levels/MPS/L03_GaugeAmp.lean:48
-#: Game/Levels/MPS/L03_GaugeAmp.lean:52
-#: Game/Levels/MPS/L03_GaugeAmp.lean:55
-#: Game/Levels/MPS/L03_GaugeAmp.lean:58
 #: Game/Levels/MPS/L04_Uniform.lean:26
 #: Game/Levels/MPS/L04_Uniform.lean:29
 #: Game/Levels/MPS/L04_Uniform.lean:33
 #: Game/Levels/MPS/L04_Uniform.lean:36
 #: Game/Levels/MPS/L04_Uniform.lean:39
-#: Game/Levels/MPS/L04_Uniform.lean:43
-#: Game/Levels/MPS/L04_Uniform.lean:46
-#: Game/Levels/MPS/L04_Uniform.lean:50
-#: Game/Levels/MPS/L04_Uniform.lean:53
-#: Game/Levels/MPS/L04_Uniform.lean:57
-#: Game/Levels/MPS/L05_GHZ.lean:33
-#: Game/Levels/MPS/L05_GHZ.lean:36
-#: Game/Levels/MPS/L05_GHZ.lean:39
-#: Game/Levels/MPS/L05_GHZ.lean:44
-#: Game/Levels/MPS/L05_GHZ.lean:47
-#: Game/Levels/MPS/L05_GHZ.lean:64
-#: Game/Levels/MPS/L05_GHZ.lean:68
-#: Game/Levels/MPS/L05_GHZ.lean:71
-#: Game/Levels/MPS/L05_GHZ.lean:74
-#: Game/Levels/MPS/L05_GHZ.lean:77
+#: Game/Levels/MPS/L05_GHZ.lean:32
+#: Game/Levels/MPS/L05_GHZ.lean:35
+#: Game/Levels/MPS/L05_GHZ.lean:52
+#: Game/Levels/MPS/L05_GHZ.lean:56
+#: Game/Levels/MPS/L05_GHZ.lean:59
+#: Game/Levels/MPS/L05_GHZ.lean:62
+#: Game/Levels/MPS/L05_GHZ.lean:65
 #: Game/Levels/MPS/L06_Canonical.lean:30
 #: Game/Levels/MPS/L07_Double.lean:27
 #: Game/Levels/MPS/L07_Double.lean:31
 #: Game/Levels/MPS/L07_Double.lean:34
 #: Game/Levels/MPS/L07_Double.lean:38
 #: Game/Levels/MPS/L07_Double.lean:42
-#: Game/Levels/MPS/L08_Step.lean:29
-#: Game/Levels/MPS/L08_Step.lean:33
+#: Game/Levels/MPS/L08_Step.lean:23
+#: Game/Levels/MPS/L08_Step.lean:27
 #: Game/Levels/MPS/L09_Transfer.lean:30
 #: Game/Levels/MPS/L09_Transfer.lean:33
 #: Game/Levels/MPS/L09_Transfer.lean:37
 #: Game/Levels/MPS/L09_Transfer.lean:40
 #: Game/Levels/MPS/L09_Transfer.lean:43
+#: Game/Levels/MPS/L09_Transfer.lean:51
 #: Game/Levels/MPS/L09_Transfer.lean:55
-#: Game/Levels/MPS/L09_Transfer.lean:59
-#: Game/Levels/MPS/L09_Transfer.lean:62
-#: Game/Levels/MPS/L10_Norm.lean:32
-#: Game/Levels/MPS/L10_Norm.lean:35
+#: Game/Levels/MPS/L09_Transfer.lean:58
 #: Game/Levels/MPS2/L01_OneQubit.lean:46
 #: Game/Levels/MPS2/L01_OneQubit.lean:49
-#: Game/Levels/MPS2/L01_OneQubit.lean:52
-#: Game/Levels/MPS2/L01_OneQubit.lean:56
-#: Game/Levels/MPS2/L01_OneQubit.lean:60
-#: Game/Levels/MPS2/L01_OneQubit.lean:64
-#: Game/Levels/MPS2/L02_SameEnds.lean:24
-#: Game/Levels/MPS2/L02_SameEnds.lean:27
-#: Game/Levels/MPS2/L02_SameEnds.lean:31
-#: Game/Levels/MPS2/L02_SameEnds.lean:35
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:21
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:25
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:28
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:32
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:35
+#: Game/Levels/MPS2/L01_OneQubit.lean:54
+#: Game/Levels/MPS2/L01_OneQubit.lean:58
 #: Game/Levels/MPS2/L04_OneMore.lean:27
-#: Game/Levels/MPS2/L04_OneMore.lean:30
-#: Game/Levels/MPS2/L04_OneMore.lean:34
-#: Game/Levels/MPS2/L04_OneMore.lean:37
-#: Game/Levels/MPS2/L04_OneMore.lean:40
-#: Game/Levels/MPS2/L04_OneMore.lean:43
+#: Game/Levels/MPS2/L05_Boundary.lean:43
 #: Game/Levels/MPS2/L05_Boundary.lean:47
-#: Game/Levels/MPS2/L05_Boundary.lean:52
-#: Game/Levels/MPS2/L05_Boundary.lean:56
+#: Game/Levels/MPS2/L05_Boundary.lean:51
+#: Game/Levels/MPS2/L05_Boundary.lean:54
 #: Game/Levels/MPS2/L05_Boundary.lean:59
 #: Game/Levels/MPS2/L05_Boundary.lean:63
 #: Game/Levels/MPS2/L05_Boundary.lean:66
 #: Game/Levels/MPS2/L05_Boundary.lean:70
-#: Game/Levels/MPS2/L05_Boundary.lean:73
+#: Game/Levels/MPS2/L05_Boundary.lean:74
 #: Game/Levels/MPS2/L05_Boundary.lean:77
-#: Game/Levels/MPS2/L05_Boundary.lean:81
-#: Game/Levels/MPS2/L05_Boundary.lean:84
-#: Game/Levels/MPS2/L05_Boundary.lean:87
-#: Game/Levels/MPS2/L05_Boundary.lean:91
-#: Game/Levels/MPS2/L05_Boundary.lean:94
-#: Game/Levels/MPS2/L05_Boundary.lean:98
-#: Game/Levels/MPS2/L05_Boundary.lean:101
-#: Game/Levels/MPS2/L05_Boundary.lean:104
+#: Game/Levels/MPS2/L05_Boundary.lean:80
+#: Game/Levels/MPS2/L05_Boundary.lean:85
+#: Game/Levels/MPS2/L05_Boundary.lean:89
+#: Game/Levels/MPS2/L05_Boundary.lean:92
+#: Game/Levels/MPS2/L05_Boundary.lean:95
 #: Game/Levels/MPS2/L06_Ring.lean:17
-#: Game/Levels/MPS2/L06_Ring.lean:20
-#: Game/Levels/MPS2/L06_Ring.lean:23
-#: Game/Levels/MPS2/L06_Ring.lean:27
-#: Game/Levels/MPS2/L07_GHZ.lean:32
-#: Game/Levels/MPS2/L07_GHZ.lean:36
-#: Game/Levels/MPS2/L07_GHZ.lean:40
-#: Game/Levels/MPS2/L07_GHZ.lean:43
-#: Game/Levels/MPS2/L07_GHZ.lean:47
-#: Game/Levels/MPS2/L07_GHZ.lean:50
-#: Game/Levels/MPS2/L07_GHZ.lean:54
-#: Game/Levels/MPS2/L07_GHZ.lean:58
-#: Game/Levels/MPS2/L07_GHZ.lean:62
+#: Game/Levels/MPS2/L06_Ring.lean:21
+#: Game/Levels/MPS2/L06_Ring.lean:25
 #: Game/Levels/Circuit/L01_Table.lean:39
 #: Game/Levels/Circuit/L01_Table.lean:43
-#: Game/Levels/Circuit/L01_Table.lean:47
-#: Game/Levels/Circuit/L01_Table.lean:51
-#: Game/Levels/Circuit/L01_Table.lean:55
-#: Game/Levels/Circuit/L01_Table.lean:59
-#: Game/Levels/Circuit/L01_Table.lean:63
-#: Game/Levels/Circuit/L01_Table.lean:66
-#: Game/Levels/Circuit/L01_Table.lean:70
-#: Game/Levels/Circuit/L01_Table.lean:73
-#: Game/Levels/Circuit/L01_Table.lean:76
-#: Game/Levels/Circuit/L01_Table.lean:80
-#: Game/Levels/Circuit/L01_Table.lean:84
-#: Game/Levels/Circuit/L01_Table.lean:88
-#: Game/Levels/Circuit/L03_Square.lean:26
-#: Game/Levels/Circuit/L03_Square.lean:30
-#: Game/Levels/Circuit/L03_Square.lean:33
-#: Game/Levels/Circuit/L03_Square.lean:36
-#: Game/Levels/Circuit/L03_Square.lean:40
+#: Game/Levels/Circuit/L01_Table.lean:49
+#: Game/Levels/Circuit/L01_Table.lean:53
+#: Game/Levels/Circuit/L01_Table.lean:61
+#: Game/Levels/Circuit/L01_Table.lean:65
+#: Game/Levels/Circuit/L03_Square.lean:28
+#: Game/Levels/Circuit/L03_Square.lean:32
+#: Game/Levels/Circuit/L03_Square.lean:35
+#: Game/Levels/Circuit/L03_Square.lean:38
 #: Game/Levels/Circuit/L03_Square.lean:44
-#: Game/Levels/Circuit/L03_Square.lean:47
-#: Game/Levels/Circuit/L03_Square.lean:50
-#: Game/Levels/Circuit/L03_Square.lean:54
-#: Game/Levels/Circuit/L03_Square.lean:58
-#: Game/Levels/Circuit/L03_Square.lean:61
-#: Game/Levels/Circuit/L03_Square.lean:64
-#: Game/Levels/Circuit/L03_Square.lean:68
-#: Game/Levels/Circuit/L03_Square.lean:71
-#: Game/Levels/Circuit/L03_Square.lean:74
-#: Game/Levels/Circuit/L03_Square.lean:78
-#: Game/Levels/Circuit/L03_Square.lean:82
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:24
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:28
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:31
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:35
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:39
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:42
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:45
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:49
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:53
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:56
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:60
+#: Game/Levels/Circuit/L03_Square.lean:48
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:26
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:30
+#: Game/Levels/Circuit/L04_FlipSpreads.lean:33
 #: Game/Levels/Circuit/L05_Superposition.lean:20
 #: Game/Levels/Circuit/L05_Superposition.lean:24
 #: Game/Levels/Circuit/L05_Superposition.lean:27
@@ -7713,121 +6486,41 @@ msgstr ""
 #: Game/Levels/Circuit/L06_BellPrep.lean:62
 #: Game/Levels/Circuit/L06_BellPrep.lean:66
 #: Game/Levels/Circuit/L06_BellPrep.lean:70
+#: Game/Levels/Circuit/L06_BellPrep.lean:76
 #: Game/Levels/Circuit/L06_BellPrep.lean:80
-#: Game/Levels/Circuit/L06_BellPrep.lean:84
-#: Game/Levels/Circuit/L06_BellPrep.lean:87
-#: Game/Levels/Circuit/L07_UndoTwo.lean:35
-#: Game/Levels/Circuit/L07_UndoTwo.lean:42
+#: Game/Levels/Circuit/L06_BellPrep.lean:83
 #: Game/Levels/Circuit/L08_Backwards.lean:37
-#: Game/Levels/Circuit/L08_Backwards.lean:44
 #: Game/Levels/Circuit/L09_Conjugate.lean:21
 #: Game/Levels/Circuit/L09_Conjugate.lean:25
-#: Game/Levels/Circuit/L09_Conjugate.lean:29
-#: Game/Levels/Circuit/L09_Conjugate.lean:33
-#: Game/Levels/Circuit/L09_Conjugate.lean:36
-#: Game/Levels/Circuit/L10_Dense.lean:33
-#: Game/Levels/Circuit/L10_Dense.lean:39
-#: Game/Levels/Circuit/L10_Dense.lean:46
-#: Game/Levels/Circuit/L10_Dense.lean:49
-#: Game/Levels/Circuit/L10_Dense.lean:52
-#: Game/Levels/Circuit/L10_Dense.lean:57
-#: Game/Levels/Circuit/L10_Dense.lean:60
-#: Game/Levels/Circuit/L10_Dense.lean:64
-#: Game/Levels/Circuit/L10_Dense.lean:67
-#: Game/Levels/Circuit/L10_Dense.lean:73
-#: Game/Levels/Circuit/L10_Dense.lean:77
-#: Game/Levels/Circuit/L10_Dense.lean:80
-#: Game/Levels/Stabilizer/L01_Checks.lean:29
-#: Game/Levels/Stabilizer/L01_Checks.lean:33
-#: Game/Levels/Stabilizer/L01_Checks.lean:36
-#: Game/Levels/Stabilizer/L01_Checks.lean:39
-#: Game/Levels/Stabilizer/L01_Checks.lean:43
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:26
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:29
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:33
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:36
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:40
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:43
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:47
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:50
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:54
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:58
-#: Game/Levels/Stabilizer/L02_CodeStates.lean:62
-#: Game/Levels/Stabilizer/L03_Subspace.lean:26
-#: Game/Levels/Stabilizer/L03_Subspace.lean:30
-#: Game/Levels/Stabilizer/L03_Subspace.lean:33
-#: Game/Levels/Stabilizer/L03_Subspace.lean:37
-#: Game/Levels/Stabilizer/L03_Subspace.lean:41
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:30
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:34
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:37
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:40
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:44
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:48
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:51
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:55
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:58
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:62
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:65
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:68
-#: Game/Levels/Stabilizer/L04_ErrorChecks.lean:72
-#: Game/Levels/Stabilizer/L06_CommFixed.lean:22
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:30
-#: Game/Levels/Stabilizer/L07_Syndrome.lean:37
-#: Game/Levels/Stabilizer/L08_Recover.lean:22
-#: Game/Levels/Stabilizer/L08_Recover.lean:26
-#: Game/Levels/Stabilizer/L08_Recover.lean:29
-#: Game/Levels/Stabilizer/L08_Recover.lean:32
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:46
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:50
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:53
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:59
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:62
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:66
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:69
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:72
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:37
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:41
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:44
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:27
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:31
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:34
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:41
+#: Game/Levels/Stabilizer/L02_CodeStates.lean:45
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:28
+#: Game/Levels/Stabilizer/L07_Syndrome.lean:34
+#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:39
 #: Game/Levels/Channel/L01_Unitary.lean:24
 #: Game/Levels/Channel/L01_Unitary.lean:28
-#: Game/Levels/Channel/L01_Unitary.lean:32
-#: Game/Levels/Channel/L01_Unitary.lean:35
 #: Game/Levels/Channel/L02_Kraus.lean:34
 #: Game/Levels/Channel/L02_Kraus.lean:38
 #: Game/Levels/Channel/L02_Kraus.lean:41
-#: Game/Levels/Channel/L02_Kraus.lean:45
-#: Game/Levels/Channel/L02_Kraus.lean:49
-#: Game/Levels/Channel/L02_Kraus.lean:53
-#: Game/Levels/Channel/L02_Kraus.lean:57
-#: Game/Levels/Channel/L02_Kraus.lean:61
-#: Game/Levels/Channel/L02_Kraus.lean:64
-#: Game/Levels/Channel/L03_Dephasing.lean:41
-#: Game/Levels/Channel/L03_Dephasing.lean:44
-#: Game/Levels/Channel/L03_Dephasing.lean:48
-#: Game/Levels/Channel/L03_Dephasing.lean:51
-#: Game/Levels/Channel/L03_Dephasing.lean:54
-#: Game/Levels/Channel/L03_Dephasing.lean:57
-#: Game/Levels/Channel/L03_Dephasing.lean:61
+#: Game/Levels/Channel/L03_Dephasing.lean:42
+#: Game/Levels/Channel/L03_Dephasing.lean:46
+#: Game/Levels/Channel/L03_Dephasing.lean:49
+#: Game/Levels/Channel/L03_Dephasing.lean:52
+#: Game/Levels/Channel/L03_Dephasing.lean:55
+#: Game/Levels/Channel/L03_Dephasing.lean:60
 #: Game/Levels/Channel/L03_Dephasing.lean:64
-#: Game/Levels/Channel/L03_Dephasing.lean:68
-#: Game/Levels/Channel/L03_Dephasing.lean:71
+#: Game/Levels/Channel/L03_Dephasing.lean:67
 #: Game/Levels/Channel/L04_DephaseTrace.lean:22
-#: Game/Levels/Channel/L04_DephaseTrace.lean:25
 #: Game/Levels/Channel/L04_DephaseTrace.lean:28
-#: Game/Levels/Channel/L04_DephaseTrace.lean:31
-#: Game/Levels/Channel/L04_DephaseTrace.lean:34
-#: Game/Levels/Channel/L04_DephaseTrace.lean:37
-#: Game/Levels/Channel/L05_Coherence.lean:33
-#: Game/Levels/Channel/L05_Coherence.lean:40
+#: Game/Levels/Channel/L05_Coherence.lean:34
+#: Game/Levels/Channel/L05_Coherence.lean:38
+#: Game/Levels/Channel/L05_Coherence.lean:41
 #: Game/Levels/Channel/L05_Coherence.lean:44
-#: Game/Levels/Channel/L05_Coherence.lean:47
-#: Game/Levels/Channel/L05_Coherence.lean:50
-#: Game/Levels/Channel/L05_Coherence.lean:60
-#: Game/Levels/Channel/L05_Coherence.lean:64
-#: Game/Levels/Channel/L05_Coherence.lean:72
-#: Game/Levels/Channel/L05_Coherence.lean:76
-#: Game/Levels/Channel/L05_Coherence.lean:79
+#: Game/Levels/Channel/L05_Coherence.lean:49
+#: Game/Levels/Channel/L05_Coherence.lean:53
 #: Game/Levels/Channel/L06_PartialTrace.lean:32
 #: Game/Levels/Channel/L06_PartialTrace.lean:36
 #: Game/Levels/Channel/L07_Hermitian.lean:30
@@ -7838,23 +6531,11 @@ msgstr ""
 #: Game/Levels/Channel/L07_Hermitian.lean:48
 #: Game/Levels/Channel/L07_Hermitian.lean:51
 #: Game/Levels/Channel/L07_Hermitian.lean:54
-#: Game/Levels/Channel/L08_FirstHalf.lean:24
-#: Game/Levels/Channel/L08_FirstHalf.lean:28
-#: Game/Levels/Channel/L08_FirstHalf.lean:31
-#: Game/Levels/Channel/L08_FirstHalf.lean:34
 #: Game/Levels/Channel/L09_Joint.lean:22
 #: Game/Levels/Channel/L09_Joint.lean:26
 #: Game/Levels/Channel/L09_Joint.lean:29
 #: Game/Levels/Channel/L09_Joint.lean:32
 #: Game/Levels/Channel/L09_Joint.lean:35
-#: Game/Levels/Channel/L09_Joint.lean:51
-#: Game/Levels/Channel/L09_Joint.lean:55
-#: Game/Levels/Channel/L10_Dilation.lean:36
-#: Game/Levels/Channel/L10_Dilation.lean:53
-#: Game/Levels/Channel/L10_Dilation.lean:57
-#: Game/Levels/Channel/L10_Dilation.lean:61
-#: Game/Levels/Channel/L10_Dilation.lean:65
-#: Game/Levels/Channel/L10_Dilation.lean:68
 #: Game/Levels/ManyQubit/L01_Site.lean:27
 #: Game/Levels/ManyQubit/L01_Site.lean:31
 #: Game/Levels/ManyQubit/L01_Site.lean:34
@@ -7863,92 +6544,47 @@ msgstr ""
 #: Game/Levels/ManyQubit/L03_SameSite.lean:27
 #: Game/Levels/ManyQubit/L03_SameSite.lean:30
 #: Game/Levels/ManyQubit/L03_SameSite.lean:33
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:33
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:31
 #: Game/Levels/ManyQubit/L04_CheckAnti.lean:36
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:39
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:44
+#: Game/Levels/ManyQubit/L04_CheckAnti.lean:43
 #: Game/Levels/ManyQubit/L04_CheckAnti.lean:47
 #: Game/Levels/ManyQubit/L04_CheckAnti.lean:50
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:54
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:57
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:60
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:64
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:68
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:71
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:38
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:41
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:44
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:47
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:50
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:35
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:38
-#: Game/Levels/ManyQubit/L08_GHZ.lean:24
-#: Game/Levels/ManyQubit/L08_GHZ.lean:27
-#: Game/Levels/ManyQubit/L08_GHZ.lean:30
-#: Game/Levels/ManyQubit/L08_GHZ.lean:33
-#: Game/Levels/ManyQubit/L08_GHZ.lean:36
-#: Game/Levels/ManyQubit/L08_GHZ.lean:39
+#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:37
+#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:42
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:37
+#: Game/Levels/ManyQubit/L08_GHZ.lean:22
+#: Game/Levels/ManyQubit/L08_GHZ.lean:34
+#: Game/Levels/ManyQubit/L08_GHZ.lean:38
+#: Game/Levels/ManyQubit/L08_GHZ.lean:41
 #: Game/Levels/ManyQubit/L08_GHZ.lean:44
-#: Game/Levels/ManyQubit/L08_GHZ.lean:48
-#: Game/Levels/ManyQubit/L08_GHZ.lean:51
-#: Game/Levels/ManyQubit/L08_GHZ.lean:54
-#: Game/Levels/ManyQubit/L08_GHZ.lean:57
-#: Game/Levels/ManyQubit/L08_GHZ.lean:67
-#: Game/Levels/ManyQubit/L08_GHZ.lean:71
-#: Game/Levels/ManyQubit/L08_GHZ.lean:74
-#: Game/Levels/ManyQubit/L08_GHZ.lean:77
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:28
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:31
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:36
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:26
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:30
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:34
+#: Game/Levels/ManyQubit/L09_FlipAll.lean:37
 #: Game/Levels/ManyQubit/L09_FlipAll.lean:40
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:43
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:46
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:50
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:54
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:57
-#: Game/Levels/ManyQubit/L09_FlipAll.lean:60
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:40
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:43
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:48
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:55
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:58
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:65
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:69
 #: Game/Levels/Measurement/L01_Orthogonal.lean:24
 #: Game/Levels/Measurement/L01_Orthogonal.lean:28
 #: Game/Levels/Measurement/L02_Unitary.lean:21
 #: Game/Levels/Measurement/L02_Unitary.lean:25
-#: Game/Levels/Measurement/L02_Unitary.lean:29
-#: Game/Levels/Measurement/L02_Unitary.lean:32
 #: Game/Levels/Measurement/L03_Superposition.lean:30
 #: Game/Levels/Measurement/L03_Superposition.lean:34
 #: Game/Levels/Measurement/L03_Superposition.lean:37
 #: Game/Levels/Measurement/L03_Superposition.lean:41
 #: Game/Levels/Measurement/L03_Superposition.lean:45
 #: Game/Levels/Measurement/L03_Superposition.lean:48
-#: Game/Levels/Measurement/L03_Superposition.lean:52
-#: Game/Levels/Measurement/L03_Superposition.lean:56
-#: Game/Levels/Measurement/L03_Superposition.lean:59
-#: Game/Levels/Measurement/L03_Superposition.lean:62
-#: Game/Levels/Measurement/L03_Superposition.lean:66
-#: Game/Levels/Measurement/L03_Superposition.lean:69
-#: Game/Levels/Measurement/L03_Superposition.lean:72
-#: Game/Levels/Measurement/L03_Superposition.lean:75
-#: Game/Levels/Measurement/L03_Superposition.lean:79
+#: Game/Levels/Measurement/L03_Superposition.lean:54
 #: Game/Levels/Measurement/L04_Plus.lean:22
 #: Game/Levels/Measurement/L04_Plus.lean:25
 #: Game/Levels/Measurement/L04_Plus.lean:28
 #: Game/Levels/Measurement/L04_Plus.lean:31
-#: Game/Levels/Measurement/L04_Plus.lean:34
-#: Game/Levels/Measurement/L04_Plus.lean:37
+#: Game/Levels/Measurement/L04_Plus.lean:36
 #: Game/Levels/Measurement/L05_TwoOutcomes.lean:36
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:39
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:40
 #: Game/Levels/Measurement/L05_TwoOutcomes.lean:43
 #: Game/Levels/Measurement/L05_TwoOutcomes.lean:46
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:49
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:53
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:50
+#: Game/Levels/Measurement/L05_TwoOutcomes.lean:54
 #: Game/Levels/Measurement/L05_TwoOutcomes.lean:57
-#: Game/Levels/Measurement/L05_TwoOutcomes.lean:60
 #: Game/Levels/Measurement/L06_Born.lean:26
 #: Game/Levels/Measurement/L06_Born.lean:30
 #: Game/Levels/Measurement/L06_Born.lean:33
@@ -7959,92 +6595,32 @@ msgstr ""
 #: Game/Levels/Measurement/L07_Eigen.lean:37
 #: Game/Levels/Measurement/L07_Eigen.lean:40
 #: Game/Levels/Measurement/L08_Error.lean:26
-#: Game/Levels/Measurement/L08_Error.lean:31
-#: Game/Levels/Measurement/L09_BellNorm.lean:23
-#: Game/Levels/Measurement/L09_BellNorm.lean:26
-#: Game/Levels/Measurement/L09_BellNorm.lean:30
-#: Game/Levels/Measurement/L10_Correlation.lean:27
-#: Game/Levels/Measurement/L10_Correlation.lean:32
-#: Game/Levels/Measurement/L10_Correlation.lean:41
-#: Game/Levels/Measurement/L10_Correlation.lean:44
-#: Game/Levels/Measurement/L10_Correlation.lean:48
-#: Game/Levels/Measurement/L10_Correlation.lean:51
-#: Game/Levels/Measurement/L10_Correlation.lean:54
-#: Game/Levels/Measurement/L10_Correlation.lean:60
-#: Game/Levels/Measurement/L10_Correlation.lean:64
-#: Game/Levels/Measurement/L10_Correlation.lean:67
-#: Game/Levels/Measurement/L10_Correlation.lean:70
-#: Game/Levels/Measurement/L10_Correlation.lean:73
-#: Game/Levels/Measurement/L10_Correlation.lean:77
-#: Game/Levels/Measurement/L10_Correlation.lean:81
-#: Game/Levels/Measurement/L10_Correlation.lean:84
-#: Game/Levels/Measurement/L10_Correlation.lean:87
+#: Game/Levels/Measurement/L08_Error.lean:30
+#: Game/Levels/Measurement/L09_BellNorm.lean:25
+#: Game/Levels/Measurement/L09_BellNorm.lean:29
 #: Game/Levels/Probability/L01_NotEqual.lean:34
 #: Game/Levels/Probability/L01_NotEqual.lean:37
 #: Game/Levels/Probability/L01_NotEqual.lean:41
 #: Game/Levels/Probability/L01_NotEqual.lean:44
 #: Game/Levels/Probability/L01_NotEqual.lean:47
-#: Game/Levels/Probability/L02_NotZero.lean:20
 #: Game/Levels/Probability/L02_NotZero.lean:23
-#: Game/Levels/Probability/L02_NotZero.lean:26
+#: Game/Levels/Probability/L02_NotZero.lean:27
 #: Game/Levels/Probability/L02_NotZero.lean:30
-#: Game/Levels/Probability/L02_NotZero.lean:33
-#: Game/Levels/Probability/L03_Different.lean:21
-#: Game/Levels/Probability/L03_Different.lean:24
+#: Game/Levels/Probability/L03_Different.lean:22
 #: Game/Levels/Probability/L03_Different.lean:27
-#: Game/Levels/Probability/L03_Different.lean:30
-#: Game/Levels/Probability/L03_Different.lean:34
-#: Game/Levels/Probability/L03_Different.lean:38
-#: Game/Levels/Probability/L03_Different.lean:41
-#: Game/Levels/Probability/L04_ErrorChanges.lean:23
-#: Game/Levels/Probability/L04_ErrorChanges.lean:26
-#: Game/Levels/Probability/L04_ErrorChanges.lean:35
-#: Game/Levels/Probability/L04_ErrorChanges.lean:39
+#: Game/Levels/Probability/L04_ErrorChanges.lean:24
 #: Game/Levels/Probability/L05_Real.lean:23
 #: Game/Levels/Probability/L05_Real.lean:27
 #: Game/Levels/Probability/L05_Real.lean:30
-#: Game/Levels/Probability/L06_NotNegative.lean:38
-#: Game/Levels/Probability/L07_ProbNonneg.lean:23
-#: Game/Levels/Probability/L07_ProbNonneg.lean:27
-#: Game/Levels/Probability/L07_ProbNonneg.lean:30
-#: Game/Levels/Probability/L07_ProbNonneg.lean:34
-#: Game/Levels/Probability/L07_ProbNonneg.lean:37
+#: Game/Levels/Probability/L07_ProbNonneg.lean:25
 #: Game/Levels/Probability/L08_AtMostOne.lean:21
-#: Game/Levels/Probability/L08_AtMostOne.lean:24
-#: Game/Levels/Probability/L08_AtMostOne.lean:28
-#: Game/Levels/Probability/L08_AtMostOne.lean:31
-#: Game/Levels/Probability/L08_AtMostOne.lean:34
-#: Game/Levels/Probability/L08_AtMostOne.lean:37
-#: Game/Levels/Probability/L08_AtMostOne.lean:41
-#: Game/Levels/Probability/L08_AtMostOne.lean:44
+#: Game/Levels/Probability/L08_AtMostOne.lean:27
 #: Game/Levels/Probability/L09_Impossible.lean:23
 #: Game/Levels/Probability/L09_Impossible.lean:26
-#: Game/Levels/Probability/L09_Impossible.lean:29
-#: Game/Levels/Probability/L09_Impossible.lean:33
-#: Game/Levels/Probability/L09_Impossible.lean:36
+#: Game/Levels/Probability/L09_Impossible.lean:31
+#: Game/Levels/Probability/L09_Impossible.lean:35
 #: Game/Levels/Probability/L09_Impossible.lean:39
-#: Game/Levels/Probability/L09_Impossible.lean:43
-#: Game/Levels/Probability/L09_Impossible.lean:46
-#: Game/Levels/Probability/L09_Impossible.lean:49
-#: Game/Levels/Probability/L09_Impossible.lean:53
-#: Game/Levels/Probability/L09_Impossible.lean:57
-#: Game/Levels/Probability/L09_Impossible.lean:61
-#: Game/Levels/Probability/L09_Impossible.lean:64
-#: Game/Levels/Probability/L09_Impossible.lean:68
-#: Game/Levels/Probability/L10_NotCommute.lean:26
-#: Game/Levels/Probability/L10_NotCommute.lean:29
-#: Game/Levels/Probability/L10_NotCommute.lean:32
-#: Game/Levels/Probability/L10_NotCommute.lean:36
-#: Game/Levels/Probability/L10_NotCommute.lean:39
-#: Game/Levels/Probability/L10_NotCommute.lean:42
-#: Game/Levels/Probability/L10_NotCommute.lean:46
-#: Game/Levels/Probability/L10_NotCommute.lean:50
-#: Game/Levels/Probability/L10_NotCommute.lean:53
-#: Game/Levels/Probability/L10_NotCommute.lean:56
-#: Game/Levels/Probability/L10_NotCommute.lean:59
-#: Game/Levels/Probability/L10_NotCommute.lean:62
-#: Game/Levels/Probability/L10_NotCommute.lean:66
-#: Game/Levels/Probability/L10_NotCommute.lean:69
+#: Game/Levels/Probability/L09_Impossible.lean:42
 msgid "Type §0."
 msgstr ""
 
@@ -8070,7 +6646,7 @@ msgstr ""
 
 #. §0: `pow_succ'`
 #. §1: `ih`
-#: Game/Levels/Induction/L03_Pow.lean:42
+#: Game/Levels/Induction/L03_Pow.lean:40
 msgid "Unfold one step of the power on each side with §0, then use §1."
 msgstr ""
 
@@ -8079,20 +6655,6 @@ msgstr ""
 #. §2: `mulVec_add`
 #: Game/Levels/TwoQubit/L09_BellXX.lean:24
 msgid "Unfold the Bell state on both sides with §0, then let the operator pass the number with §1 and the sum with §2."
-msgstr ""
-
-#. §0: `dephase`
-#. §1: `rw [dephase_def]`
-#: Game/Levels/Channel/L10_Dilation.lean:93
-msgid "Unfold the definition of §0 and compare the two sides. Type §1."
-msgstr ""
-
-#. §0: `(X + Z) * (X + Z)`
-#. §1: `A = P0 ⊗ 1`
-#. §2: `B = P1 ⊗ X`
-#. §3: `A * A + B * A + (A * B + B * B)`
-#: Game/Levels/Circuit/L03_Square.lean:25
-msgid "Unfold the gate and expand the product, as you expanded §0 in Pauli World. With §1 and §2 this gives §3."
 msgstr ""
 
 #. §0: `adjoint_add`
@@ -8106,21 +6668,14 @@ msgstr ""
 msgid "Unfold the gate, distribute over its two terms with §0, and multiply factor by factor."
 msgstr ""
 
-#. §0: `add_mul`
-#. §1: `mul_add`
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:23
-msgid "Unfold the gate. On the left side the gate is the first factor, so its sum is expanded with §0; on the right side it is the second factor, which needs §1."
-msgstr ""
-
 #. §0: `← mulVec_mulVec`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:43
+#: Game/Levels/ManyQubit/L08_GHZ.lean:25
 msgid "Unfold the state and let the operator pass the number and the sum, as in the last level of Induction World. Then let the two factors of the check act one after the other: §0, once for each term."
 msgstr ""
 
 #. §0: `ghzState_def`
-#. §1: `rw [ghzState_def, mulVec_smul, mulVec_add]`
 #: Game/Levels/Induction/L10_GHZ.lean:24
-msgid "Unfold the state on both sides with §0, and let the operator pass the number and the sum, as you did for the Bell state in Two-Qubit World. Type §1."
+msgid "Unfold the state on both sides with §0, and let the operator pass the number and the sum, as you did for the Bell state in Two-Qubit World."
 msgstr ""
 
 #. §0: `prob`
@@ -8132,7 +6687,7 @@ msgstr ""
 
 #. §0: `kpow_zero`
 #. §1: `ghz_one_site`
-#: Game/Levels/MPS2/L05_Boundary.lean:51
+#: Game/Levels/MPS2/L05_Boundary.lean:46
 msgid "Unfold the two product states on one qubit with §0. What is left is level 1, §1."
 msgstr ""
 
@@ -8160,9 +6715,8 @@ msgid "Unfold §0 on both sides and bring the number §1 to the front of each si
 msgstr ""
 
 #. §0: `dbl`
-#. §1: `rw [dbl_def, dbl_def, wprod_cons]`
 #: Game/Levels/MPS/L08_Step.lean:20
-msgid "Unfold §0 on both sides and peel off the first site. Type §1."
+msgid "Unfold §0 on both sides and peel off the first site."
 msgstr ""
 
 #. §0: `Y`
@@ -8184,13 +6738,8 @@ msgstr ""
 
 #. §0: `ketp`
 #: Game/Levels/Measurement/L04_Plus.lean:21
-msgid "Unfold §0."
-msgstr ""
-
-#. §0: `Phi`
-#. §1: `rw [Phi_def]`
 #: Game/Levels/Measurement/L09_BellNorm.lean:20
-msgid "Unfold §0. Type §1."
+msgid "Unfold §0."
 msgstr ""
 
 #: Game/Levels/TwoQubit/L07_Unitary.lean:5
@@ -8258,7 +6807,7 @@ msgstr ""
 #. §4: $XP_0X = P_1$
 #. §5: $XP_1X = P_0$
 #. §6: $X$
-#: Game/Levels/MPS2/L07_GHZ.lean:67
+#: Game/Levels/MPS2/L07_GHZ.lean:38
 msgid "Up to the factor §0, two matrices of size §1 describe the GHZ state for every number of qubits. You proved the symmetry on the vector of the register, where the flip exchanges §2 and §3. A remark that this world does not prove: in the tensor the flip exchanges the two projectors, and since §4 and §5 this is a conjugation of both matrices with §6, a change of gauge as in level 3."
 msgstr ""
 
@@ -8279,22 +6828,9 @@ msgstr ""
 msgid "Use the assumption for the operator §0: §1."
 msgstr ""
 
-#: Game/Levels/Circuit/L04_FlipSpreads.lean:34
-msgid "Use the mixed-product rule on all four terms."
-msgstr ""
-
 #. §0: `ptrace_kron`
 #: Game/Levels/Channel/L06_PartialTrace.lean:31
 msgid "Use the rule for a tensor product, §0, then simplify with the assumption."
-msgstr ""
-
-#. §0: `h`
-#. §1: `∑ s, (A s)ᴴ * A s`
-#. §2: `1`
-#. §3: `hA`
-#. §4: `rw [h, hA]`
-#: Game/Levels/MPS/L06_Canonical.lean:34
-msgid "Use §0 to bring in the sum §1, then replace that sum by §2 with the canonical condition §3. Type §4."
 msgstr ""
 
 #. §0: `tpow_mul`
@@ -8307,13 +6843,13 @@ msgstr ""
 
 #. §0: `ih`
 #. §1: `E`
-#: Game/Levels/MPS/L09_Transfer.lean:54
+#: Game/Levels/MPS/L09_Transfer.lean:50
 msgid "Use §0, and compare with the definitions of the power and of §1."
 msgstr ""
 
 #. §0: `error_orth`
 #. §1: `apply error_orth hS`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:28
+#: Game/Levels/Probability/L04_ErrorChanges.lean:26
 msgid "Use §0, and tell it which check is meant, as in Measurement World: §1. Its other two premises are left as goals."
 msgstr ""
 
@@ -8327,11 +6863,6 @@ msgstr ""
 #. §1: `H`
 #: Game/Levels/Pauli/L10_HXH.lean:35
 msgid "Use §0, then let the two factors of §1 meet."
-msgstr ""
-
-#. §0: `h`
-#: Game/Levels/Probability/L09_Impossible.lean:48
-msgid "Use §0. The identity does nothing."
 msgstr ""
 
 #: Game/Levels/Logic/L04_Apply.lean:5
@@ -8369,45 +6900,25 @@ msgid "What happens to a bit flip on the control when it meets a controlled-NOT?
 msgstr ""
 
 #. §0: `w`
-#: Game/Levels/MPS/L10_Norm.lean:34
+#: Game/Levels/MPS/L10_Norm.lean:30
 msgid "What is asked for, for every §0, is level 7."
 msgstr ""
 
 #. §0: `1`
 #. §1: `v`
-#: Game/Levels/Circuit/L01_Table.lean:62
+#: Game/Levels/Circuit/L01_Table.lean:56
 msgid "What is left is routine: §0 acting on §1, a tensor product with the zero state, and a sum with zero."
 msgstr ""
 
 #. §0: `trace 0 = 0`
-#: Game/Levels/MPS2/L03_DifferentEnds.lean:34
+#: Game/Levels/MPS2/L03_DifferentEnds.lean:22
 msgid "What is left is §0."
 msgstr ""
 
-#. §0: `1 = T * T'`
-#. §1: `h1`
-#. §2: `exact h1`
-#. §3: `h1`
-#. §4: `1`
-#: Game/Levels/MPS/L02_Gauge.lean:35
-msgid "What is left is §0. The assumption §1 has the two sides the other way round, so §2 does not fit; rewriting with §3 turns the right side into §4."
-msgstr ""
-
 #. §0: `trace (1 * ρ) = trace ρ`
 #. §1: `1`
-#: Game/Levels/Channel/L02_Kraus.lean:63
-msgid "What is left is §0. The factor §1 inside the trace is routine."
-msgstr ""
-
-#. §0: `trace (1 * ρ) = trace ρ`
-#. §1: `1`
-#: Game/Levels/Channel/L01_Unitary.lean:34
+#: Game/Levels/Channel/L01_Unitary.lean:33
 msgid "What is left is §0. The factor §1 is routine: use the tool of Two-Qubit World."
-msgstr ""
-
-#. §0: `h1`
-#: Game/Levels/Channel/L04_DephaseTrace.lean:36
-msgid "What it needs is the condition on the Kraus operators, which is §0."
 msgstr ""
 
 #. §0: `X * (X * Z)`
@@ -8417,35 +6928,21 @@ msgstr ""
 
 #. §0: `Z`
 #. §1: `ket0`
-#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:40
+#: Game/Levels/ManyQubit/L05_PhaseFlip.lean:39
 msgid "What remains is how §0 acts on §1, a fact from Two-Qubit World."
-msgstr ""
-
-#. §0: `ψ`
-#. §1: `hψ`
-#. §2: `exact hψ`
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:42
-msgid "What remains is that the check fixes §0: the assumption §1. Type §2."
 msgstr ""
 
 #. §0: `trace_zero`
 #. §1: `rw [trace_zero]`
-#: Game/Levels/MPS/L05_GHZ.lean:88
+#: Game/Levels/MPS/L05_GHZ.lean:75
 msgid "What remains is the trace of zero. Use §0. Type §1."
 msgstr ""
 
 #. §0: `c * (c * 2) = 1`
 #. §1: `c * c * 2`
 #. §2: `c_norm`
-#: Game/Levels/Measurement/L03_Superposition.lean:74
+#: Game/Levels/Measurement/L03_Superposition.lean:57
 msgid "What remains is §0. Move the bracket so that it reads §1, which is §2."
-msgstr ""
-
-#. §0: `trace (1 * M) = trace M`
-#. §1: `1`
-#. §2: `tidy`
-#: Game/Levels/MPS/L06_Canonical.lean:40
-msgid "What remains is §0. The factor §1 is routine. Type §2."
 msgstr ""
 
 #. §0: `1 + 1`
@@ -8460,7 +6957,7 @@ msgstr ""
 #. §3: $\\operatorname{tr}(B P_1)$
 #. §4: $P_0$
 #. §5: $P_1$
-#: Game/Levels/MPS2/L05_Boundary.lean:110
+#: Game/Levels/MPS2/L05_Boundary.lean:101
 msgid "Whatever the boundary matrix, only §0 and §1 can appear, with the coefficients §2 and §3. The terms that mix them dropped out because §4 and §5 are orthogonal."
 msgstr ""
 
@@ -8487,7 +6984,7 @@ msgid "When a qubit is added, a projector of the GHZ tensor will stand at each e
 "back moves to the front and meets the other one."
 msgstr ""
 
-#: Game/Levels/Channel/L06_PartialTrace.lean:44
+#: Game/Levels/Channel/L06_PartialTrace.lean:43
 msgid "When two systems are in a product state, ignoring one of them leaves the state of the other as it is. The interesting case is when they have interacted."
 msgstr ""
 
@@ -8537,7 +7034,7 @@ msgstr ""
 
 #. §0: `|000⟩`
 #. §1: `|111⟩`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:43
+#: Game/Levels/Stabilizer/L10_LogicalX.lean:33
 msgid "Which operator exchanges §0 and §1? Supply it."
 msgstr ""
 
@@ -8545,7 +7042,7 @@ msgstr ""
 msgid "Which operator undoes a flip of every qubit? Supply it."
 msgstr ""
 
-#: Game/Levels/Probability/L08_AtMostOne.lean:55
+#: Game/Levels/Probability/L08_AtMostOne.lean:36
 msgid "With levels 5 and 7: in a normalised state, the weight that the Born rule gives to a Hermitian projector, one of two outcomes, is a real number between zero and one, and the two weights add up to one. They may now be called probabilities."
 msgstr ""
 
@@ -8555,47 +7052,36 @@ msgstr ""
 msgid "With the control in §0 the controlled-NOT does nothing, and with the control in §1 it flips the target."
 msgstr ""
 
-#: Game/Levels/Circuit/L10_Dense.lean:72
-msgid "With the flip. Combine the operators into one product, from the outside, step by step."
-msgstr ""
-
-#. §0: `h1`
-#. §1: `h2`
-#. §2: `constructor`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:48
-msgid "With §0 and §1 among the assumptions, split off the first property. Type §2."
-msgstr ""
-
 #. §0: $\\psi = |000\\rangle$
 #. §1: $\\varphi = |111\\rangle$
 #. §2: $a|000\\rangle + b|111\\rangle$
 #. §3: $|abc\\rangle$
 #. §4: $+1, +1$
-#: Game/Levels/Stabilizer/L03_Subspace.lean:47
+#: Game/Levels/Stabilizer/L03_Subspace.lean:31
 msgid "With §0 and §1: every state §2 is a code state. One qubit of information sits in three qubits. (The game does not prove that these are all the code states. They are: the eight basis states §3 are common eigenstates of the two checks, and only these two have the eigenvalues §4.)"
 msgstr ""
 
 #. §0: $B = 1$
 #. §1: $|0\\rangle + |1\\rangle$
-#: Game/Levels/MPS2/L01_OneQubit.lean:70
+#: Game/Levels/MPS2/L01_OneQubit.lean:64
 msgid "With §0 both traces are one, and the vector is §1. Every sum over a qubit index is opened in this way."
 msgstr ""
 
 #. §0: $A = B = X$
 #. §1: `tpow (X * X) n`
 #. §2: `tpow 1 n`
-#: Game/Levels/Induction/L06_AllSites.lean:55
+#: Game/Levels/Induction/L06_AllSites.lean:50
 msgid "With §0 the right side is §1, that is §2, the identity on every site. Flipping every qubit twice does nothing, whatever the size of the register."
 msgstr ""
 
 #. §0: $u = v$
-#: Game/Levels/Measurement/L02_Unitary.lean:37
+#: Game/Levels/Measurement/L02_Unitary.lean:33
 msgid "With §0: a unitary keeps a normalised state normalised. With two different normalised states it keeps their overlap, whose squared modulus is the probability of finding the one when the other was prepared."
 msgstr ""
 
 #. §0: `h1`
 #. §1: `h2`
-#: Game/Levels/Circuit/L10_Dense.lean:56
+#: Game/Levels/Circuit/L10_Dense.lean:33
 msgid "Without the flip, the inverse circuit meets the circuit, and level 6 says that they cancel. Put its two equations among your assumptions as §0 and §1, as in level 7."
 msgstr ""
 
@@ -8615,38 +7101,21 @@ msgstr ""
 #. §3: `ψ`
 #. §4: `«{h0}»`
 #. §5: `inner_zero_right`
-#: Game/Levels/Probability/L02_NotZero.lean:25
+#: Game/Levels/Probability/L02_NotZero.lean:22
 msgid "Write the §0 as §1 with §2, put the zero vector for §3 with §4, and use §5."
-msgstr ""
-
-#. §0: `1`
-#. §1: `«{e}»`
-#: Game/Levels/Probability/L08_AtMostOne.lean:40
-msgid "Write the §0 in the goal as the sum of the two weights, using §1 from right to left."
 msgstr ""
 
 #. §0: `X * P0`
 #. §1: `P1 * X`
 #. §2: `X_mul_P0`
-#. §3: `rw [X_mul_P0]`
-#: Game/Levels/Channel/L08_FirstHalf.lean:37
-msgid "Write §0 as §1 with §2, as in level 5. Type §3."
-msgstr ""
-
-#. §0: `P`
-#. §1: `P * P`
-#. §2: `← hPP`
-#. §3: `← mulVec_mulVec`
-#. §4: `P`
-#. §5: `inner_mulVec`
-#: Game/Levels/Probability/L07_ProbNonneg.lean:22
-msgid "Write §0 as §1 with §2, split the product into two actions with §3, and move the outer §4 to the left slot with §5."
+#: Game/Levels/Channel/L08_FirstHalf.lean:25
+msgid "Write §0 as §1 with §2, as in level 5."
 msgstr ""
 
 #. §0: `1 + 1`
 #. §1: `2 * 1`
 #. §2: `two_mul`
-#: Game/Levels/Measurement/L03_Superposition.lean:68
+#: Game/Levels/Measurement/L03_Superposition.lean:53
 msgid "Write §0 as §1: the rule §2, read from right to left."
 msgstr ""
 
@@ -8656,17 +7125,6 @@ msgstr ""
 
 #: Game/Levels/Pauli/L07_YSq.lean:5
 msgid "Y squares to one"
-msgstr ""
-
-#: Game/Levels/Circuit/L10_Dense.lean:45
-msgid "You began to combine the operators. Combine the remaining pair as well."
-msgstr ""
-
-#. §0: `i`
-#. §1: `i + 1`
-#. §2: `h2`
-#: Game/Levels/ManyQubit/L08_GHZ.lean:35
-msgid "You began with the computation. Its last step needs that qubit §0 is in the register, as well as qubit §1. State that now, under the name §2."
 msgstr ""
 
 #. §0: `rw [mul_assoc, Z_sq, mul_one]`
@@ -8683,26 +7141,16 @@ msgstr ""
 msgid "You changed what you know until it matched what you want. The opposite strategy, changing the goal, would have needed §0."
 msgstr ""
 
-#. §0: `h1`
-#. §1: `h2`
-#: Game/Levels/Circuit/L10_Dense.lean:48
-msgid "You combined the operators first. The product is now the left side of the first equation of level 6. Put its two equations among your assumptions as §0 and §1."
-msgstr ""
-
 #. §0: $\\langle u|v\\rangle = 0$
 #. §1: $\\langle v|u\\rangle = 0$
-#: Game/Levels/Measurement/L03_Superposition.lean:85
+#: Game/Levels/Measurement/L03_Superposition.lean:62
 msgid "You did this computation once, for any two such states. The world uses it twice: for a qubit in the next level, and for the Bell state in level 9. Both §0 and §1 were assumed: for complex vectors each follows from the other, but the rules of this game do not yet say so."
-msgstr ""
-
-#: Game/Levels/MPS2/L05_Boundary.lean:44
-msgid "You fixed the boundary matrix before the induction. The induction hypothesis would then hold for this one matrix only, and the step needs it for two others. Take the line back with *Retry* and start with the induction."
 msgstr ""
 
 #. §0: $X$
 #. §1: $L^2 = 1$
 #. §2: `tpow X n`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:81
+#: Game/Levels/ManyQubit/L10_LogicalX.lean:44
 msgid "You have carried the core of Stabilizer Code World to a chain of any length: on a chain of\n"
 "two or more qubits a bit flip changes the sign of a neighbouring check (level 6), and for\n"
 "every length the stored qubit has a logical §0 that commutes with the checks. The code protects against bit\n"
@@ -8771,7 +7219,7 @@ msgstr ""
 #. §4: $E$
 #. §5: $E$
 #. §6: $1, 1, 0, 0$
-#: Game/Levels/MPS/L10_Norm.lean:40
+#: Game/Levels/MPS/L10_Norm.lean:35
 msgid "You have proved the basic formula of the subject: §0. A sum with\n"
 "exponentially many terms is evaluated by multiplying §1 copies of one matrix. Since\n"
 "§2 is the sum of the §3-th powers of the eigenvalues of §4, a long chain is governed\n"
@@ -8788,22 +7236,14 @@ msgstr ""
 
 #. §0: `h`
 #. §1: `rw [trace_finSum, finSum_congr h]`
-#: Game/Levels/Induction/L05_Congr.lean:45
+#: Game/Levels/Induction/L05_Congr.lean:35
 msgid "You have §0. Move the trace inside the sum and rewrite every term: §1."
 msgstr ""
 
 #. §0: $P_0$
 #. §1: $P_1$
-#: Game/Levels/Channel/L04_DephaseTrace.lean:42
+#: Game/Levels/Channel/L04_DephaseTrace.lean:34
 msgid "You joined two earlier results without opening either of them. Nothing in this proof knows that the Kraus operators are §0 and §1."
-msgstr ""
-
-#. §0: `trace (A s * M * B s)`
-#. §1: `h`
-#. §2: `∀ s`
-#. §3: `trace (B s * A s * M)`
-#: Game/Levels/Induction/L05_Congr.lean:31
-msgid "You moved the trace inside the sum first. Each term is now §0. State as a fact §1, beginning with §2, that it equals §3."
 msgstr ""
 
 #. §0: `h2`
@@ -8820,13 +7260,13 @@ msgstr ""
 #. §2: `ghz_zero`
 #. §3: `trace_P0`
 #. §4: `rw [amp_def, h, ghz_zero, trace_P0]`
-#: Game/Levels/MPS/L05_GHZ.lean:53
+#: Game/Levels/MPS/L05_GHZ.lean:41
 msgid "You now have §0. Unfold the amplitude, use §1, and finish with §2 and §3. Type §4."
 msgstr ""
 
 #. §0: `h`
 #. §1: `h`
-#: Game/Levels/MPS/L03_GaugeAmp.lean:36
+#: Game/Levels/MPS/L03_GaugeAmp.lean:30
 msgid "You now have §0. Write the amplitudes as traces and use §1."
 msgstr ""
 
@@ -8861,7 +7301,7 @@ msgstr ""
 msgid "You proposed the operator first, so Lean asks for the two equations. The first is §0. As in the last level, bring the two factors of §1 together."
 msgstr ""
 
-#: Game/Levels/MPS/L04_Uniform.lean:62
+#: Game/Levels/MPS/L04_Uniform.lean:49
 msgid "You proved this for any tensor with such a matrix. The next level uses it for the GHZ state."
 msgstr ""
 
@@ -8880,39 +7320,9 @@ msgstr ""
 msgid "You rewrote before splitting, and only the first half changed: it now reads §0. Split the goal."
 msgstr ""
 
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:39
-msgid "You rewrote before splitting, and only the first of the two equations changed. Split the goal now."
-msgstr ""
-
-#. §0: `Phi`
-#. §1: `bell_prep`
-#: Game/Levels/Circuit/L10_Dense.lean:32
-msgid "You split first, so each half still contains §0. In this half, replace it by the circuit that prepares it: §1, read from right to left."
-msgstr ""
-
-#. §0: `XXX_comm`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:36
-msgid "You split first. This equation is the first half of level 8. Take §0 apart to have its two halves as assumptions."
-msgstr ""
-
 #. §0: `h`
 #: Game/Levels/Logic/L08_Cases.lean:25
 msgid "You split the goal first, so §0 is still one statement with \"and\". Take it apart to have its two halves."
-msgstr ""
-
-#. §0: `hne`
-#: Game/Levels/ManyQubit/L04_CheckAnti.lean:35
-msgid "You stated the second fact first. The first is still needed: the two qubits of the check are different. State it under a new name, for example §0."
-msgstr ""
-
-#. §0: `dephase X`
-#. §1: `rw`
-#: Game/Levels/Channel/L05_Coherence.lean:32
-msgid "You unfolded before splitting, and only §0 was unfolded: a rule in §1 is fixed by the first place where it fits. Split the goal now."
-msgstr ""
-
-#: Game/Levels/MPS/L05_GHZ.lean:32
-msgid "You unfolded the first amplitude before splitting the goal. That does no harm. Split the goal now, or unfold the second amplitude first."
 msgstr ""
 
 #. §0: `Phi`
@@ -8923,36 +7333,15 @@ msgstr ""
 msgid "You unfolded §0 first. Now compute the left side: let §1 act on the product state factor by factor, and use the last level for §2 on §3."
 msgstr ""
 
-#. §0: `Phi`
-#. §1: `XX_Phi`
-#. §2: `Phi_norm`
-#. §3: `Phi`
-#: Game/Levels/Measurement/L10_Correlation.lean:26
-msgid "You unfolded §0 in both halves. The results §1 and §2, which the second half needs, are stated for §3 itself. Fold it back (or delete the line), then split the goal."
-msgstr ""
-
 #. §0: `trace_same P0_sq`
-#: Game/Levels/MPS2/L02_SameEnds.lean:40
+#: Game/Levels/MPS2/L02_SameEnds.lean:29
 msgid "You will use this as §0: the name of the rule, followed by the fact that the projector equals its own square."
-msgstr ""
-
-#. §0: `1`
-#. §1: `tidy`
-#: Game/Levels/Circuit/L10_Dense.lean:70
-msgid "§0 acting on a state is routine. Type §1."
-msgstr ""
-
-#. §0: `tpow X n`
-#. §1: `tpow_mulVec`
-#. §2: `X_ket0`
-#: Game/Levels/ManyQubit/L10_LogicalX.lean:64
-msgid "§0 acts on a product state qubit by qubit: §1 from Induction World, then §2."
 msgstr ""
 
 #. §0: $K$
 #. §1: $L$
 #. §2: $K^\\dagger K + L^\\dagger L = 1$
-#: Game/Levels/Channel/L02_Kraus.lean:69
+#: Game/Levels/Channel/L02_Kraus.lean:52
 msgid "§0 and §1 are called Kraus operators. A map of this form sends positive operators to\n"
 "positive operators, and it still does so when it acts on one part of a larger system and\n"
 "leaves the rest alone: it is completely positive. With the condition\n"
@@ -9033,48 +7422,11 @@ msgid "§0 and §1 square to the identity by the facts you were given. For §2 y
 "§9 regroups a product of the form §10."
 msgstr ""
 
-#. §0: `h1`
-#. §1: `h2`
-#. §2: `XXX_comm`
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:40
-msgid "§0 and §1 were assumptions of the first goal only. Take §2 apart again; the rest then goes as on the main route."
-msgstr ""
-
-#. §0: `syndrome`
-#. §1: `S`
-#. §2: `F`
-#. §3: `exact hSF`
-#: Game/Levels/Measurement/L08_Error.lean:33
-msgid "§0 asks first for the anticommutation of §1 and §2, which is an assumption. Type §3."
-msgstr ""
-
-#. §0: `syndrome`
-#. §1: `S`
-#. §2: `ψ`
-#. §3: `hψ`
-#. §4: `exact hψ`
-#: Game/Levels/Measurement/L08_Error.lean:35
-msgid "§0 asks last for the proof that §1 fixes §2. That is your assumption §3. Type §4."
-msgstr ""
-
-#. §0: `inv_mul`
-#. §1: `constructor`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:37
-msgid "§0 asks that both gates square to one, as one statement with \"and\". Split it. Type §1."
-msgstr ""
-
 #. §0: `inv_mul`
 #. §1: `X`
 #. §2: `Z`
 #: Game/Levels/Logic/L09_Define.lean:77
 msgid "§0 asks that §1 and §2 each square to one, as one statement with \"and\". Split it."
-msgstr ""
-
-#. §0: `tpow_sq`
-#. §1: `X`
-#. §2: `exact X_sq`
-#: Game/Levels/Induction/L08_FlipBack.lean:33
-msgid "§0 asks that §1 squares to one, a fact from Pauli World. Type §2."
 msgstr ""
 
 #. §0: $X$
@@ -9143,7 +7495,7 @@ msgstr ""
 #. §4: $Z$
 #. §5: `X`
 #. §6: `Z`
-#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:82
+#: Game/Levels/Stabilizer/L09_LogicalChecks.lean:47
 msgid "§0 commutes with both checks. By §1 it maps code states to code states. Two tensor products of §2, §3 and §4 commute when the number of qubits on which one has §5 and the other §6 is even, and anticommute when it is odd."
 msgstr ""
 
@@ -9185,7 +7537,7 @@ msgstr ""
 #. §0: `Z`
 #. §1: `ket0`
 #. §2: `ket1`
-#: Game/Levels/Measurement/L10_Correlation.lean:76
+#: Game/Levels/Measurement/L10_Correlation.lean:34
 msgid "§0 fixes §1, and gives a sign on §2 in both factors of the second term. Move both signs out of the tensor product."
 msgstr ""
 
@@ -9246,13 +7598,6 @@ msgstr ""
 msgid "§0 is now the goal."
 msgstr ""
 
-#. §0: `1 * 1 = 1`
-#. §1: `tidy`
-#: Game/Levels/Measurement/L09_BellNorm.lean:33
-#: Game/Levels/Measurement/L09_BellNorm.lean:48
-msgid "§0 is routine. Type §1."
-msgstr ""
-
 #. §0: $X \\otimes X \\otimes X$
 #. §1: $X$
 #. §2: $a|000\\rangle + b|111\\rangle$
@@ -9272,7 +7617,7 @@ msgstr ""
 #. §16: $|111\\rangle$
 #. §17: $(-1, +1)$
 #. §18: $X \\otimes X \\otimes X$
-#: Game/Levels/Stabilizer/L10_LogicalX.lean:77
+#: Game/Levels/Stabilizer/L10_LogicalX.lean:47
 msgid "§0 is the *logical* §1 of the code: it sends §2 to\n"
 "§3. It is not a product of checks, since every check fixes §4.\n"
 "\n"
@@ -9346,11 +7691,6 @@ msgstr ""
 #: Game/Doc/Definitions.lean:157
 msgid "§0 is the dimension of a register of §1 systems of dimension §2 each. For\n"
 "qubits, §3 is §4."
-msgstr ""
-
-#. §0: `«{e}»`
-#: Game/Levels/Probability/L09_Impossible.lean:67
-msgid "§0 is the goal."
 msgstr ""
 
 #. §0: `⟪u, v⟫`
@@ -9585,7 +7925,7 @@ msgstr ""
 #. §0: `«{h1}»`
 #. §1: `1 = 0`
 #. §2: `one_ne_zero`
-#: Game/Levels/Probability/L03_Different.lean:37
+#: Game/Levels/Probability/L03_Different.lean:26
 msgid "§0 now says §1. That is impossible: apply §2."
 msgstr ""
 
@@ -9600,9 +7940,8 @@ msgstr ""
 #. §1: `A s * wprod A []`
 #. §2: `wprod_nil`
 #. §3: `1`
-#. §4: `rw [wprod_cons, wprod_nil]`
-#: Game/Levels/MPS/L01_Rotate.lean:51
-msgid "§0 peels off the site and leaves §1; §2 turns the product along the empty list into §3. Type §4."
+#: Game/Levels/MPS/L01_Rotate.lean:45
+msgid "§0 peels off the site and leaves §1; §2 turns the product along the empty list into §3."
 msgstr ""
 
 #. §0: `use B`
@@ -9708,24 +8047,11 @@ msgid "§0 rewrites the goal with the equation §1: it finds the first place whe
 "When all its rewrites are done, §16 closes the goal by itself if both sides have become identical."
 msgstr ""
 
-#. §0: `h2`
-#. §1: `K`
-#. §2: `L`
-#. §3: `dephase`
-#. §4: `dephase ρ`
-#. §5: `rw`
-#. §6: `ρ`
-#. §7: `h2`
-#: Game/Levels/Channel/L04_DephaseTrace.lean:30
-msgid "§0 says that the map with the operators §1, §2 is §3. Use it backwards to replace §4 in the goal; §5 finds by itself for which §6 to use §7."
-msgstr ""
-
 #. §0: `«{h1}»`
 #. §1: `1 = 0`
 #. §2: `one_ne_zero`
-#. §3: `apply one_ne_zero`
-#: Game/Levels/Probability/L04_ErrorChanges.lean:42
-msgid "§0 says §1, as in the last level: apply §2. Type §3."
+#: Game/Levels/Probability/L04_ErrorChanges.lean:31
+msgid "§0 says §1, as in the last level: apply §2."
 msgstr ""
 
 #. §0: `«{h1}»`
@@ -9733,7 +8059,7 @@ msgstr ""
 #. §2: `1 = 0`
 #. §3: `eq_zero_of_neg_eq`
 #. §4: `one_ne_zero`
-#: Game/Levels/Probability/L10_NotCommute.lean:65
+#: Game/Levels/Probability/L10_NotCommute.lean:30
 msgid "§0 says §1. Aim at §2, the form in which §3 ends: apply §4."
 msgstr ""
 
@@ -9771,7 +8097,7 @@ msgstr ""
 
 #. §0: `H ⊗ 1`
 #. §1: `kron_sq`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:41
+#: Game/Levels/Circuit/L07_UndoTwo.lean:39
 msgid "§0 squares to one. A tensor product squares to one when both factors do: that is §1. Apply it."
 msgstr ""
 
@@ -9779,13 +8105,6 @@ msgstr ""
 #. §1: $Y^2 = 1$
 #: Game/Levels/Pauli/L07_YSq.lean:23
 msgid "§0 squares to the identity: §1."
-msgstr ""
-
-#. §0: `h`
-#. §1: `L`
-#. §2: `h`
-#: Game/Levels/Channel/L04_DephaseTrace.lean:24
-msgid "§0 still begins with \"there exists\". Take it apart again, calling the operator §1 and the rest §2."
 msgstr ""
 
 #. §0: `cases h with h1 h2`

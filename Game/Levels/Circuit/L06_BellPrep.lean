@@ -70,11 +70,7 @@ Statement bell_prep : CNOT *ᵥ ((H ⊗ 1) *ᵥ (ket0 ⊗ᵥ ket0)) = Phi := by
     Hint (hidden := true) "Type `rw [add_kprod]`."
     rw [add_kprod]
   rw [smul_kprod, add_kprod]
-  Hint (hidden := true) "Take the number and the sum out of the action of the gate. Type `rw [mulVec_smul, mulVec_add]`."
-  Branch
-    rw [mulVec_smul]
-    Hint (hidden := true) "Go on with `mulVec_add`. Type `rw [mulVec_add]`."
-    rw [mulVec_add]
+  Hint (hidden := true) "Take the number and the sum out of the action of the gate."
   rw [mulVec_smul, mulVec_add]
   Hint "Now use the two levels on the gate, and `X_ket0`."
   Hint (hidden := true) "Type `rw [CNOT_ket0, CNOT_ket1, X_ket0]`."
@@ -87,7 +83,7 @@ Statement bell_prep : CNOT *ᵥ ((H ⊗ 1) *ᵥ (ket0 ⊗ᵥ ket0)) = Phi := by
     Hint (hidden := true) "Type `rw [X_ket0]`."
     rw [X_ket0]
   rw [CNOT_ket0, CNOT_ket1, X_ket0]
-  Hint (hidden := true) "The left side is the Bell superposition. Unfold `Phi` on the right. Type `rw [Phi_def]`."
+  Hint (hidden := true) "The left side is the Bell superposition. Unfold `Phi` on the right."
   rw [Phi_def]
 
 end QI

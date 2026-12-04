@@ -26,7 +26,7 @@ namespace QI
 
 /-- The double layer summed over all configurations of $n$ sites is the $n$-th power of the transfer matrix. -/
 Statement dbl_sum {d D : Nat} (A : Fin d → Mat D) (n : Nat) : wsum n (dbl A) = E A ^ n := by
-  Hint "Induction on the length `n` of the chain."
+  Hint (hidden := true) "Induction on the length `n` of the chain."
   Hint (hidden := true) "Type `induction n with n ih`."
   induction n with n ih
   Hint "The empty chain. Use `wsum_zero`, unfold the double layer and the empty product `wprod A []`, and use `conj_one`."
@@ -43,11 +43,7 @@ Statement dbl_sum {d D : Nat} (A : Fin d → Mat D) (n : Nat) : wsum n (dbl A) =
     Hint (hidden := true) "Type `rw [conj_one]`."
     rw [conj_one]
   rw [wsum_zero, dbl_def, wprod_nil, conj_one]
-  Hint (hidden := true) "Both sides are the identity: `one_kron_one` on the left, `pow_zero` on the right. Type `rw [one_kron_one, pow_zero]`."
-  Branch
-    rw [one_kron_one]
-    Hint (hidden := true) "Go on with `pow_zero`. Type `rw [pow_zero]`."
-    rw [pow_zero]
+  Hint (hidden := true) "Both sides are the identity: `one_kron_one` on the left, `pow_zero` on the right."
   rw [one_kron_one, pow_zero]
   Hint "Split off the first site: `rw [wsum_succ_mul (dbl_cons A)]`."
   rw [wsum_succ_mul (dbl_cons A)]

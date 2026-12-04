@@ -18,20 +18,8 @@ namespace QI
 /-- If $F$ commutes with $S$ and $S$ fixes $\psi$, then $S$ fixes $F\psi$. -/
 Statement comm_fixed {n : Nat} : ∀ S F : Mat n, S * F = F * S →
     ∀ ψ : Vec n, S *ᵥ ψ = ψ → S *ᵥ (F *ᵥ ψ) = F *ᵥ ψ := by
-  Hint "Introduce the operators, the commutation relation, the state, and the fact that it is fixed, all with one `intro`. Call them `S`, `F`, `h`, `ψ` and `hψ`."
-  Hint (hidden := true) "Type `intro S F h ψ hψ`."
   intro S F h ψ hψ
-  Hint (hidden := true) "Combine the two operators into a product with `mulVec_mulVec` and exchange them with `h`. Type `rw [mulVec_mulVec, h]`."
-  Branch
-    rw [mulVec_mulVec]
-    Hint (hidden := true) "Go on with `h`. Type `rw [h]`."
-    rw [h]
   rw [mulVec_mulVec, h]
-  Hint (hidden := true) "Split the product `F * S` again with `← mulVec_mulVec`, so that `S` acts on `ψ` first, and use `hψ`. Type `rw [← mulVec_mulVec, hψ]`."
-  Branch
-    rw [← mulVec_mulVec]
-    Hint (hidden := true) "Go on with `hψ`. Type `rw [hψ]`."
-    rw [hψ]
   rw [← mulVec_mulVec, hψ]
 
 end QI

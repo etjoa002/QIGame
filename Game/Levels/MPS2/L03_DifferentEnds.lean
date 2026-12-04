@@ -17,22 +17,9 @@ namespace QI
 
 /-- If $QP = 0$, then $\operatorname{tr}(PBQ) = 0$. -/
 Statement trace_diff {n : Nat} {P Q : Mat n} (h : Q * P = 0) (B : Mat n) : trace (P * B * Q) = 0 := by
-  Hint "Move `Q` to the front, bring it next to `P`, and use `h`."
-  Hint (hidden := true) "Type `rw [trace_mul_comm, ← mul_assoc, h]`."
-  Branch
-    rw [trace_mul_comm]
-    Hint "The next rule is `← mul_assoc`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [← mul_assoc]`."
-    rw [← mul_assoc]
-    Hint "The next rule is `h`, the last of this step."
-    Hint (hidden := true) "Type `rw [h]`."
-    rw [h]
   rw [trace_mul_comm, ← mul_assoc, h]
-  Hint "A product with zero is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "What is left is `trace 0 = 0`."
-  Hint (hidden := true) "Type `rw [trace_zero]`."
   rw [trace_zero]
 
 end QI

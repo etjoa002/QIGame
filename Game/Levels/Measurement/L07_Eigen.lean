@@ -40,11 +40,6 @@ Statement eigen_orth {n : Nat} {S : Mat n} {ψ φ : Vec n} (hS : Sᴴ = S) (hψ 
     Hint (hidden := true) "Type `rw [inner_mulVec]`."
     rw [inner_mulVec]
   rw [← inner_neg_right, ← hφ, inner_mulVec]
-  Hint (hidden := true) "The left slot contains `Sᴴ *ᵥ ψ`. Use that `S` is Hermitian, `hS`, and that it fixes `ψ`, `hψ`. Type `rw [hS, hψ]`."
-  Branch
-    rw [hS]
-    Hint (hidden := true) "Go on with `hψ`. Type `rw [hψ]`."
-    rw [hψ]
   rw [hS, hψ]
 
 end QI

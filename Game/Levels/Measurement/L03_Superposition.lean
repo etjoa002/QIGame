@@ -48,36 +48,13 @@ Statement super_norm {n : Nat} (u v : Vec n) (hu : ⟪u, u⟫ = 1) (hv : ⟪v, v
     Hint (hidden := true) "Type `rw [inner_add_left]`."
     rw [inner_add_left]
   rw [inner_add_right, inner_add_left, inner_add_left]
-  Hint "Four overlaps. Your four assumptions give their values."
-  Hint (hidden := true) "Type `rw [hu, hv, huv, hvu]`."
-  Branch
-    rw [hu]
-    Hint "The next rule is `hv`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [hv]`."
-    rw [hv]
-    Hint "The next rule is `huv`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [huv]`."
-    rw [huv]
-    Hint "The next rule is `hvu`, the last of this step."
-    Hint (hidden := true) "Type `rw [hvu]`."
-    rw [hvu]
   rw [hu, hv, huv, hvu]
-  Hint "The goal is `c * (c * (1 + 0 + (0 + 1))) = 1`. The zeros are routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "Write `1 + 1` as `2 * 1`: the rule `two_mul`, read from right to left."
   Hint (hidden := true) "Type `rw [← two_mul]`."
   rw [← two_mul]
-  Hint "The factor `1` is routine."
-  Hint (hidden := true) "Type `tidy`."
   tidy
   Hint "What remains is `c * (c * 2) = 1`. Move the bracket so that it reads `c * c * 2`, which is `c_norm`."
-  Hint (hidden := true) "Type `rw [← mul_assoc, c_norm]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `c_norm`, the last of this step."
-    Hint (hidden := true) "Type `rw [c_norm]`."
-    rw [c_norm]
   rw [← mul_assoc, c_norm]
 
 end QI

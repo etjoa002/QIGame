@@ -20,19 +20,8 @@ namespace QI
 
 /-- If $P^2 = P$, then $\operatorname{tr}(PBP) = \operatorname{tr}(BP)$. -/
 Statement trace_same {n : Nat} {P : Mat n} (h : P * P = P) (B : Mat n) : trace (P * B * P) = trace (B * P) := by
-  Hint "Move the last factor `P` to the front with `trace_mul_comm`."
-  Hint (hidden := true) "Type `rw [trace_mul_comm]`."
   rw [trace_mul_comm]
-  Hint "The goal contains `P * (P * B)`. Bring the two `P` together with `← mul_assoc` and use the assumption `h`."
-  Hint (hidden := true) "Type `rw [← mul_assoc, h]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `h`, the last of this step."
-    Hint (hidden := true) "Type `rw [h]`."
-    rw [h]
   rw [← mul_assoc, h]
-  Hint "The two sides differ by the order under the trace."
-  Hint (hidden := true) "Type `rw [trace_mul_comm]`."
   rw [trace_mul_comm]
 
 end QI

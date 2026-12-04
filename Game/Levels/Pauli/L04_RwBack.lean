@@ -15,6 +15,9 @@ into `A * B * C`. Type the arrow as `\\l`.
 copies from the left through the whole goal and name the one you mean:
 `nth_rewrite 2 [← mul_one A]` turns `A * 1 = A` into `A * 1 = A * 1` and leaves the
 first `A` alone, whereas `rw [← mul_one A]` would change both. You do not need it here.
+
+Writing `repeat` in front of a step does it again and again until it no longer applies:
+`repeat rw [← mul_assoc]` moves every bracket of a product to the left.
 "
 
 namespace QI
@@ -39,6 +42,7 @@ Moving brackets back and forth to expose a product you know is the basic move of
 "
 
 NewTactic nth_rewrite
+NewHiddenTactic «repeat»
 
 -- The game checks the player's lines after the end of this file; opening the namespace
 -- here makes the symbols of the game available to type.

@@ -1874,6 +1874,8 @@ msgstr ""
 #. §9: `A * 1 = A * 1`
 #. §10: `A`
 #. §11: `rw [← mul_one A]`
+#. §12: `repeat`
+#. §13: `repeat rw [← mul_assoc]`
 #: Game/Levels/Pauli/L04_RwBack.lean:7
 msgid "Here the brackets are too far to the right: in §0 the product §1\n"
 "does not occur.\n"
@@ -1884,7 +1886,10 @@ msgid "Here the brackets are too far to the right: in §0 the product §1\n"
 "§6 changes every copy of what it finds. When you want only one of them, count the\n"
 "copies from the left through the whole goal and name the one you mean:\n"
 "§7 turns §8 into §9 and leaves the\n"
-"first §10 alone, whereas §11 would change both. You do not need it here."
+"first §10 alone, whereas §11 would change both. You do not need it here.\n"
+"\n"
+"Writing §12 in front of a step does it again and again until it no longer applies:\n"
+"§13 moves every bracket of a product to the left."
 msgstr ""
 
 #: Game/Levels/Probability/L05_Real.lean:5
@@ -2746,7 +2751,7 @@ msgid "Measurement World"
 msgstr ""
 
 #. §0: `rw [← mul_assoc]`
-#: Game/Levels/Pauli/L04_RwBack.lean:24
+#: Game/Levels/Pauli/L04_RwBack.lean:27
 msgid "Move the brackets to the left with §0."
 msgstr ""
 
@@ -2821,7 +2826,7 @@ msgstr ""
 msgid "Move §0 to the front, bring it next to §1, and use §2."
 msgstr ""
 
-#: Game/Levels/Pauli/L04_RwBack.lean:37
+#: Game/Levels/Pauli/L04_RwBack.lean:40
 msgid "Moving brackets back and forth to expose a product you know is the basic move of this world."
 msgstr ""
 
@@ -5784,7 +5789,7 @@ msgid "The matrices of a tensor also define a map on matrices, §0.\n"
 msgstr ""
 
 #. §0: `one_mul`
-#: Game/Levels/Pauli/L04_RwBack.lean:30
+#: Game/Levels/Pauli/L04_RwBack.lean:33
 #: Game/Levels/Pauli/L07_YSq.lean:29
 #: Game/Levels/Pauli/L07_YSq.lean:41
 #: Game/Levels/Pauli/L07_YSq.lean:57
@@ -7136,7 +7141,7 @@ msgstr ""
 msgid "This is the first statement of the game that holds for chains of every length."
 msgstr ""
 
-#: Game/Levels/Pauli/L04_RwBack.lean:26
+#: Game/Levels/Pauli/L04_RwBack.lean:29
 msgid "This is the goal of level 2."
 msgstr ""
 
@@ -7260,7 +7265,7 @@ msgstr ""
 msgid "Twice is nothing"
 msgstr ""
 
-#: Game/Levels/Pauli/L04_RwBack.lean:22
+#: Game/Levels/Pauli/L04_RwBack.lean:25
 msgid "Two bit flips cancel, with the brackets on the right."
 msgstr ""
 
@@ -7450,8 +7455,8 @@ msgstr ""
 #: Game/Levels/Pauli/L03_Assoc.lean:23
 #: Game/Levels/Pauli/L03_Assoc.lean:26
 #: Game/Levels/Pauli/L03_Assoc.lean:29
-#: Game/Levels/Pauli/L04_RwBack.lean:27
-#: Game/Levels/Pauli/L04_RwBack.lean:31
+#: Game/Levels/Pauli/L04_RwBack.lean:30
+#: Game/Levels/Pauli/L04_RwBack.lean:34
 #: Game/Levels/Pauli/L05_Sign.lean:26
 #: Game/Levels/Pauli/L05_Sign.lean:29
 #: Game/Levels/Pauli/L06_XY.lean:24
@@ -9119,7 +9124,7 @@ msgstr ""
 #. §3: `exact H_X_H`
 #. §4: `exact prob_eq A`
 #. §5: `apply`
-#: Game/Doc/Tactics.lean:49
+#: Game/Doc/Tactics.lean:52
 msgid "§0 closes the goal when §1 says exactly what the goal says. §2 can be an\n"
 "assumption or a theorem you own: §3. A theorem that holds for every operator or\n"
 "vector needs to be told which one, as in §4; or use §5, which finds\n"
@@ -9159,7 +9164,7 @@ msgstr ""
 #. §14: `1 ⊗ 1 = 1`
 #. §15: `rw`
 #. §16: `tidy`
-#: Game/Doc/Tactics.lean:94
+#: Game/Doc/Tactics.lean:97
 msgid "§0 does routine clean-up in the goal. It removes factors §1 (such as §2, §3,\n"
 "§4, §5), zeros (such as §6, §7, §8, §9, §10, and tensor\n"
 "products with §11), and double minus signs (§12), wherever they stand in the goal, and\n"
@@ -9173,7 +9178,7 @@ msgstr ""
 #. §0: `symm`
 #. §1: `A = B`
 #. §2: `B = A`
-#: Game/Doc/Tactics.lean:31
+#: Game/Doc/Tactics.lean:34
 msgid "§0 exchanges the two sides of the goal: §1 becomes §2."
 msgstr ""
 
@@ -9604,7 +9609,7 @@ msgstr ""
 #. §1: `B`
 #. §2: `∃ B, …`
 #. §3: `Inverse A`
-#: Game/Doc/Tactics.lean:80
+#: Game/Doc/Tactics.lean:83
 msgid "§0 proposes §1 when the goal asks for an object: a goal §2, or a goal that is a\n"
 "bundle of an object and its properties, such as §3. Lean then asks for the proofs\n"
 "that it does not find among your assumptions."
@@ -9618,7 +9623,7 @@ msgstr ""
 #. §5: `A`
 #. §6: `intro A`
 #. §7: `intro S E`
-#: Game/Doc/Tactics.lean:57
+#: Game/Doc/Tactics.lean:60
 msgid "§0 proves a goal of the form §1 by assuming §2 under the name §3. For a goal\n"
 "§4 it fixes an arbitrary §5: §6. Several at once: §7."
 msgstr ""
@@ -9632,7 +9637,7 @@ msgstr ""
 #. §6: `i ≤ n`
 #. §7: `h : i + 1 ≤ n`
 #. §8: `i + 1 ≠ i`
-#: Game/Doc/Tactics.lean:87
+#: Game/Doc/Tactics.lean:90
 msgid "§0 proves a goal that is a statement about natural numbers built from §1, §2, §3,\n"
 "§4 and §5, using the assumptions of that kind that it finds. For example it proves\n"
 "§6 when §7 is among the assumptions, and it proves §8."
@@ -9647,7 +9652,7 @@ msgstr ""
 #. §6: `induction n with n ih`
 #. §7: `0`
 #. §8: `n + 1`
-#: Game/Doc/Tactics.lean:42
+#: Game/Doc/Tactics.lean:45
 msgid "§0 proves a statement about every list §1: first for the empty\n"
 "list §2, then for §3, where the statement for §4 is available as the assumption\n"
 "§5. For a number, §6 gives the cases §7 and §8."
@@ -9662,7 +9667,7 @@ msgstr ""
 #. §6: `nth_rewrite 1 3 [h]`
 #. §7: `at h2`
 #. §8: `rw`
-#: Game/Doc/Tactics.lean:23
+#: Game/Doc/Tactics.lean:26
 msgid "§0 rewrites like §1, but only at the second place where the\n"
 "expression found by §2 occurs, counting from the left through the whole goal: in\n"
 "§3, §4 changes only the §5 on the right. Several\n"
@@ -9683,7 +9688,9 @@ msgstr ""
 #. §11: `h2`
 #. §12: `nth_rewrite 2 [h]`
 #. §13: `rw [h]`
-#. §14: `rw`
+#. §14: `repeat rw [mul_assoc]`
+#. §15: `add_comm`
+#. §16: `rw`
 #: Game/Doc/Tactics.lean:8
 msgid "§0 rewrites the goal with the equation §1: it finds the first place where\n"
 "§2 fits and replaces every occurrence of that expression by §3.\n"
@@ -9694,8 +9701,11 @@ msgid "§0 rewrites the goal with the equation §1: it finds the first place whe
 "* §9 tells Lean which factors you mean when a rule fits in several places.\n"
 "* §10 rewrites the assumption §11 instead of the goal (Logic World shows this).\n"
 "* §12 changes only the second copy, when §13 would change them all.\n"
+"* §14 rewrites again and again until the rule no longer applies, here\n"
+"  until every bracket of a product stands on the right. Do not use it with a rule that\n"
+"  always applies again, such as §15: Lean then gives up only after a long wait.\n"
 "\n"
-"When all its rewrites are done, §14 closes the goal by itself if both sides have become identical."
+"When all its rewrites are done, §16 closes the goal by itself if both sides have become identical."
 msgstr ""
 
 #. §0: `h2`
@@ -9746,7 +9756,7 @@ msgstr ""
 #. §1: `A = B`
 #. §2: `h`
 #. §3: `rw [h]`
-#: Game/Doc/Tactics.lean:36
+#: Game/Doc/Tactics.lean:39
 msgid "§0 sets the intermediate fact §1 as a new goal. Once you have proved\n"
 "it, the original goal returns with §2 among your assumptions, ready for §3."
 msgstr ""
@@ -9755,7 +9765,7 @@ msgstr ""
 #. §1: `P ∧ Q`
 #. §2: `P`
 #. §3: `Q`
-#: Game/Doc/Tactics.lean:70
+#: Game/Doc/Tactics.lean:73
 msgid "§0 splits a goal §1 into the two goals §2 and §3."
 msgstr ""
 
@@ -9786,7 +9796,7 @@ msgstr ""
 #. §5: `cases h with B hB`
 #. §6: `B`
 #. §7: `hB`
-#: Game/Doc/Tactics.lean:73
+#: Game/Doc/Tactics.lean:76
 msgid "§0 takes an assumption §1 apart into §2 and §3.\n"
 "For §4 use §5: it names the object §6 and puts what is known\n"
 "about it in §7."
@@ -9796,7 +9806,7 @@ msgstr ""
 #. §1: `Q`
 #. §2: `Q`
 #. §3: `apply thm`
-#: Game/Doc/Tactics.lean:63
+#: Game/Doc/Tactics.lean:66
 msgid "§0 uses a theorem of the form \"if … then §1\" backwards: when the goal is §2, it\n"
 "is replaced by what the theorem needs. If the theorem needs nothing, §3 closes the\n"
 "goal, and Lean fills in the operators and vectors the theorem speaks of."

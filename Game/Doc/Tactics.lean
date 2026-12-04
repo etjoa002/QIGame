@@ -15,6 +15,9 @@ TacticDoc rfl insert "rfl"
 * `rw [mul_assoc X Z]` tells Lean which factors you mean when a rule fits in several places.
 * `rw [h1] at h2` rewrites the assumption `h2` instead of the goal (Logic World shows this).
 * `nth_rewrite 2 [h]` changes only the second copy, when `rw [h]` would change them all.
+* `repeat rw [mul_assoc]` rewrites again and again until the rule no longer applies, here
+  until every bracket of a product stands on the right. Do not use it with a rule that
+  always applies again, such as `add_comm`: Lean then gives up only after a long wait.
 
 When all its rewrites are done, `rw` closes the goal by itself if both sides have become identical.
 -/

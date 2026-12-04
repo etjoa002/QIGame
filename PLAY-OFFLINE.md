@@ -6,9 +6,11 @@ needs no network: during play nothing outside your PC is contacted (see below). 
 with the network physically switched off has not yet been tried.
 
 Status of these instructions: the steps were carried out on Windows 11 and on Windows 10,
-on machines where Git, Node.js and Lean were already installed. The setup script's download
-of Mathlib has not yet been run to the end; the download was started by hand instead
-(`lake update -R`, then `lake build`). Nothing has been tried on a clean machine. macOS and
+on machines where Git, Node.js and Lean were already installed. On the Windows 10 machine
+the steps were followed from a fresh download of this repository on 4 December 2026: the
+setup script ran to the end in 28 minutes and left 7 GB in the game's folder. On that
+machine Windows refused the start script, and the game was started by hand as described
+under "Play". Nothing has been tried on a clean machine. macOS and
 Linux are untried altogether; the commands below are written for Windows PowerShell.
 
 ## What the setup installs and runs
@@ -91,8 +93,13 @@ installer.
 
    ```powershell
    cd C:\LeanGames\lean4game
-   npm ci
+   npm.cmd ci
    ```
+
+   In Windows PowerShell the commands of Node.js are written `npm.cmd` and `npx.cmd`. The
+   plain names `npm` and `npx` are script files there, and Windows by default refuses to
+   run script files ("running scripts is disabled on this system"). On macOS and Linux
+   write `npm` and `npx`.
 
 ## Play
 
@@ -104,16 +111,23 @@ cd C:\LeanGames\QIGame
 .\play.ps1
 ```
 
-If PowerShell refuses to run scripts, or on macOS and Linux, start it by hand (on macOS
-and Linux write the first line as `export HOST=localhost`):
+Windows by default refuses to run script files, and `play.ps1` is one: the message is
+"running scripts is disabled on this system". In that case, and on macOS and Linux, start
+the game by hand. This needs no change to the settings of Windows. On macOS and Linux
+write the second line as `export HOST=localhost` and `npx` in place of `npx.cmd`.
 
 ```powershell
 cd C:\LeanGames\lean4game
 $env:HOST = 'localhost'
-npx concurrently -k "npm --workspace client run dev -- --host localhost" "npm --workspace server run dev"
+npx.cmd concurrently -k "npm --workspace client run dev -- --host localhost" "npm --workspace server run dev"
 ```
 
-and open <http://localhost:3000/#/g/local/QIGame>.
+and open <http://localhost:3000/g/local/qigame>.
+
+If the page does not load, open <http://[::1]:3000/g/local/qigame> instead. The interface
+answers at the PC's local address in its newer form (IPv6, written `[::1]`) and not at the
+older form `127.0.0.1`; a browser that takes `localhost` to mean the older one finds
+nothing there.
 
 A level takes about a quarter of a minute to load the first time it is opened, because Lean
 reads its libraries afresh for each level. While you play forwards the next level is
@@ -130,7 +144,7 @@ close the other program, or start with other ports: `.\play.ps1 -Port 3100`, or 
 ```powershell
 $env:CLIENT_PORT = 3100; $env:PORT = 8100
 $env:HOST = 'localhost'
-npx concurrently -k "npm --workspace client run dev -- --host localhost" "npm --workspace server run dev"
+npx.cmd concurrently -k "npm --workspace client run dev -- --host localhost" "npm --workspace server run dev"
 ```
 
-and open <http://localhost:3100/#/g/local/QIGame>.
+and open <http://localhost:3100/g/local/qigame>.

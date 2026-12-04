@@ -18,12 +18,6 @@ namespace QI
 Statement trace_kron_mul (A B C D : Op) :
     trace ((A ⊗ B) * (C ⊗ D)) = trace (A * C) * trace (B * D) := by
   Hint "Bring the product into the form of a single tensor product, then use `trace_kron`."
-  Hint (hidden := true) "Type `rw [kron_mul, trace_kron]`."
-  Branch
-    rw [kron_mul]
-    Hint "The next rule is `trace_kron`, the last of this step."
-    Hint (hidden := true) "Type `rw [trace_kron]`."
-    rw [trace_kron]
   rw [kron_mul, trace_kron]
 
 end QI

@@ -17,23 +17,8 @@ Statement comm_of_conj (A : Op) (h : X * A * X = A) : X * A = A * X := by
   Hint "The goal is an equation between `X * A` and `A * X`. Reduce it with `apply X_cancel`."
   apply X_cancel
   Hint "The left side is `X * (X * A)`. Simplify it as in Pauli World."
-  Hint (hidden := true) "Type `rw [← mul_assoc, X_sq, one_mul]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `X_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [X_sq]`."
-    rw [X_sq]
-    Hint "The next rule is `one_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [one_mul]`."
-    rw [one_mul]
   rw [← mul_assoc, X_sq, one_mul]
   Hint "The right side is `X * (A * X)`, which is the left side of `h` up to brackets."
-  Hint (hidden := true) "Type `rw [← mul_assoc, h]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `h`, the last of this step."
-    Hint (hidden := true) "Type `rw [h]`."
-    rw [h]
   rw [← mul_assoc, h]
 
 end QI

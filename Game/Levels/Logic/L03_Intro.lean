@@ -16,23 +16,10 @@ Statement comm_sq (A B : Op) : A * B = B * A → A * (B * B) = B * B * A := by
   Hint "Assume the premise: `intro h`."
   intro h
   Hint "Move `A` past the first `B`: regroup so that `A * B` appears, then use `h`."
-  Hint (hidden := true) "Type `rw [← mul_assoc, h]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `h`, the last of this step."
-    Hint (hidden := true) "Type `rw [h]`."
-    rw [h]
   rw [← mul_assoc, h]
   Hint "And past the second: regroup the other way, then use `h` again."
-  Hint (hidden := true) "Type `rw [mul_assoc, h]`."
-  Branch
-    rw [mul_assoc]
-    Hint "The next rule is `h`, the last of this step."
-    Hint (hidden := true) "Type `rw [h]`."
-    rw [h]
   rw [mul_assoc, h]
   Hint "Only the brackets differ now."
-  Hint (hidden := true) "Type `rw [mul_assoc]`."
   rw [mul_assoc]
 
 end QI

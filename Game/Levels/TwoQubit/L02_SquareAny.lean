@@ -20,15 +20,8 @@ namespace QI
 /-- If $A$ and $B$ square to one, so does $A \otimes B$. -/
 Statement kron_sq (A B : Op) (hA : A * A = 1) (hB : B * B = 1) : (A ⊗ B) * (A ⊗ B) = 1 := by
   Hint "Multiply site by site with the mixed-product rule."
-  Hint (hidden := true) "Type `rw [kron_mul]`."
   rw [kron_mul]
   Hint "The first site carries `A * A` and the second `B * B`. Use `hA` and `hB` to replace the two squares by identities."
-  Hint (hidden := true) "Type `rw [hA, hB]`."
-  Branch
-    rw [hA]
-    Hint "The next rule is `hB`, the last of this step."
-    Hint (hidden := true) "Type `rw [hB]`."
-    rw [hB]
   rw [hA, hB]
   Hint "Finish with `one_kron_one`."
   Hint (hidden := true) "Type `rw [one_kron_one]`."

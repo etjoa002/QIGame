@@ -27,29 +27,13 @@ namespace QI
 
 /-- If the error $F$ anticommutes with $S$ and $S\psi = \psi$, then $S(F\psi) = -F\psi$. -/
 Statement syndrome {n : Nat} : ∀ S F : Mat n, S * F = -(F * S) → ∀ ψ : Vec n, S *ᵥ ψ = ψ → S *ᵥ (F *ᵥ ψ) = -(F *ᵥ ψ) := by
-  Hint "Fix the two operators: `intro S F`."
+  Hint (hidden := true) "Bring the operators, the state and the two assumptions in front of the final equation above the line with `intro`, one name for each."
   intro S F
-  Hint "Assume that they anticommute, under the name `hF`."
-  Hint (hidden := true) "Type `intro hF`."
   intro hF
-  Hint "Fix a state `ψ` and assume that it is stabilized, under the name `hS`."
-  Hint (hidden := true) "Type `intro ψ hS`."
   intro ψ hS
-  Hint (hidden := true) "Combine `S` and `F` into one operator with `mulVec_mulVec`, then use the anticommutation `hF`. Type `rw [mulVec_mulVec, hF]`."
-  Branch
-    rw [mulVec_mulVec]
-    Hint (hidden := true) "Go on with `hF`. Type `rw [hF]`."
-    rw [hF]
+  Hint (hidden := true) "Combine the two operators into one, so that `hF` can act on them."
   rw [mulVec_mulVec, hF]
-  Hint "Pull the sign out with `neg_mulVec` and separate the operators again with `← mulVec_mulVec`."
-  Hint (hidden := true) "Type `rw [neg_mulVec, ← mulVec_mulVec]`."
-  Branch
-    rw [neg_mulVec]
-    Hint "The next rule is `← mulVec_mulVec`, the last of this step."
-    Hint (hidden := true) "Type `rw [← mulVec_mulVec]`."
-    rw [← mulVec_mulVec]
   rw [neg_mulVec, ← mulVec_mulVec]
-  Hint (hidden := true) "The assumption `hS` rewrites `S *ᵥ ψ` into `ψ`. Type `rw [hS]`."
   rw [hS]
 
 end QI

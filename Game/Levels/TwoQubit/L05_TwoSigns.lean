@@ -16,8 +16,6 @@ tensor product by
 `neg_kron : (-A) ⊗ B = -(A ⊗ B)`
 
 `kron_neg : A ⊗ (-B) = -(A ⊗ B)`
-
-and two signs cancel by `neg_neg : - -A = A`.
 "
 
 namespace QI
@@ -26,17 +24,7 @@ namespace QI
 Statement kron_anti_anti {m n : Nat} (A B : Mat m) (C D : Mat n) (h1 : A * B = -(B * A))
     (h2 : C * D = -(D * C)) :
     (A ⊗ C) * (B ⊗ D) = (B ⊗ D) * (A ⊗ C) := by
-  Hint (hidden := true) "Multiply site by site on both sides with the mixed-product rule `kron_mul`. Type `rw [kron_mul, kron_mul]`."
-  Branch
-    rw [kron_mul]
-    Hint (hidden := true) "Go on with `kron_mul`. Type `rw [kron_mul]`."
-    rw [kron_mul]
   rw [kron_mul, kron_mul]
-  Hint (hidden := true) "The left side now contains `A * B` and `C * D`. Use the two assumptions `h1` and `h2` on them. Type `rw [h1, h2]`."
-  Branch
-    rw [h1]
-    Hint (hidden := true) "Go on with `h2`. Type `rw [h2]`."
-    rw [h2]
   rw [h1, h2]
   Hint "The left side is `-(B * A) ⊗ -(D * C)`: the first minus sign belongs to `B * A` and the second to `D * C`. One sits in the left factor and one in the right, so each of the two rules is needed once."
   Hint (hidden := true) "Type `rw [neg_kron, kron_neg]`."
@@ -46,7 +34,6 @@ Statement kron_anti_anti {m n : Nat} (A B : Mat m) (C D : Mat n) (h1 : A * B = -
     Hint (hidden := true) "Type `rw [kron_neg]`."
     rw [kron_neg]
   rw [neg_kron, kron_neg]
-  Hint (hidden := true) "The two minus signs now stand in front of one and the same tensor product. Cancel them with `neg_neg`. Type `rw [neg_neg]`."
   rw [neg_neg]
 
 /-- The two checks `X ⊗ X` and `Z ⊗ Z` commute. -/

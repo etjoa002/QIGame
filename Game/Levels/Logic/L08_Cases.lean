@@ -32,23 +32,9 @@ Statement inv_mul {n : Nat} (A B : Mat n) (h : A * A = 1 ∧ B * B = 1) :
     cases h with hA hB
   Hint "Take the assumption apart: `cases h with hA hB`."
   cases h with hA hB
-  Hint (hidden := true) "The goal is an `∧`. Split it. Type `constructor`."
   constructor
   Hint "Bring the two equal factors in the middle, `{A}` and `{A}`, together: regroup with `mul_assoc`, then move one bracket back. For the second step name `{A}` as the first factor, which tells `rw` which bracket to move."
-  Hint (hidden := true) "Type `rw [mul_assoc, ← mul_assoc {A}]`."
-  Branch
-    rw [mul_assoc]
-    Hint "The next rule is `← mul_assoc {A}`, the last of this step."
-    Hint (hidden := true) "Type `rw [← mul_assoc {A}]`."
-    rw [← mul_assoc A]
   rw [mul_assoc, ← mul_assoc A]
-  Hint (hidden := true) "Cancel with `{hA}`, remove the factor `1`, then cancel with `{hB}`. Type `rw [{hA}, one_mul, {hB}]`."
-  Branch
-    rw [hA]
-    Hint (hidden := true) "Go on with `one_mul`. Type `rw [one_mul]`."
-    rw [one_mul]
-    Hint (hidden := true) "Go on with `{hB}`. Type `rw [{hB}]`."
-    rw [hB]
   rw [hA, one_mul, hB]
   rw [mul_assoc, ← mul_assoc B]
   rw [hB, one_mul, hA]

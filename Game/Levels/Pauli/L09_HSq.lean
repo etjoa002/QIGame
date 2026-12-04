@@ -21,15 +21,8 @@ namespace QI
 /-- The Hadamard operator squares to the identity: $H^2 = 1$. -/
 Statement H_sq : H * H = 1 := by
   Hint "Unfold `H` and collect the two factors of `c`, as you did for `Y`."
-  Hint (hidden := true) "Type `rw [H_def, smul_mul_smul_comm]`."
-  Branch
-    rw [H_def]
-    Hint "The next rule is `smul_mul_smul_comm`, the last of this step."
-    Hint (hidden := true) "Type `rw [smul_mul_smul_comm]`."
-    rw [smul_mul_smul_comm]
   rw [H_def, smul_mul_smul_comm]
   Hint "The operator part is the result of the previous level, `X_add_Z_sq`."
-  Hint (hidden := true) "Type `rw [X_add_Z_sq]`."
   rw [X_add_Z_sq]
   Hint "Combine the numbers with `smul_smul`, then use `c_norm`."
   Hint (hidden := true) "Type `rw [smul_smul, c_norm]`."
@@ -40,7 +33,6 @@ Statement H_sq : H * H = 1 := by
     rw [c_norm]
   rw [smul_smul, c_norm]
   Hint "The number in front is now `1`. Remove it with `one_smul`."
-  Hint (hidden := true) "Type `rw [one_smul]`."
   rw [one_smul]
 
 end QI

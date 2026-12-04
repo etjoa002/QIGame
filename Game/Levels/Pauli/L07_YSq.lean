@@ -43,15 +43,8 @@ Statement Y_sq : Y * Y = 1 := by
     rw [← mul_assoc Z]
   rw [mul_assoc X Z, ← mul_assoc Z]
   Hint "The bracket `Z * X * Z` is what you computed in level 5: `Z_X_Z`."
-  Hint (hidden := true) "Type `rw [Z_X_Z]`."
   rw [Z_X_Z]
   Hint "Now `X * -X`. Pull the sign out and use `X_sq`."
-  Hint (hidden := true) "Type `rw [mul_neg, X_sq]`."
-  Branch
-    rw [mul_neg]
-    Hint "The next rule is `X_sq`, the last of this step."
-    Hint (hidden := true) "Type `rw [X_sq]`."
-    rw [X_sq]
   rw [mul_neg, X_sq]
   Hint "The goal is `-1 • -1 = 1`. The rules `neg_smul`, `one_smul` and `neg_neg`
   dispose of the signs in that order."

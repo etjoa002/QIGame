@@ -10,6 +10,11 @@ does not occur.
 
 An equation can be used in either direction. `rw [← mul_assoc]` turns `A * (B * C)`
 into `A * B * C`. Type the arrow as `\\l`.
+
+`rw` changes every copy of what it finds. When you want only one of them, count the
+copies from the left through the whole goal and name the one you mean:
+`nth_rewrite 2 [← mul_one A]` turns `A * 1 = A` into `A * 1 = A * 1` and leaves the
+first `A` alone, whereas `rw [← mul_one A]` would change both. You do not need it here.
 "
 
 namespace QI
@@ -32,6 +37,8 @@ end QI
 Conclusion "
 Moving brackets back and forth to expose a product you know is the basic move of this world.
 "
+
+NewTactic nth_rewrite
 
 -- The game checks the player's lines after the end of this file; opening the namespace
 -- here makes the symbols of the game available to type.

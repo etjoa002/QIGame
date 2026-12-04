@@ -32,17 +32,9 @@ Statement XX_Phi : (X ⊗ X) *ᵥ Phi = Phi := by
     Hint (hidden := true) "Type `rw [mulVec_add]`."
     rw [mulVec_add]
   rw [Phi_def, mulVec_smul, mulVec_add]
-  Hint (hidden := true) "Each term is a product state. Use `kron_mulVec` twice, then the action of `X` on `ket0` and on `ket1`. Type `rw [kron_mulVec, kron_mulVec, X_ket0, X_ket1]`."
-  Branch
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `kron_mulVec`. Type `rw [kron_mulVec]`."
-    rw [kron_mulVec]
-    Hint (hidden := true) "Go on with `X_ket0`. Type `rw [X_ket0]`."
-    rw [X_ket0]
-    Hint (hidden := true) "Go on with `X_ket1`. Type `rw [X_ket1]`."
-    rw [X_ket1]
+  Hint (hidden := true) "Each term is a product state. Use `kron_mulVec` twice, then the action of `X` on `ket0` and on `ket1`."
   rw [kron_mulVec, kron_mulVec, X_ket0, X_ket1]
-  Hint (hidden := true) "The two terms of the sum on the left are in the opposite order from the right side. Exchange them with `add_comm`. Type `rw [add_comm]`."
+  Hint (hidden := true) "The two terms of the sum on the left are in the opposite order from the right side. Exchange them with `add_comm`."
   rw [add_comm]
 
 end QI

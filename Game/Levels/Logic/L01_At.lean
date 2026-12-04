@@ -10,7 +10,8 @@ the assumption is called `h`.
 
 Until now `rw` changed the goal. `rw [rule] at h` changes the assumption `h` instead.
 
-When an assumption says exactly what the goal says, `exact h` closes the goal.
+When an assumption says exactly what the goal says, `exact h` closes the goal. If it says
+the same with the two sides exchanged, `symm` first exchanges the sides of the goal.
 
 In Pauli World you proved `H_X_H : H * X * H = Z`.
 "
@@ -28,7 +29,7 @@ end QI
 
 Conclusion "You changed what you know until it matched what you want. The opposite strategy, changing the goal, would have needed `← H_X_H`."
 
-NewTactic exact
+NewTactic exact symm
 NewTheorem QI.H_X_H
 
 open QI

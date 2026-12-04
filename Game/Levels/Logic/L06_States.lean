@@ -27,11 +27,7 @@ Statement : ∀ ψ : Ket, X *ᵥ (X *ᵥ ψ) = ψ := by
   intro ψ
   Hint (hidden := true) "Combine the two operators into one with `mulVec_mulVec`. Type `rw [mulVec_mulVec]`."
   rw [mulVec_mulVec]
-  Hint (hidden := true) "Finish with `X_sq` and `one_mulVec`. Type `rw [X_sq, one_mulVec]`."
-  Branch
-    rw [X_sq]
-    Hint (hidden := true) "Go on with `one_mulVec`. Type `rw [one_mulVec]`."
-    rw [one_mulVec]
+  Hint (hidden := true) "Finish with `X_sq` and `one_mulVec`."
   rw [X_sq, one_mulVec]
 
 end QI

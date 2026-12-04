@@ -30,8 +30,9 @@ Induction World, Quantum Circuit World, Stabilizer Code World, Quantum Channel W
 Measurement World. Matrix Product State World I needs Induction World, and Matrix Product State World II follows it. Repetition Code World
 needs Induction World and Stabilizer Code World. Probability World needs Measurement World.
 
-**Hints.** A hint appears when it is needed. Where a step repeats something you have
-done before, the hint waits behind the button *Next hint*, which also gives the exact line.
+**Hints.** A new move is shown in full, with the exact line behind the button *Next hint*.
+A move you have made before gets a pointer at most, and routine steps get none. The last
+level of a world is left to you, with at most a hidden pointer at the decisive step.
 
 **If you know the earlier material.** The game opens a world only when the worlds before
 it are finished. Under *Game Rules* in the menu you can change the setting from *regular*

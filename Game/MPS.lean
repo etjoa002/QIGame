@@ -380,6 +380,15 @@ macro "tidy" : tactic => `(tactic| first
   | (tidy_step; repeat tidy_step)
   | fail "tidy found no factor 1, no zero and no double minus sign to remove in the goal")
 
+/-- `nth_rewrite 2 [h]` rewrites like `rw [h]`, but only at the second place where the
+pattern occurs, counting from the left through the whole goal. Several places may be
+listed: `nth_rewrite 1 3 [h]`. The occurrence option of `rw` in core Lean does the work. -/
+syntax (name := nthRewrite) "nth_rewrite" (ppSpace num)+ Lean.Parser.Tactic.rwRuleSeq
+  (ppSpace Lean.Parser.Tactic.location)? : tactic
+macro_rules
+  | `(tactic| nth_rewrite $[$n]* $rules:rwRuleSeq $[$loc]?) =>
+      `(tactic| rw (occs := .pos [$[$n],*]) $rules:rwRuleSeq $[$loc]?)
+
 end
 
 end QI

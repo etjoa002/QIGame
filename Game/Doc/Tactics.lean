@@ -14,10 +14,22 @@ TacticDoc rfl insert "rfl"
 * `rw [h1, h2, h3]` performs several rewrites in order.
 * `rw [mul_assoc X Z]` tells Lean which factors you mean when a rule fits in several places.
 * `rw [h1] at h2` rewrites the assumption `h2` instead of the goal (Logic World shows this).
+* `nth_rewrite 2 [h]` changes only the second copy, when `rw [h]` would change them all.
 
 When all its rewrites are done, `rw` closes the goal by itself if both sides have become identical.
 -/
 TacticDoc rw insert "rw [$,]"
+
+/--
+`nth_rewrite 2 [h]` rewrites like `rw [h]`, but only at the second place where the
+expression found by `h` occurs, counting from the left through the whole goal: in
+`A * 1 = A`, `nth_rewrite 2 [← mul_one A]` changes only the `A` on the right. Several
+places may be listed, `nth_rewrite 1 3 [h]`, and `at h2` works as for `rw`.
+-/
+TacticDoc nth_rewrite insert "nth_rewrite $_ [$,]"
+
+/-- `symm` exchanges the two sides of the goal: `A = B` becomes `B = A`. -/
+TacticDoc symm insert "symm"
 
 -- `rw [rule] at h` rewrites the assumption `h` instead of the goal (taught in Logic World).
 

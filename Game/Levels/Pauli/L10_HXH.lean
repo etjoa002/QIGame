@@ -27,47 +27,12 @@ namespace QI
 Statement H_X_H : H * X * H = Z := by
   Hint (strict := true) "Start with `have h : H * X = Z * H`."
   have h : H * X = Z * H
-  Hint "Unfold `H` on both sides and move the number `c` to the front of each side, with `smul_mul_assoc` on the left and `mul_smul_comm` on the right."
-  Hint (hidden := true) "Type `rw [H_def, smul_mul_assoc, mul_smul_comm]`."
-  Branch
-    rw [H_def]
-    Hint "The next rule is `smul_mul_assoc`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [smul_mul_assoc]`."
-    rw [smul_mul_assoc]
-    Hint "The next rule is `mul_smul_comm`, the last of this step."
-    Hint (hidden := true) "Type `rw [mul_smul_comm]`."
-    rw [mul_smul_comm]
+  Hint (hidden := true) "Unfold `H` on both sides and bring the number `c` to the front of each side."
   rw [H_def, smul_mul_assoc, mul_smul_comm]
-  Hint "Expand both products with `add_mul` and `mul_add`, then simplify the squares."
-  Hint (hidden := true) "Type `rw [add_mul, mul_add, X_sq, Z_sq]`."
-  Branch
-    rw [add_mul]
-    Hint "The next rule is `mul_add`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [mul_add]`."
-    rw [mul_add]
-    Hint "The next rule is `X_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [X_sq]`."
-    rw [X_sq]
-    Hint "The next rule is `Z_sq`, the last of this step."
-    Hint (hidden := true) "Type `rw [Z_sq]`."
-    rw [Z_sq]
   rw [add_mul, mul_add, X_sq, Z_sq]
-  Hint "The two sides differ only in the order of the terms, and addition is commutative: `add_comm`."
-  Hint (hidden := true) "Type `rw [add_comm]`."
+  Hint (hidden := true) "The two sides differ only in the order of the terms."
   rw [add_comm]
-  Hint "You now have `h`. Rewrite with it, then bring the two factors of `H` together."
-  Hint (hidden := true) "Type `rw [h, mul_assoc, H_sq, mul_one]`."
-  Branch
-    rw [h]
-    Hint "The next rule is `mul_assoc`; three rules of this step are left."
-    Hint (hidden := true) "Type `rw [mul_assoc]`."
-    rw [mul_assoc]
-    Hint "The next rule is `H_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [H_sq]`."
-    rw [H_sq]
-    Hint "The next rule is `mul_one`, the last of this step."
-    Hint (hidden := true) "Type `rw [mul_one]`."
-    rw [mul_one]
+  Hint (hidden := true) "Use `h`, then let the two factors of `H` meet."
   rw [h, mul_assoc, H_sq, mul_one]
 
 end QI

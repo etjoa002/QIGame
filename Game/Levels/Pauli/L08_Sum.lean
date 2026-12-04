@@ -40,15 +40,6 @@ Statement X_add_Z_sq : (X + Z) * (X + Z) = (2 : ℂ) • 1 := by
     rw [add_mul]
   rw [mul_add, add_mul, add_mul]
   Hint "Four terms. Simplify the two squares, and turn `X * Z` into `-(Z * X)`."
-  Hint (hidden := true) "Type `rw [X_sq, Z_sq, X_mul_Z]`."
-  Branch
-    rw [X_sq]
-    Hint "The next rule is `Z_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [Z_sq]`."
-    rw [Z_sq]
-    Hint "The next rule is `X_mul_Z`, the last of this step."
-    Hint (hidden := true) "Type `rw [X_mul_Z]`."
-    rw [X_mul_Z]
   rw [X_sq, Z_sq, X_mul_Z]
   Hint "The cross terms `Z * X` and `-(Z * X)` are separated by a bracket: Lean reads
   `1 + Z * X + (-(Z * X) + 1)` as `(1 + Z * X) + (-(Z * X) + 1)`. Move the bracket with `add_assoc`."

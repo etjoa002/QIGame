@@ -74,13 +74,13 @@ Statement invXZ : Inverse (X * Z) := by
   Hint "The claim is the conclusion of the last level, with `X` for `A` and `Z` for `B`. Apply that theorem."
   Hint (hidden := true) "Type `apply inv_mul`."
   apply inv_mul
-  Hint (hidden := true) "`inv_mul` asks that `X` and `Z` each square to one, as one statement with \"and\". Split it. Type `constructor`."
+  Hint (hidden := true) "`inv_mul` asks that `X` and `Z` each square to one, as one statement with \"and\". Split it."
   constructor
-  Hint (hidden := true) "This is the fact `X_sq` from Pauli World. Type `exact X_sq`."
+  Hint (hidden := true) "This is the fact `X_sq` from Pauli World."
   exact X_sq
-  Hint (hidden := true) "This is the fact `Z_sq` from Pauli World. Type `exact Z_sq`."
+  Hint (hidden := true) "This is the fact `Z_sq` from Pauli World."
   exact Z_sq
-  Hint (hidden := true) "The goal is back, and the claim `h` is among your assumptions. Take it apart into `h1` and `h2`. Type `cases h with h1 h2`."
+  Hint (hidden := true) "The goal is back, and the claim `h` is among your assumptions. Take it apart into `h1` and `h2`."
   cases h with h1 h2
   Hint "Both equations are among your assumptions. Propose the operator: `use Z * X`. Lean finds the two proofs itself."
   use Z * X

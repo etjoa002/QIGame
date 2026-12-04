@@ -27,15 +27,6 @@ Statement X_mul_Y : X * Y = I • Z := by
   Hint (hidden := true) "Type `rw [mul_smul_comm]`."
   rw [mul_smul_comm]
   Hint "What remains inside is `X * (X * Z)`, which you simplified in level 4."
-  Hint (hidden := true) "Type `rw [← mul_assoc, X_sq, one_mul]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `X_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [X_sq]`."
-    rw [X_sq]
-    Hint "The next rule is `one_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [one_mul]`."
-    rw [one_mul]
   rw [← mul_assoc, X_sq, one_mul]
 
 end QI

@@ -25,10 +25,8 @@ Statement : (X ⊗ Z) * (X ⊗ Z) = 1 := by
   Hint "The goal is the conclusion of `kron_sq`. Type `apply kron_sq`."
   apply kron_sq
   Hint "The rule asks for its first assumption, now with `X` for `A`. It is in your list from Pauli World as `X_sq`."
-  Hint (hidden := true) "Type `exact X_sq`."
   exact X_sq
   Hint "And for the second, with `Z` for `B`."
-  Hint (hidden := true) "Type `exact Z_sq`."
   exact Z_sq
 
 end QI

@@ -21,7 +21,6 @@ namespace QI
 /-- Conjugating $X$ by $Z$ flips its sign: $ZXZ = -X$. -/
 Statement Z_X_Z : Z * X * Z = -X := by
   Hint "To use `X_mul_Z` the goal must contain `X * Z`. Move the brackets to the right first."
-  Hint (hidden := true) "Type `rw [mul_assoc]`."
   rw [mul_assoc]
   Hint "Now exchange `X` and `Z` with `X_mul_Z`."
   Hint (hidden := true) "Type `rw [X_mul_Z]`."
@@ -30,15 +29,8 @@ Statement Z_X_Z : Z * X * Z = -X := by
   Hint (hidden := true) "Type `rw [mul_neg]`."
   rw [mul_neg]
   Hint "Inside the minus sign you have `Z * (Z * X)`. Expose `Z * Z`."
-  Hint (hidden := true) "Type `rw [← mul_assoc]`."
   rw [← mul_assoc]
   Hint "Now `Z * Z` stands together. Replace it by `1` and remove that factor."
-  Hint (hidden := true) "Type `rw [Z_sq, one_mul]`."
-  Branch
-    rw [Z_sq]
-    Hint "The next rule is `one_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [one_mul]`."
-    rw [one_mul]
   rw [Z_sq, one_mul]
 
 end QI

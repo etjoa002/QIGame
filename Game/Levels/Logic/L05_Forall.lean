@@ -18,32 +18,11 @@ namespace QI
 
 /-- An operator that commutes with everything is unchanged by conjugation with $H$. -/
 Statement (C : Op) (h : ∀ A : Op, C * A = A * C) : H * C * H = C := by
-  Branch
-    rw [← h H]
-    Hint "You used `h` from right to left, which brought `C` to the front. Now regroup so that the two factors of `H` stand together, cancel them with `H_sq`, and remove the factor `1` with `mul_one`."
-    Hint (hidden := true) "Type `rw [mul_assoc, H_sq, mul_one]`."
-    Branch
-      rw [mul_assoc]
-      Hint (hidden := true) "Go on with `H_sq`. Type `rw [H_sq]`."
-      rw [H_sq]
-      Hint (hidden := true) "Go on with `mul_one`. Type `rw [mul_one]`."
-      rw [mul_one]
-    rw [mul_assoc, H_sq, mul_one]
   Hint "Bring `C` next to the second `H` by moving the brackets."
-  Hint (hidden := true) "Type `rw [mul_assoc]`."
   rw [mul_assoc]
   Hint "Use the assumption for the operator `H`: `rw [h H]`."
   rw [h H]
   Hint "Now the two factors of `H` can meet."
-  Hint (hidden := true) "Type `rw [← mul_assoc, H_sq, one_mul]`."
-  Branch
-    rw [← mul_assoc]
-    Hint "The next rule is `H_sq`; two rules of this step are left."
-    Hint (hidden := true) "Type `rw [H_sq]`."
-    rw [H_sq]
-    Hint "The next rule is `one_mul`, the last of this step."
-    Hint (hidden := true) "Type `rw [one_mul]`."
-    rw [one_mul]
   rw [← mul_assoc, H_sq, one_mul]
 
 end QI

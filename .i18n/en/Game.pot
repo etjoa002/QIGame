@@ -78,7 +78,10 @@ msgid "# Quantum Game\n"
 "**If you know the earlier material.** The game opens a world only when the worlds before\n"
 "it are finished. Under *Game Rules* in the menu you can change the setting from *regular*\n"
 "to *relaxed* and enter any world. A level still uses results of earlier levels; you find\n"
-"them in the list on the right."
+"them in the list on the right.\n"
+"\n"
+"**Work in progress.** The game is still being developed. Levels may be added, changed or\n"
+"reordered, and the progress saved in your browser may then no longer match."
 msgstr ""
 
 #. §0: $|00\\rangle$
@@ -198,7 +201,7 @@ msgstr ""
 msgid "A flip of every qubit commutes with every neighbour check."
 msgstr ""
 
-#: Game.lean:47
+#: Game.lean:50
 msgid "A game for the Lean Game Server on quantum information, matrix product states\n"
 "and quantum error correction. Work in progress. The trunk: Pauli World, Logic World, Two-Qubit World, Induction World. Topic worlds: Matrix Product State World I and II, Quantum Circuit World, Stabilizer Code World, Quantum Channel World, Repetition Code World, Measurement World, Probability World.\n"
 "\n"
@@ -1313,7 +1316,7 @@ msgstr ""
 msgid "Dephasing sends §0 to zero and leaves §1 unchanged."
 msgstr ""
 
-#: Game.lean:65
+#: Game.lean:68
 msgid "Derive the algebra of qubits, tensor products, matrix product states and stabilizer codes from a handful of relations."
 msgstr ""
 
@@ -3585,7 +3588,7 @@ msgstr ""
 msgid "Quantum Game"
 msgstr ""
 
-#: Game.lean:64
+#: Game.lean:67
 msgid "Quantum information, one tactic at a time."
 msgstr ""
 
@@ -8704,7 +8707,7 @@ msgid "You have carried the core of Stabilizer Code World to a chain of any leng
 "or more qubits it is no reversible operation on the register."
 msgstr ""
 
-#: Game.lean:43
+#: Game.lean:46
 msgid "You have completed every world that exists so far."
 msgstr ""
 

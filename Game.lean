@@ -38,6 +38,9 @@ level of a world is left to you, with at most a hidden pointer at the decisive s
 it are finished. Under *Game Rules* in the menu you can change the setting from *regular*
 to *relaxed* and enter any world. A level still uses results of earlier levels; you find
 them in the list on the right.
+
+**Work in progress.** The game is still being developed. Levels may be added, changed or
+reordered, and the progress saved in your browser may then no longer match.
 "
 
 Conclusion "

@@ -20,6 +20,7 @@ Statement Phi_norm : ⟪Phi, Phi⟫ = 1 := by
   Hint (hidden := true) "Unfold `Phi`."
   rw [Phi_def]
   Hint "The goal is the conclusion of level 3, `super_norm`, with `|00⟩` for `u` and `|11⟩` for `v`. Apply it."
+  Hint (hidden := true) "Type `apply super_norm`."
   apply super_norm
   Hint "It asks for four overlaps of product states. The first is `|00⟩` with itself. Factorise it with `inner_kprod` and put in the overlap of `ket0` with itself."
   Hint (hidden := true) "Type `rw [inner_kprod, inner_ket0_ket0]`."

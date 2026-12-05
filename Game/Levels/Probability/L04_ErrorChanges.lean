@@ -29,6 +29,7 @@ Statement error_changes {n : Nat} {S F : Mat n} {ψ : Vec n} (hS : Sᴴ = S)
   exact hψ
   rw [h, hn] at h1
   Hint (hidden := true) "`{h1}` says `1 = 0`, as in the last level: apply `one_ne_zero`."
+  Hint (hidden := true) "Type `apply one_ne_zero`."
   apply one_ne_zero
   exact h1
 

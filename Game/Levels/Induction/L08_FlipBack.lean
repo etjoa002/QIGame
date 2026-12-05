@@ -25,6 +25,7 @@ noncomputable section
 /-- An inverse of the operator that flips every qubit of a register. -/
 Statement flipInv (n : Nat) : Inverse (tpow X n) := by
   Hint "Which operator undoes a flip of every qubit? Supply it."
+  Hint (hidden := true) "Type `use tpow X n`."
   use tpow X n
   Hint "Each of the two equations is `tpow X n * tpow X n = 1`, the conclusion of the last level. Apply it."
   Hint (hidden := true) "Type `apply tpow_sq`."

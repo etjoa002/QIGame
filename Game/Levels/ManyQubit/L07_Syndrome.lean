@@ -32,6 +32,7 @@ Statement syndrome_n {n i : Nat} (h : i + 1 ≤ n) (ψ : Vec (cdim 2 n))
     (hψ : (site n i Z * site n (i + 1) Z) *ᵥ ψ = ψ) :
     (site n i Z * site n (i + 1) Z) *ᵥ (site n i X *ᵥ ψ) = -(site n i X *ᵥ ψ) := by
   Hint "This is the situation of `syndrome`, which Stabilizer Code World applied to three qubits. Apply it."
+  Hint (hidden := true) "Type `apply syndrome`."
   apply syndrome
   Hint "The first goal says that the check and the error anticommute. Level 4 proved it under a condition, so apply `check_anti`; the condition is asked for next."
   Hint (hidden := true) "Type `apply check_anti`."

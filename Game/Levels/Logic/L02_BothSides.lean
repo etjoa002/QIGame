@@ -15,6 +15,7 @@ namespace QI
 /-- $X$ can be cancelled on the left. -/
 Statement X_cancel (A B : Op) (h : X * A = X * B) : A = B := by
   Hint (strict := true) "State as a new fact `h2` what `h` gives when both sides are multiplied by `X` from the left. Keep brackets around `X * A` and `X * B`, so that `h` fits."
+  Hint (strict := true) (hidden := true) "Type `have h2 : X * (X * A) = X * (X * B)`."
   have h2 : X * (X * A) = X * (X * B)
   Hint "This follows from `h` by rewriting."
   rw [h]

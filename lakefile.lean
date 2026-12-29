@@ -5,6 +5,10 @@ open Lake DSL
 -- Under a release candidate `v4.X.0-rcN` the tag of the release `v4.X.0` is used.
 def leanVersion : String := s!"v{(Lean.versionString.splitOn "-").head!}"
 
+-- The GameServer has no tag for every correction of a Lean release. `v4.37.0` is its newest one for
+-- Lean 4.37; the libraries it shares with Mathlib `v4.37.1` are at the same revisions in both.
+def gameServerVersion : String := "v4.37.0"
+
 /--
 Use the GameServer from a `leangame` folder lying next to the game on your local computer.
 Activated with `lake update -R -Kleangame.local --keep-toolchain`.
@@ -36,8 +40,8 @@ Deactivate local version with `lake update -R`.
 def RemoteGameServer : Dependency := {
   name := `GameServer
   scope := "hhu-adam"
-  src? := DependencySrc.git "https://github.com/hhu-adam/GameServer.git" leanVersion .none
-  version := .git leanVersion
+  src? := DependencySrc.git "https://github.com/hhu-adam/GameServer.git" gameServerVersion .none
+  version := .git gameServerVersion
   opts := ∅
 }
 
@@ -85,6 +89,9 @@ off when calling `lake build`. Ideally there would be a better way using `logInf
 an option like `leangame.verbose`.
 -/
 package Game where
+  /- The files keep the older format, without `module` headers. Without this setting Lake repeats a
+  warning of Mathlib for every file and import, which made a build log of several GB. -/
+  allowNonModules := true
   /- Used in all cases. -/
   leanOptions := #[
     /- linter warnings might block the player. (IMPORTANT) -/

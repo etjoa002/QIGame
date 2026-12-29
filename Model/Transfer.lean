@@ -109,7 +109,7 @@ the game that depends on it must have a copy. Reports how many copies were made.
 elab "transfer_game" : command => do
   let env ← getEnv
   let mut names : Array Name := #[]
-  for (c, _) in env.constants.map₁.toList do
+  for (c, _) in env.constants.toList do
     if let some idx := env.getModuleIdxFor? c then
       if (env.header.moduleNames[idx.toNat]!).getRoot == `Game then
         names := names.push c

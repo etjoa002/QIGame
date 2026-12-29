@@ -497,7 +497,7 @@ elab "check_level_axioms" : command => do
   let env ← getEnv
   let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
   let mut n := 0
-  for (c, info) in env.constants.map₂.toList ++ env.constants.map₁.toList do
+  for (c, info) in env.constants.toList do
     if (`QIModel.Levels).isPrefixOf c && (info matches .thmInfo _) && !c.isInternal then
       let ax ← Lean.collectAxioms c
       for a in ax do

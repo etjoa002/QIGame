@@ -1,7 +1,7 @@
 msgid ""
-msgstr "Project-Id-Version: Game v4.36.0\n"
+msgstr "Project-Id-Version: Game v4.37.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05\n"
+"POT-Creation-Date: 2026-12-29\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -398,7 +398,7 @@ msgid "A projective measurement with two outcomes is described by a projector §
 "§11."
 msgstr ""
 
-#: Game/Levels/Probability/L02_NotZero.lean:36
+#: Game/Levels/Probability/L02_NotZero.lean:37
 msgid "A pure state is represented by a normalised vector, so never by the zero vector."
 msgstr ""
 
@@ -910,7 +910,7 @@ msgid "Both equations are among your assumptions. Propose the same gates in the 
 msgstr ""
 
 #. §0: `bell_undo`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:46
+#: Game/Levels/Circuit/L07_UndoTwo.lean:48
 msgid "Both equations are now one result, §0. The general statement was proved once, in Logic World, and it serves for every pair of gates of this kind."
 msgstr ""
 
@@ -1254,7 +1254,7 @@ msgid "Doing the same to both sides"
 msgstr ""
 
 #. §0: `tpow X n * tpow X n = 1`
-#: Game/Levels/Induction/L08_FlipBack.lean:29
+#: Game/Levels/Induction/L08_FlipBack.lean:30
 msgid "Each of the two equations is §0, the conclusion of the last level. Apply it."
 msgstr ""
 
@@ -2172,7 +2172,7 @@ msgstr ""
 #. §0: `|00⟩`
 #. §1: `inner_kprod`
 #. §2: `ket0`
-#: Game/Levels/Measurement/L09_BellNorm.lean:24
+#: Game/Levels/Measurement/L09_BellNorm.lean:25
 msgid "It asks for four overlaps of product states. The first is §0 with itself. Factorise it with §1 and put in the overlap of §2 with itself."
 msgstr ""
 
@@ -2853,7 +2853,7 @@ msgstr ""
 msgid "Now §0. The goal has the form of the conclusion of §1. Apply that rule."
 msgstr ""
 
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:44
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:45
 msgid "On a chain of at least two qubits, a bit flip on any qubit is detected by a neighbouring\n"
 "check: by the check to its right, as you proved, or, for the last qubit, by the check to\n"
 "its left. A chain of one qubit has no checks. On two qubits both single flips give the same sign; from three qubits on, the pattern of signs says which qubit was flipped. A phase flip is not detected by any of\n"
@@ -3358,7 +3358,7 @@ msgstr ""
 msgid "Rotating a configuration around the ring does not change its amplitude."
 msgstr ""
 
-#: Game/Levels/Circuit/L08_Backwards.lean:50
+#: Game/Levels/Circuit/L08_Backwards.lean:51
 msgid "Running this inverse circuit and then measuring both qubits in the computational basis is a measurement in the Bell basis: the circuit sends the four basis states to the four Bell states, so its inverse sends them back."
 msgstr ""
 
@@ -4380,7 +4380,7 @@ msgid "The controlled-NOT is its own inverse."
 msgstr ""
 
 #. §0: `exact CNOT_sq`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:37
+#: Game/Levels/Circuit/L07_UndoTwo.lean:38
 msgid "The controlled-NOT squares to one. That is level 2. Type §0."
 msgstr ""
 
@@ -4525,7 +4525,7 @@ msgid "The first equation is §0. Hand it over. Type §1."
 msgstr ""
 
 #. §0: `check_anti`
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:36
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:37
 msgid "The first goal says that the check and the error anticommute. Level 4 proved it under a condition, so apply §0; the condition is asked for next."
 msgstr ""
 
@@ -5121,9 +5121,9 @@ msgstr ""
 #: Game/Levels/Measurement/L05_TwoOutcomes.lean:56
 #: Game/Levels/Measurement/L06_Born.lean:38
 #: Game/Levels/Measurement/L07_Eigen.lean:39
-#: Game/Levels/Measurement/L09_BellNorm.lean:28
+#: Game/Levels/Measurement/L09_BellNorm.lean:29
 #: Game/Levels/Probability/L01_NotEqual.lean:46
-#: Game/Levels/Probability/L02_NotZero.lean:29
+#: Game/Levels/Probability/L02_NotZero.lean:30
 #: Game/Levels/Probability/L05_Real.lean:29
 #: Game/Levels/Probability/L09_Impossible.lean:41
 msgid "The next rule is §0, the last of this step."
@@ -5201,13 +5201,13 @@ msgstr ""
 #: Game/Levels/Measurement/L06_Born.lean:35
 #: Game/Levels/Measurement/L07_Eigen.lean:36
 #: Game/Levels/Probability/L01_NotEqual.lean:43
-#: Game/Levels/Probability/L02_NotZero.lean:26
+#: Game/Levels/Probability/L02_NotZero.lean:27
 #: Game/Levels/Probability/L05_Real.lean:26
 #: Game/Levels/Probability/L09_Impossible.lean:38
 msgid "The next rule is §0; two rules of this step are left."
 msgstr ""
 
-#: Game/Levels/Probability/L04_ErrorChanges.lean:37
+#: Game/Levels/Probability/L04_ErrorChanges.lean:38
 msgid "The normalisation served only to exclude the zero vector. For the zero vector the statement is false: every operator sends it to itself."
 msgstr ""
 
@@ -5434,7 +5434,7 @@ msgstr ""
 
 #. §0: $X$
 #. §1: $X^2 = 1$
-#: Game/Levels/Induction/L08_FlipBack.lean:40
+#: Game/Levels/Induction/L08_FlipBack.lean:41
 msgid "The proof did not look at the size of the register, and all it used about §0 is that §1: every operator that squares to one gives a register operator that is its own inverse."
 msgstr ""
 
@@ -5545,7 +5545,7 @@ msgstr ""
 #. §0: `|11⟩`
 #. §1: `inner_kprod`
 #. §2: `ket1`
-#: Game/Levels/Measurement/L09_BellNorm.lean:33
+#: Game/Levels/Measurement/L09_BellNorm.lean:34
 msgid "The second overlap is §0 with itself: factorise it with §1 and put in the overlap of §2 with itself."
 msgstr ""
 
@@ -5938,7 +5938,7 @@ msgstr ""
 
 #. §0: $|00\\rangle$
 #. §1: $|11\\rangle$
-#: Game/Levels/Measurement/L09_BellNorm.lean:43
+#: Game/Levels/Measurement/L09_BellNorm.lean:44
 msgid "The two product states §0 and §1 are orthogonal and normalised, and the Bell state is their equal superposition."
 msgstr ""
 
@@ -6040,7 +6040,7 @@ msgid "There is an operator that commutes with both checks and exchanges §0 and
 msgstr ""
 
 #. §0: `h`
-#: Game/Levels/Logic/L02_BothSides.lean:19
+#: Game/Levels/Logic/L02_BothSides.lean:20
 msgid "This follows from §0 by rewriting."
 msgstr ""
 
@@ -6083,7 +6083,7 @@ msgstr ""
 
 #. §0: `have`
 #. §1: `X_cancel`
-#: Game/Levels/Logic/L02_BothSides.lean:28
+#: Game/Levels/Logic/L02_BothSides.lean:29
 msgid "This is how one applies the same operation to both sides of an equation: state the new equation with §0, and prove it by rewriting with the old one. The result is now your theorem §1."
 msgstr ""
 
@@ -6362,6 +6362,7 @@ msgstr ""
 #: Game/Levels/Pauli/L08_Sum.lean:52
 #: Game/Levels/Pauli/L09_HSq.lean:28
 #: Game/Levels/Pauli/L09_HSq.lean:32
+#: Game/Levels/Logic/L02_BothSides.lean:18
 #: Game/Levels/Logic/L07_And.lean:19
 #: Game/Levels/Logic/L07_And.lean:22
 #: Game/Levels/Logic/L08_Cases.lean:26
@@ -6406,7 +6407,8 @@ msgstr ""
 #: Game/Levels/Induction/L07_AllSquare.lean:25
 #: Game/Levels/Induction/L07_AllSquare.lean:29
 #: Game/Levels/Induction/L07_AllSquare.lean:32
-#: Game/Levels/Induction/L08_FlipBack.lean:30
+#: Game/Levels/Induction/L08_FlipBack.lean:28
+#: Game/Levels/Induction/L08_FlipBack.lean:31
 #: Game/Levels/Induction/L09_ProductStates.lean:34
 #: Game/Levels/Induction/L09_ProductStates.lean:38
 #: Game/Levels/Induction/L09_ProductStates.lean:41
@@ -6494,7 +6496,10 @@ msgstr ""
 #: Game/Levels/Circuit/L06_BellPrep.lean:76
 #: Game/Levels/Circuit/L06_BellPrep.lean:80
 #: Game/Levels/Circuit/L06_BellPrep.lean:83
+#: Game/Levels/Circuit/L07_UndoTwo.lean:35
+#: Game/Levels/Circuit/L07_UndoTwo.lean:41
 #: Game/Levels/Circuit/L08_Backwards.lean:37
+#: Game/Levels/Circuit/L08_Backwards.lean:44
 #: Game/Levels/Circuit/L09_Conjugate.lean:21
 #: Game/Levels/Circuit/L09_Conjugate.lean:25
 #: Game/Levels/Stabilizer/L02_CodeStates.lean:27
@@ -6556,7 +6561,8 @@ msgstr ""
 #: Game/Levels/ManyQubit/L04_CheckAnti.lean:50
 #: Game/Levels/ManyQubit/L05_PhaseFlip.lean:37
 #: Game/Levels/ManyQubit/L05_PhaseFlip.lean:42
-#: Game/Levels/ManyQubit/L07_Syndrome.lean:37
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:35
+#: Game/Levels/ManyQubit/L07_Syndrome.lean:38
 #: Game/Levels/ManyQubit/L08_GHZ.lean:22
 #: Game/Levels/ManyQubit/L08_GHZ.lean:34
 #: Game/Levels/ManyQubit/L08_GHZ.lean:38
@@ -6601,19 +6607,22 @@ msgstr ""
 #: Game/Levels/Measurement/L07_Eigen.lean:40
 #: Game/Levels/Measurement/L08_Error.lean:26
 #: Game/Levels/Measurement/L08_Error.lean:30
-#: Game/Levels/Measurement/L09_BellNorm.lean:25
-#: Game/Levels/Measurement/L09_BellNorm.lean:29
+#: Game/Levels/Measurement/L09_BellNorm.lean:23
+#: Game/Levels/Measurement/L09_BellNorm.lean:26
+#: Game/Levels/Measurement/L09_BellNorm.lean:30
 #: Game/Levels/Probability/L01_NotEqual.lean:34
 #: Game/Levels/Probability/L01_NotEqual.lean:37
 #: Game/Levels/Probability/L01_NotEqual.lean:41
 #: Game/Levels/Probability/L01_NotEqual.lean:44
 #: Game/Levels/Probability/L01_NotEqual.lean:47
-#: Game/Levels/Probability/L02_NotZero.lean:23
-#: Game/Levels/Probability/L02_NotZero.lean:27
-#: Game/Levels/Probability/L02_NotZero.lean:30
+#: Game/Levels/Probability/L02_NotZero.lean:21
+#: Game/Levels/Probability/L02_NotZero.lean:24
+#: Game/Levels/Probability/L02_NotZero.lean:28
+#: Game/Levels/Probability/L02_NotZero.lean:31
 #: Game/Levels/Probability/L03_Different.lean:22
 #: Game/Levels/Probability/L03_Different.lean:27
 #: Game/Levels/Probability/L04_ErrorChanges.lean:24
+#: Game/Levels/Probability/L04_ErrorChanges.lean:32
 #: Game/Levels/Probability/L05_Real.lean:23
 #: Game/Levels/Probability/L05_Real.lean:27
 #: Game/Levels/Probability/L05_Real.lean:30
@@ -7106,7 +7115,7 @@ msgstr ""
 #. §3: `ψ`
 #. §4: `«{h0}»`
 #. §5: `inner_zero_right`
-#: Game/Levels/Probability/L02_NotZero.lean:22
+#: Game/Levels/Probability/L02_NotZero.lean:23
 msgid "Write the §0 as §1 with §2, put the zero vector for §3 with §4, and use §5."
 msgstr ""
 
@@ -7265,7 +7274,7 @@ msgstr ""
 #. §2: `X_sq`
 #. §3: `one_mul`
 #. §4: `h2`
-#: Game/Levels/Logic/L02_BothSides.lean:21
+#: Game/Levels/Logic/L02_BothSides.lean:22
 msgid "You now have §0. Remove the two factors of §1 on each side of it: regroup both sides, then use §2 and §3, all inside §4."
 msgstr ""
 
@@ -7608,7 +7617,7 @@ msgid "§0 is now one of your theorems. The next level shows how to use a theore
 msgstr ""
 
 #. §0: `h2`
-#: Game/Levels/Logic/L02_BothSides.lean:23
+#: Game/Levels/Logic/L02_BothSides.lean:24
 msgid "§0 is now the goal."
 msgstr ""
 
@@ -8126,7 +8135,7 @@ msgstr ""
 
 #. §0: `H ⊗ 1`
 #. §1: `kron_sq`
-#: Game/Levels/Circuit/L07_UndoTwo.lean:39
+#: Game/Levels/Circuit/L07_UndoTwo.lean:40
 msgid "§0 squares to one. A tensor product squares to one when both factors do: that is §1. Apply it."
 msgstr ""
 
